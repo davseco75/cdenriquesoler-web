@@ -178,6 +178,18 @@
     .sponsor-logo-card:hover{border-color:rgba(255,107,43,.7);background:rgba(255,107,43,.18);color:#fff;transform:translateY(-3px) scale(1.04);box-shadow:0 0 18px rgba(255,107,43,.35),0 0 6px rgba(255,107,43,.2),0 6px 20px rgba(0,0,0,.4);text-shadow:0 0 8px rgba(255,107,43,.5);}
     .sponsor-logo-card.placeholder{border-style:dashed;cursor:pointer;color:rgba(255,107,43,.5);font-size:11px;font-weight:700;letter-spacing:.08em;}
     .sponsor-logo-card.placeholder:hover{background:rgba(255,107,43,.12);border-color:rgba(255,107,43,.5);color:var(--o);transform:translateY(-2px) scale(1.03);box-shadow:0 0 14px rgba(255,107,43,.25),0 4px 14px rgba(0,0,0,.35);}
+
+    /* Solo las tarjetas que enlazan de verdad se comportan como enlace: las
+       demas tenian el mismo hover y parecian pulsables sin llevar a ningun
+       sitio. */
+    .sponsor-logo-card{cursor:default;}
+    a.sponsor-logo-card,.sponsor-logo-card.placeholder{cursor:pointer;}
+    a.sponsor-logo-card{text-decoration:none;position:relative;}
+    a.sponsor-logo-card::after{content:'↗';position:absolute;top:6px;right:8px;font-size:11px;
+      color:var(--o);opacity:0;transition:opacity .2s;}
+    a.sponsor-logo-card:hover::after{opacity:.9;}
+    .sponsor-logo-card:not(a):not(.placeholder):hover{transform:none;box-shadow:none;
+      border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.08);color:rgba(255,255,255,.65);text-shadow:none;}
     .tier-d .sponsor-logo-card{min-width:180px;height:80px;font-size:15px;}
     .tier-o .sponsor-logo-card{min-width:150px;height:72px;}
 
@@ -592,9 +604,15 @@
       <div class="sponsors-tier-row">
         <div class="tier-label"><span style="color:var(--o);">⭐ Patrocinador Principal</span><span></span></div>
         <div class="sponsors-logos tier-d">
-          <div class="sponsor-logo-card" style="min-width:200px;border-color:rgba(255,107,43,.2);color:rgba(255,255,255,.85);font-size:11px;text-align:center;line-height:1.4;">🏛️<br><strong>Ciudad Autónoma de Melilla</strong><br><span style="font-size:10px;color:var(--o);letter-spacing:.06em;">CONSEJERÍA DE DEPORTES</span></div>
-          <div class="sponsor-logo-card" style="min-width:160px;color:rgba(255,255,255,.75);font-size:13px;text-align:center;line-height:1.4;"><strong>CO.MA.MEL</strong><br><span style="font-size:10px;opacity:.55;letter-spacing:.04em;">Cooperativa Maestros Melilla</span></div>
-          <div class="sponsor-logo-card" style="min-width:180px;color:rgba(255,107,43,.85);font-size:13px;text-align:center;line-height:1.4;font-weight:800;">MELILLA<br><span style="font-size:10px;opacity:.7;letter-spacing:.06em;">CIUDAD DEL DEPORTE</span></div>
+          <a class="sponsor-logo-card" href="https://www.melilla.es/melillaportal/index.jsp" target="_blank" rel="noopener"
+             aria-label="Ciudad Autónoma de Melilla · Consejería de Deportes (se abre en otra pestaña)"
+             style="min-width:200px;border-color:rgba(255,107,43,.2);color:rgba(255,255,255,.85);font-size:11px;text-align:center;line-height:1.4;">🏛️<br><strong>Ciudad Autónoma de Melilla</strong><br><span style="font-size:10px;color:var(--o);letter-spacing:.06em;">CONSEJERÍA DE DEPORTES</span></a>
+          <a class="sponsor-logo-card" href="https://comamel.es/" target="_blank" rel="noopener"
+             aria-label="CO.MA.MEL, Cooperativa de Maestros de Melilla (se abre en otra pestaña)"
+             style="min-width:160px;color:rgba(255,255,255,.75);font-size:13px;text-align:center;line-height:1.4;"><strong>CO.MA.MEL</strong><br><span style="font-size:10px;opacity:.55;letter-spacing:.04em;">Cooperativa Maestros Melilla</span></a>
+          <a class="sponsor-logo-card" href="https://melillaciudaddeldeporte.es/" target="_blank" rel="noopener"
+             aria-label="Melilla Ciudad del Deporte (se abre en otra pestaña)"
+             style="min-width:180px;color:rgba(255,107,43,.85);font-size:13px;text-align:center;line-height:1.4;font-weight:800;">MELILLA<br><span style="font-size:10px;opacity:.7;letter-spacing:.06em;">CIUDAD DEL DEPORTE</span></a>
         </div>
       </div>
 
