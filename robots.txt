@@ -4,4 +4,4 @@ Disallow: /admin/
 Disallow: /_inactivas/
 Disallow: /app.html
 
-Sitemap: https://cdenriquesoler.com/sitemap.xml
+Sitemap: https://glowing-dasik-857c4d.netlify.app/sitemap.xml
