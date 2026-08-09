@@ -110,6 +110,39 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# ── App de la afición (/app/) ─────────────────────────────────────
+# Su service worker es OTRO fichero distinto de /sw.js, así que necesita
+# su propia regla: si se cacheara, las actualizaciones de la app no
+# llegarían nunca a quien la tenga instalada.
+[[headers]]
+  for = "/app/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache, must-revalidate"
+
+# css/js de la app: van versionados con ?v=N, pero el HTML que los
+# referencia debe revalidar para que el ?v= nuevo se lea.
+[[headers]]
+  for = "/app/app.css"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/app/app.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/app/icons/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# La app muestra el mismo contenido que primer-equipo.html: fuera del
+# índice de Google para no duplicar. Lleva además meta robots y canonical.
+[[headers]]
+  for = "/app/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 # ── Redirects ──────────────────────────────────────────────────────
 [[redirects]]
   from = "/inscripciones/nueva"

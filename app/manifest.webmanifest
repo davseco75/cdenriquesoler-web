@@ -1,0 +1,27 @@
+{
+  "id": "/app/",
+  "name": "Enrique Soler · La app de la afición",
+  "short_name": "Enrique Soler",
+  "description": "La app de la afición del CD Enrique Soler. Próximo partido con cuenta atrás, calendario y clasificación de la Tercera FEB, plantilla 2026-27, noticias, galería y cómo hacerte del club.",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#05060B",
+  "theme_color": "#05060B",
+  "lang": "es",
+  "dir": "ltr",
+  "categories": ["sports", "news", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Próximo partido", "short_name": "Partidos", "url": "/app/#partidos", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Plantilla", "short_name": "Plantilla", "url": "/app/#plantilla", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Hazte del club", "short_name": "Abonos", "url": "/app/#club", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
