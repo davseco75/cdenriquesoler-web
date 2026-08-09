@@ -64,8 +64,9 @@
     .pe-badges{display:flex;flex-wrap:wrap;gap:10px;}
     .pe-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(255,107,43,.08);border:1px solid rgba(255,107,43,.18);border-radius:20px;padding:6px 14px;font-size:11px;font-weight:700;color:var(--o);letter-spacing:.06em;}
     /* hero photo */
+    .pe-hero-photo picture{display:block;}
     .pe-hero-photo{position:relative;z-index:1;border-radius:20px;overflow:hidden;border:1px solid rgba(255,107,43,.12);box-shadow:0 32px 80px rgba(0,0,0,.6);}
-    .pe-hero-photo img{width:100%;height:380px;object-fit:cover;object-position:center top;display:block;transition:transform .6s ease;}
+    .pe-hero-photo img{width:100%;height:500px;object-fit:cover;object-position:center 22%;display:block;transition:transform .6s ease;}
     .pe-hero-photo:hover img{transform:scale(1.03);}
     .pe-hero-photo-caption{position:absolute;bottom:0;left:0;right:0;padding:20px 20px 16px;background:linear-gradient(to top,rgba(8,4,0,.85) 0%,transparent 100%);font-family:'Bebas Neue';font-size:14px;letter-spacing:.12em;color:rgba(255,255,255,.7);}
 
@@ -259,8 +260,6 @@
     .pe-fanzone p{font-size:15px;color:rgba(255,255,255,.45);max-width:500px;margin:0 auto 16px;}
     .pe-fanzone-meta{font-size:13px;color:rgba(255,255,255,.35);margin-bottom:32px;display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap;}
     .pe-fanzone-meta span{display:flex;align-items:center;gap:6px;}
-    
-
 
     /* ── Noticias compactas ── */
     /* #newsGrid es una rejilla de 2 columnas: sin esto, la rejilla compacta
@@ -374,12 +373,12 @@
       .news-grid{grid-template-columns:1fr;}
       .pe-highlights{grid-template-columns:1fr;}
       .pe-hero{grid-template-columns:1fr;gap:32px;}
-      .pe-hero-photo img{height:280px;}
+      .pe-hero-photo img{height:360px;}
     }
     @media(max-width:768px){
       .pe-hero,.pe-section,.pe-section-alt,.pe-fanzone{padding-left:5%;padding-right:5%;}
       .pe-hero{grid-template-columns:1fr;gap:24px;}
-      .pe-hero-photo img{height:220px;}
+      .pe-hero-photo img{height:300px;}
       .pe-highlights{padding:0 5%;}
       .ref-banner{padding:12px 5%;}
       .player-grid{grid-template-columns:repeat(3,1fr);gap:8px;}
@@ -585,8 +584,12 @@
     </div>
   </div>
   <div class="pe-hero-photo">
-    <picture><source srcset="galeria/foto-primer-equipo.webp" type="image/webp"><img src="galeria/foto-primer-equipo.jpg" alt="Primer equipo CD Enrique Soler — Temporada 2026-27" /></picture>
-    <div class="pe-hero-photo-caption">MELILLA CIUDAD DEL DEPORTE ENRIQUE SOLER · 2026–27</div>
+      <picture>
+        <source srcset="galeria/accion-primer-equipo.webp" type="image/webp">
+        <img src="galeria/accion-primer-equipo.jpg" alt="Jugador del Melilla Ciudad del Deporte Enrique Soler entrando a canasta" width="1100" height="1284">
+      </picture>
+      <div class="pe-hero-photo-caption">MELILLA CIUDAD DEL DEPORTE ENRIQUE SOLER · 2026–27</div>
+    </div>
   </div>
 </section>
 
