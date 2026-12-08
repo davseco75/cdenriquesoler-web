@@ -64,6 +64,7 @@
 /* Crónica de partido: se elige con ?id= y se lee de data/cronicas.json.
    Añadir una crónica nueva = añadir un objeto a ese JSON. */
 (function(){
+  function esc(v){ return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
   var cont=document.getElementById('cr');
   var id=new URLSearchParams(location.search).get('id');
   fetch('/data/cronicas.json').then(function(r){return r.json();}).then(function(d){
@@ -79,20 +80,20 @@
     var og=document.getElementById('ogTitle'); if(og) og.content=c.titular+' · CD Enrique Soler';
 
     cont.innerHTML =
-      '<div class="cr-jor">Jornada '+c.jornada+' · Tercera FEB Grupo D-A</div>'
-      +'<h1 class="cr-tit">'+c.titular+'</h1>'
+      '<div class="cr-jor">Jornada '+esc(c.jornada)+' · Tercera FEB Grupo D-A</div>'
+      +'<h1 class="cr-tit">'+esc(c.titular)+'</h1>'
       +'<div class="cr-fecha">'+c.fecha+(c.pabellon?' · '+c.pabellon:'')+'</div>'
       +'<div class="cr-marcador'+(gano?' cr-gano':'')+'">'
-        +'<div class="cr-eq">'+c.local+'</div>'
+        +'<div class="cr-eq">'+esc(c.local)+'</div>'
         +'<div class="cr-res">'+(c.resultado||'—')+'</div>'
-        +'<div class="cr-eq der">'+c.visitante+'</div>'
+        +'<div class="cr-eq der">'+esc(c.visitante)+'</div>'
       +'</div>'
       +(c.cuartos&&c.cuartos.length ? '<div class="cr-cuartos">'+c.cuartos.map(function(q,i){
           return '<div class="cr-q"><b>'+q+'</b><span>C'+(i+1)+'</span></div>';}).join('')+'</div>' : '')
-      +(c.entradilla?'<p class="cr-entradilla">'+c.entradilla+'</p>':'')
+      +(c.entradilla?'<p class="cr-entradilla">'+esc(c.entradilla)+'</p>':'')
       +(c.destacados&&c.destacados.length ? '<div class="cr-dest">'+c.destacados.map(function(x){
-          return '<div class="cr-d"><b>'+x.jugador+'</b><span>'+x.linea+'</span></div>';}).join('')+'</div>' : '')
-      +'<div class="cr-cuerpo">'+(c.cuerpo||[]).map(function(p){return '<p>'+p+'</p>';}).join('')+'</div>'
+          return '<div class="cr-d"><b>'+esc(x.jugador)+'</b><span>'+esc(x.linea)+'</span></div>';}).join('')+'</div>' : '')
+      +'<div class="cr-cuerpo">'+(c.cuerpo||[]).map(function(p){return '<p>'+esc(p)+'</p>';}).join('')+'</div>'
       +'<p><a href="primer-equipo.html#resultados" style="color:var(--o);font-weight:700">← Todos los partidos</a></p>';
   }).catch(function(){
     cont.innerHTML='<div class="cr-vacio">No se ha podido cargar la crónica.</div>';

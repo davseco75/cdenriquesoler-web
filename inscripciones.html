@@ -350,7 +350,7 @@
     <div class="ins-hero-badges">
       <div class="ins-badge"><span class="ins-badge-icon">🏀</span>8 categorías</div>
       <div class="ins-badge"><span class="ins-badge-icon">👶</span>Desde 5 años</div>
-      <div class="ins-badge"><span class="ins-badge-icon">📅</span>Apertura Sep 2026</div>
+      <div class="ins-badge"><span class="ins-badge-icon">📅</span>Abiertas todo el año</div>
       <div class="ins-badge"><span class="ins-badge-icon">🏆</span>Desde 1996</div>
     </div>
   </div>
@@ -482,7 +482,7 @@
       <div class="his-icon">💶</div>
       <div>
         <div class="his-label">Cuota de inscripción</div>
-        <div class="his-value">120 € única · BBVA ES25 0182 4220 81 0201838965<br><small style="color:rgba(255,255,255,.4);">+ PASS CO.MA.MEL (variable por categoría)</small></div>
+        <div class="his-value">120 € única · el club te indica cómo pagar<br><small style="color:rgba(255,255,255,.4);">+ PASS CO.MA.MEL (variable por categoría)</small></div>
       </div>
     </div>
     <div class="his-item">
@@ -516,10 +516,10 @@
   <div class="faq-grid">
     <div class="faq-item">
       <div class="faq-q" onclick="toggleFaq(this)">
-        ¿Cuándo empieza el periodo de inscripción?
+        ¿Cuándo puedo inscribirme?
         <div class="faq-toggle"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 2v8M2 6h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
       </div>
-      <div class="faq-a"><p>El periodo de inscripción para la temporada 2026-27 abre en septiembre de 2026. Te recomendamos pre-inscribirte cuanto antes ya que las plazas son limitadas por categoría.</p></div>
+      <div class="faq-a"><p>Las inscripciones están abiertas todo el año: puedes apuntarte en cualquier momento de la temporada. Las plazas son limitadas por categoría, así que te recomendamos no esperar.</p></div>
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="toggleFaq(this)">
@@ -938,15 +938,10 @@ function showCategory(id) {
             <div class="pago-amount">120€</div>
             <div class="pago-desc">Pago único al inicio de temporada. Cubre la federación del jugador/a y los trámites de inscripción en el club.</div>
 
-            <div class="iban-box">
-              <span id="ibanText">ES25 0182 4220 81 0201838965</span>
-              <button class="iban-copy" id="copyBtn" onclick="copyIBAN()">Copiar IBAN</button>
-            </div>
-
             <div class="pago-steps">
               <div class="pago-step">
                 <div class="pago-step-num">1</div>
-                <div class="pago-step-text">Accede a tu banca online y realiza una <strong>transferencia de 120€</strong> al IBAN del club (BBVA).</div>
+                <div class="pago-step-text">Escríbenos por WhatsApp o pásate por la oficina del club y <strong>te indicamos cómo realizar el pago</strong> de la cuota.</div>
               </div>
               <div class="pago-step">
                 <div class="pago-step-num">2</div>
@@ -954,7 +949,7 @@ function showCategory(id) {
               </div>
               <div class="pago-step">
                 <div class="pago-step-num">3</div>
-                <div class="pago-step-text">Descarga o captura el <strong>justificante de la transferencia</strong> en PDF.</div>
+                <div class="pago-step-text">Guarda el <strong>justificante del pago</strong> en PDF.</div>
               </div>
             </div>
           </div>
@@ -1119,19 +1114,6 @@ function toggleDoc(el, idx) {
     (checkedDocs.size === 10 ? ' ✅ ¡Todo listo para enviar!' : '');
 }
 
-// ── COPY IBAN ────────────────────────────────────────────────────────────────
-function copyIBAN() {
-  const iban = 'ES25018242208102018389665';
-  navigator.clipboard.writeText('ES25 0182 4220 81 0201838965').catch(()=>{});
-  const btn = document.getElementById('copyBtn');
-  if (!btn) return;
-  btn.textContent = '✓ Copiado';
-  btn.classList.add('copied');
-  setTimeout(() => {
-    btn.textContent = 'Copiar IBAN';
-    btn.classList.remove('copied');
-  }, 2500);
-}
 
 // ── FAQ ──────────────────────────────────────────────────────────────────────
 function toggleFaq(el) {
@@ -1317,7 +1299,7 @@ ScrollTrigger.batch('.faq-item', {
 
     { id:'cuando_inscripciones',
       k:['cuando empiezan','cuando abren','periodo de inscripcion','abren inscripciones','inicio de inscripcion','apertura inscripciones','cuando es','temporada'],
-      t:'La temporada 2026-27 abre inscripciones en <b>septiembre de 2026</b>. Se recomienda pre-inscribirse cuanto antes, ya que las plazas son limitadas por categoría.<br><br>Una vez abiertas, puedes completar todo el proceso desde esta página.',
+      t:'Las inscripciones están <b>abiertas todo el año</b>: puedes apuntarte en cualquier momento de la temporada. Las plazas son limitadas por categoría.<br><br>Puedes completar todo el proceso desde esta página.',
       wa:false },
 
     { id:'proceso',
@@ -1349,13 +1331,13 @@ ScrollTrigger.batch('.faq-item', {
     /* ── CUOTAS Y PAGO ───────────────────────────────────── */
     { id:'cuota',
       k:['cuanto cuesta','precio','cuota','coste','pagar','dinero','mensualidad','tarifa','importe','cuanto vale','cuanto es','que se paga','cuota inscripcion'],
-      t:'La inscripción tiene dos pagos:<br><br>💶 <b>Cuota del club: 120€</b> (pago único al inicio de temporada)<br>Transferencia al IBAN: <b>ES25 0182 4220 81 0201838965</b> (BBVA)<br>Concepto: "Inscripción [Nombre] – [Categoría]"<br><br>🏟️ <b>PASS CO.MA.MEL</b>: importe variable según categoría (el club te informa)<br><br>La cuota mensual de entrenamiento se comunica al completar la solicitud.',
+      t:'La inscripción tiene dos pagos:<br><br>💶 <b>Cuota del club: 120€</b> (pago único al inicio de temporada)<br>El club te indica cómo realizar el pago al formalizar la inscripción.<br><br>🏟️ <b>PASS CO.MA.MEL</b>: importe variable según categoría (el club te informa)<br><br>La cuota mensual de entrenamiento se comunica al completar la solicitud.',
       wa:false },
 
     { id:'iban',
-      k:['iban','cuenta bancaria','numero de cuenta','transferencia','donde pago','como pago','bbva'],
-      t:'El pago se realiza por transferencia bancaria:<br><br>🏦 <b>IBAN: ES25 0182 4220 81 0201838965</b> (BBVA)<br><br>Concepto: <b>"Inscripción [Nombre Apellidos] – [Categoría]"</b><br><br>Guarda el justificante en PDF, lo necesitarás para subirlo en el formulario online.',
-      wa:false },
+      k:['iban','cuenta bancaria','numero de cuenta','transferencia','donde pago','como pago','bbva','bizum'],
+      t:'Por seguridad, no publicamos datos bancarios en la web. Escríbenos por WhatsApp o pásate por la oficina del club y te indicamos cómo realizar el pago.',
+      wa:true },
 
     { id:'pass',
       k:['pass','comamel','co ma mel','comite arbitros','arbitros melilla','pass comamel','que es el pass'],

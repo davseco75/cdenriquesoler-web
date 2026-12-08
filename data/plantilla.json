@@ -1,411 +1,427 @@
 {
-  "temporada": "2026-27",
-  "categoria": "Tercera FEB · Grupo DA",
-  "items": [
+ "temporada": "2026-27",
+ "categoria": "Tercera FEB · Grupo DA",
+ "items": [
+  {
+   "num": 1,
+   "nombre": "Farid Chekri",
+   "pos": "Base",
+   "cap": false,
+   "foto": "jugadores/FARID.jpg",
+   "ficha": {
+    "altura": "1.84 m",
+    "edad": "24 años",
+    "nacimiento": "Melilla, España",
+    "peso": "77 kg",
+    "nacionalidad": "Española"
+   },
+   "trayectoria": [
     {
-      "num": 1,
-      "nombre": "Mario Gámez",
-      "pos": "Base",
-      "cap": false,
-      "foto": "jugadores/MARIO.jpg",
-      "ficha": {
-        "altura": "1,78 m",
-        "edad": "23 años",
-        "nacimiento": "Málaga, España",
-        "peso": "75 kg",
-        "nacionalidad": "Española"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2023 - Presente"
-        },
-        {
-          "club": "CB Benahavís",
-          "temporadas": "2021 - 2023"
-        },
-        {
-          "club": "Unicaja Málaga (Cantera)",
-          "temporadas": "2017 - 2021"
-        }
-      ],
-      "statsDetalle": {
-        "min": "20:24",
-        "val": "7,7",
-        "tl": "87,5%"
-      },
-      "pj": 26,
-      "ppg": "8,1",
-      "rpg": "2,0",
-      "apg": "4,3"
+     "club": "CD Enrique Soler",
+     "temporadas": "2022 - Presente"
     },
     {
-      "num": 2,
-      "nombre": "Farid Chekri",
-      "pos": "Base",
-      "cap": false,
-      "foto": "jugadores/FARID.jpg",
-      "ficha": {
-        "altura": "1.84 m",
-        "edad": "24 años",
-        "nacimiento": "Melilla, España",
-        "peso": "77 kg",
-        "nacionalidad": "Española"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2022 - Presente"
-        },
-        {
-          "club": "CB Melilla (Cantera)",
-          "temporadas": "2018 - 2022"
-        }
-      ],
-      "statsDetalle": {
-        "min": "19:48",
-        "val": "10,0",
-        "tc": "49,5%"
-      },
-      "pj": 26,
-      "ppg": "8,4",
-      "rpg": "2,8",
-      "apg": "4,6"
-    },
-    {
-      "num": 3,
-      "nombre": "Tomás Liberatore",
-      "pos": "Base",
-      "cap": false,
-      "foto": "",
-      "ficha": {
-        "altura": "1.95 m",
-        "edad": "21 años",
-        "nacimiento": "Buenos Aires, Argentina",
-        "peso": "87 kg",
-        "nacionalidad": "Argentina / Italiana"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2024 - Presente"
-        },
-        {
-          "club": "Obras Sanitarias (Junior)",
-          "temporadas": "2021 - 2024"
-        }
-      ],
-      "statsDetalle": {
-        "min": "11:18",
-        "val": "1,8",
-        "tc": "31,8%"
-      },
-      "pj": 18,
-      "ppg": "2,7",
-      "rpg": "1,4",
-      "apg": "0,8"
-    },
-    {
-      "num": 4,
-      "nombre": "Wasim El Otmani",
-      "pos": "Alero",
-      "cap": false,
-      "foto": "",
-      "ficha": {
-        "altura": "1.87 m",
-        "edad": "27 años",
-        "nacimiento": "Melilla, España",
-        "peso": "82 kg",
-        "nacionalidad": "Española"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2018 - Presente"
-        },
-        {
-          "club": "CAM Enrique Soler",
-          "temporadas": "2015 - 2018"
-        }
-      ],
-      "statsDetalle": {
-        "min": "25:23",
-        "val": "9,1",
-        "tc": "56,9%"
-      },
-      "pj": 24,
-      "ppg": "13,0",
-      "rpg": "2,8",
-      "apg": "1,1"
-    },
-    {
-      "num": 5,
-      "nombre": "Sergio Curbelo",
-      "pos": "Alero",
-      "cap": false,
-      "foto": "jugadores/SERGIO.jpg",
-      "ficha": {
-        "altura": "1.96 m",
-        "edad": "25 años",
-        "nacimiento": "Las Palmas, España",
-        "peso": "90 kg",
-        "nacionalidad": "Española"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2024 - Presente"
-        },
-        {
-          "club": "CB Gran Canaria B",
-          "temporadas": "2020 - 2024"
-        }
-      ],
-      "statsDetalle": {
-        "min": "21:25",
-        "val": "8,5",
-        "tc": "54%"
-      },
-      "pj": 26,
-      "ppg": "10,7",
-      "rpg": "2,7",
-      "apg": "1,2"
-    },
-    {
-      "num": 6,
-      "nombre": "Álvaro Bonnemaison",
-      "pos": "Alero",
-      "cap": false,
-      "foto": "jugadores/ALVARO.jpg",
-      "ficha": {
-        "edad": "18 años",
-        "nacimiento": "Melilla, España",
-        "nacionalidad": "Española"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2025 - Presente"
-        },
-        {
-          "club": "CD Enrique Soler (Cantera)",
-          "temporadas": "Cantera"
-        }
-      ],
-      "statsDetalle": {
-        "min": "5:53",
-        "val": "—",
-        "tc": "62,5%"
-      },
-      "pj": 9,
-      "ppg": "1,1",
-      "rpg": "0,2",
-      "apg": "0,6"
-    },
-    {
-      "num": 7,
-      "nombre": "Faris Chekri",
-      "pos": "Alero",
-      "cap": false,
-      "foto": "jugadores/FARIS.jpg",
-      "ficha": {
-        "altura": "1.99 m",
-        "edad": "24 años",
-        "nacimiento": "Melilla, España",
-        "peso": "93 kg",
-        "nacionalidad": "Española"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2022 - Presente"
-        },
-        {
-          "club": "CB Melilla (Cantera)",
-          "temporadas": "2018 - 2022"
-        }
-      ],
-      "statsDetalle": {
-        "min": "18:29",
-        "val": "8,1",
-        "tc": "46,2%"
-      },
-      "pj": 26,
-      "ppg": "5,5",
-      "rpg": "4,7",
-      "apg": "1,3"
-    },
-    {
-      "num": 8,
-      "nombre": "Javi Bosch",
-      "pos": "Alero",
-      "cap": false,
-      "foto": "",
-      "ficha": {
-        "edad": "18 años",
-        "nacimiento": "Melilla, España",
-        "nacionalidad": "Española"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2025 - Presente"
-        },
-        {
-          "club": "CD Enrique Soler (Cantera)",
-          "temporadas": "Cantera"
-        }
-      ],
-      "statsDetalle": {
-        "min": "17:37",
-        "val": "7,0",
-        "tc": "63,2%"
-      },
-      "pj": 26,
-      "ppg": "6,7",
-      "rpg": "3,4",
-      "apg": "1,2"
-    },
-    {
-      "num": 9,
-      "nombre": "Jose Navas",
-      "pos": "Alero",
-      "cap": false,
-      "foto": "",
-      "ficha": {},
-      "trayectoria": []
-    },
-    {
-      "num": 10,
-      "nombre": "Christian Olivares",
-      "pos": "Alero",
-      "cap": false,
-      "foto": "",
-      "ficha": {},
-      "trayectoria": []
-    },
-    {
-      "num": 11,
-      "nombre": "Miracle Bamadu",
-      "pos": "Ala-Pívot",
-      "cap": false,
-      "foto": "jugadores/MIRACLE.jpg",
-      "ficha": {
-        "edad": "20 años",
-        "nacimiento": "Nigeria",
-        "nacionalidad": "Nigeriana"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2026 - Presente"
-        },
-        {
-          "club": "Jaén Paraíso Interior · CB Andújar",
-          "temporadas": "2025/26"
-        },
-        {
-          "club": "Nigeria (Origen)",
-          "temporadas": "Formación"
-        }
-      ],
-      "statsDetalle": {
-        "min": "08:34",
-        "val": "2,3",
-        "tc": "50,0%"
-      },
-      "pj": 4,
-      "ppg": "3,8",
-      "rpg": "1,8",
-      "apg": "0,3"
-    },
-    {
-      "num": 12,
-      "nombre": "Ednilson Andrade",
-      "pos": "Ala-Pívot",
-      "cap": false,
-      "foto": "",
-      "ficha": {},
-      "trayectoria": []
-    },
-    {
-      "num": 13,
-      "nombre": "Demba Sheriff",
-      "pos": "Pívot",
-      "cap": false,
-      "foto": "jugadores/DEMBA.jpg",
-      "ficha": {
-        "altura": "2.08 m",
-        "edad": "22 años",
-        "nacimiento": "Banjul, Gambia",
-        "peso": "104 kg",
-        "nacionalidad": "Gambiana"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2024 - Presente"
-        },
-        {
-          "club": "CB Fuenlabrada B",
-          "temporadas": "2021 - 2024"
-        }
-      ],
-      "statsDetalle": {
-        "min": "18:00",
-        "val": "8,9",
-        "tc": "48,9%"
-      },
-      "pj": 23,
-      "ppg": "8,1",
-      "rpg": "5,0",
-      "apg": "0,5"
-    },
-    {
-      "num": 14,
-      "nombre": "Juan Martín",
-      "pos": "Pívot",
-      "cap": false,
-      "foto": "jugadores/JUAN.jpg",
-      "ficha": {
-        "altura": "2,08 m",
-        "peso": "98 kg",
-        "edad": "21 años",
-        "nacimiento": "13 abr 2005",
-        "nacionalidad": "Española"
-      },
-      "trayectoria": [
-        {
-          "club": "CD Enrique Soler",
-          "temporadas": "2026 - Presente"
-        },
-        {
-          "club": "CB Novaschool",
-          "temporadas": "2024 - 2026"
-        }
-      ],
-      "statsDetalle": {
-        "min": "19:39",
-        "val": "11,8",
-        "tc": "65,3%",
-        "tap": "1,5"
-      },
-      "pj": 26,
-      "ppg": "5,6",
-      "rpg": "6,9",
-      "apg": "—"
+     "club": "CB Melilla (Cantera)",
+     "temporadas": "2018 - 2022"
     }
-  ],
-  "staff": [
+   ],
+   "statsDetalle": {
+    "min": "15:50",
+    "val": "6,0",
+    "t2": "32,1%",
+    "tc": "34,0%",
+    "t3": "36,8%",
+    "tl": "80,0%",
+    "rob": "1,0",
+    "tap": "0,0"
+   },
+   "pj": 6,
+   "ppg": "7,2",
+   "rpg": "2,8",
+   "apg": "2,2",
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 12,
+   "nombre": "Tomás Liberatore",
+   "pos": "Base",
+   "cap": false,
+   "foto": "",
+   "ficha": {
+    "altura": "1.95 m",
+    "edad": "21 años",
+    "nacimiento": "Buenos Aires, Argentina",
+    "peso": "87 kg",
+    "nacionalidad": "Argentina / Italiana"
+   },
+   "trayectoria": [
     {
-      "nombre": "Daniel Terrón García",
-      "rol": "Entrenador Principal",
-      "icon": "🏀"
+     "club": "CD Enrique Soler",
+     "temporadas": "2024 - Presente"
     },
     {
-      "nombre": "J.A. López Álvarez",
-      "rol": "Entrenador Ayudante",
-      "icon": "📋"
+     "club": "Obras Sanitarias (Junior)",
+     "temporadas": "2021 - 2024"
     }
-  ]
+   ],
+   "statsDetalle": {
+    "min": "20:08",
+    "val": "8,4",
+    "t2": "48,5%",
+    "tc": "40,0%",
+    "t3": "32,4%",
+    "tl": "50,0%",
+    "rob": "1,7",
+    "tap": "0,1"
+   },
+   "pj": 9,
+   "ppg": "8,7",
+   "rpg": "2,9",
+   "apg": "1,8",
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 55,
+   "nombre": "Mario Gámez",
+   "pos": "Base",
+   "cap": false,
+   "foto": "jugadores/MARIO.jpg",
+   "ficha": {
+    "altura": "1,78 m",
+    "edad": "23 años",
+    "nacimiento": "Málaga, España",
+    "peso": "75 kg",
+    "nacionalidad": "Española"
+   },
+   "trayectoria": [
+    {
+     "club": "CD Enrique Soler",
+     "temporadas": "2023 - Presente"
+    },
+    {
+     "club": "CB Benahavís",
+     "temporadas": "2021 - 2023"
+    },
+    {
+     "club": "Unicaja Málaga (Cantera)",
+     "temporadas": "2017 - 2021"
+    }
+   ],
+   "statsDetalle": {
+    "min": "25:22",
+    "val": "10,1",
+    "t2": "41,7%",
+    "tc": "35,1%",
+    "t3": "33,8%",
+    "tl": "66,7%",
+    "rob": "0,7",
+    "tap": "0,0"
+   },
+   "pj": 9,
+   "ppg": "9,1",
+   "rpg": "3,4",
+   "apg": "6,2",
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 7,
+   "nombre": "Faris Chekri",
+   "pos": "Alero",
+   "cap": false,
+   "foto": "jugadores/FARIS.jpg",
+   "ficha": {
+    "altura": "1.99 m",
+    "edad": "24 años",
+    "nacimiento": "Melilla, España",
+    "peso": "93 kg",
+    "nacionalidad": "Española"
+   },
+   "trayectoria": [
+    {
+     "club": "CD Enrique Soler",
+     "temporadas": "2022 - Presente"
+    },
+    {
+     "club": "CB Melilla (Cantera)",
+     "temporadas": "2018 - 2022"
+    }
+   ],
+   "statsDetalle": {
+    "min": "18:32",
+    "val": "7,8",
+    "t2": "32,4%",
+    "tc": "27,3%",
+    "t3": "10,0%",
+    "tl": "43,8%",
+    "rob": "2,1",
+    "tap": "0,0"
+   },
+   "pj": 9,
+   "ppg": "3,6",
+   "rpg": "5,2",
+   "apg": "1,6",
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 9,
+   "nombre": "Wasim El Otmani",
+   "pos": "Alero",
+   "cap": false,
+   "foto": "",
+   "ficha": {
+    "altura": "1.87 m",
+    "edad": "27 años",
+    "nacimiento": "Melilla, España",
+    "peso": "82 kg",
+    "nacionalidad": "Española"
+   },
+   "trayectoria": [
+    {
+     "club": "CD Enrique Soler",
+     "temporadas": "2018 - Presente"
+    },
+    {
+     "club": "CAM Enrique Soler",
+     "temporadas": "2015 - 2018"
+    }
+   ],
+   "statsDetalle": {
+    "min": "25:51",
+    "val": "8,2",
+    "t2": "42,9%",
+    "tc": "37,2%",
+    "t3": "35,4%",
+    "tl": "63,9%",
+    "rob": "1,4",
+    "tap": "0,2"
+   },
+   "pj": 9,
+   "ppg": "12,2",
+   "rpg": "3,1",
+   "apg": "1,3",
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 10,
+   "nombre": "Sergio Curbelo",
+   "pos": "Alero",
+   "cap": false,
+   "foto": "jugadores/SERGIO.jpg",
+   "ficha": {
+    "altura": "1.96 m",
+    "edad": "25 años",
+    "nacimiento": "Las Palmas, España",
+    "peso": "90 kg",
+    "nacionalidad": "Española"
+   },
+   "trayectoria": [
+    {
+     "club": "CD Enrique Soler",
+     "temporadas": "2024 - Presente"
+    },
+    {
+     "club": "CB Gran Canaria B",
+     "temporadas": "2020 - 2024"
+    }
+   ],
+   "statsDetalle": {
+    "min": "19:44",
+    "val": "4,7",
+    "t2": "50,0%",
+    "tc": "28,3%",
+    "t3": "21,7%",
+    "tl": "70,6%",
+    "rob": "0,9",
+    "tap": "0,1"
+   },
+   "pj": 9,
+   "ppg": "6,2",
+   "rpg": "2,3",
+   "apg": "1,0",
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 13,
+   "nombre": "Javi Bosch",
+   "pos": "Alero",
+   "cap": false,
+   "foto": "",
+   "ficha": {
+    "edad": "18 años",
+    "nacimiento": "Melilla, España",
+    "nacionalidad": "Española"
+   },
+   "trayectoria": [
+    {
+     "club": "CD Enrique Soler",
+     "temporadas": "2025 - Presente"
+    },
+    {
+     "club": "CD Enrique Soler (Cantera)",
+     "temporadas": "Cantera"
+    }
+   ],
+   "statsDetalle": {
+    "min": "19:01",
+    "val": "18,2",
+    "t2": "71,4%",
+    "tc": "62,5%",
+    "t3": "55,6%",
+    "tl": "78,6%",
+    "rob": "1,2",
+    "tap": "0,8"
+   },
+   "pj": 4,
+   "ppg": "15,2",
+   "rpg": "4,8",
+   "apg": "1,8",
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 4,
+   "nombre": "Ednilson Andrade",
+   "pos": "Ala-Pívot",
+   "cap": false,
+   "foto": "",
+   "ficha": {},
+   "trayectoria": [],
+   "pj": 9,
+   "ppg": "10,4",
+   "rpg": "7,4",
+   "apg": "0,7",
+   "statsDetalle": {
+    "min": "20:25",
+    "val": "10,2",
+    "t2": "47,7%",
+    "tc": "37,8%",
+    "t3": "28,3%",
+    "tl": "68,4%",
+    "rob": "1,1",
+    "tap": "0,3"
+   },
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 18,
+   "nombre": "Miracle Bamadu",
+   "pos": "Ala-Pívot",
+   "cap": false,
+   "foto": "jugadores/MIRACLE.jpg",
+   "ficha": {
+    "edad": "20 años",
+    "nacimiento": "Nigeria",
+    "nacionalidad": "Nigeriana"
+   },
+   "trayectoria": [
+    {
+     "club": "CD Enrique Soler",
+     "temporadas": "2026 - Presente"
+    },
+    {
+     "club": "Jaén Paraíso Interior · CB Andújar",
+     "temporadas": "2025/26"
+    },
+    {
+     "club": "Nigeria (Origen)",
+     "temporadas": "Formación"
+    }
+   ],
+   "statsDetalle": {
+    "min": "17:53",
+    "val": "9,6",
+    "t2": "50,0%",
+    "tc": "42,2%",
+    "t3": "32,1%",
+    "tl": "57,7%",
+    "rob": "0,6",
+    "tap": "0,5"
+   },
+   "pj": 8,
+   "ppg": "9,8",
+   "rpg": "5,1",
+   "apg": "0,2",
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 15,
+   "nombre": "Manuel Crujeiras",
+   "pos": "Pívot",
+   "cap": false,
+   "foto": "",
+   "ficha": {},
+   "trayectoria": [],
+   "statsDetalle": {
+    "min": "12:30",
+    "val": "2,8",
+    "t2": "41,7%",
+    "tc": "41,7%",
+    "t3": "—",
+    "tl": "50,0%",
+    "rob": "0,2",
+    "tap": "0,3"
+   },
+   "pj": 9,
+   "ppg": "4,1",
+   "rpg": "2,7",
+   "apg": "0,1",
+   "_pendiente": "Ficha (altura, edad, procedencia) y foto de retrato",
+   "temporadaStats": "2026-27"
+  },
+  {
+   "num": 43,
+   "nombre": "Juan Martín",
+   "pos": "Pívot",
+   "cap": false,
+   "foto": "jugadores/JUAN.jpg",
+   "ficha": {
+    "altura": "2,08 m",
+    "peso": "98 kg",
+    "edad": "21 años",
+    "nacimiento": "13 abr 2005",
+    "nacionalidad": "Española"
+   },
+   "trayectoria": [
+    {
+     "club": "CD Enrique Soler",
+     "temporadas": "2026 - Presente"
+    },
+    {
+     "club": "CB Novaschool",
+     "temporadas": "2024 - 2026"
+    }
+   ],
+   "statsDetalle": {
+    "min": "21:07",
+    "val": "11,7",
+    "t2": "51,7%",
+    "tc": "51,7%",
+    "t3": "—",
+    "tl": "47,4%",
+    "rob": "0,1",
+    "tap": "0,8"
+   },
+   "pj": 9,
+   "ppg": "7,9",
+   "rpg": "7,2",
+   "apg": "0,9",
+   "temporadaStats": "2026-27"
+  }
+ ],
+ "staff": [
+  {
+   "nombre": "Daniel Terrón García",
+   "rol": "Entrenador Principal",
+   "icon": "🏀"
+  },
+  {
+   "nombre": "Juan Antonio López Álvarez",
+   "rol": "Entrenador Ayudante",
+   "icon": "📋"
+  },
+  {
+   "nombre": "Miguel Martínez Duarte",
+   "rol": "Preparador Físico",
+   "icon": "💪"
+  }
+ ]
 }

@@ -118,14 +118,27 @@ function clasif(){ return (D.partidos&&D.partidos.clasificacion)||[]; }
 function jugadores(){ return (D.plantilla&&D.plantilla.items)||[]; }
 function staff(){ return (D.plantilla&&D.plantilla.staff)||[]; }
 function noticias(){ return (D.noticias&&D.noticias.items)||[]; }
-function proximo(){
-  var ahora=new Date(), lista=partidos();
-  for(var i=0;i<lista.length;i++){
-    var d=fchDate(lista[i].fecha, lista[i].hora||'23:59');
-    if(d && d>=ahora) return lista[i];
-  }
-  return null;
+
+// Contrato FEB: marcador actual y compatibilidad con el formato antiguo.
+function marcador(p){
+  var r=p.resultado, a=typeof r==='string'?r.split(/\s*[-–]\s*/):r&&[r.local,r.visitante];
+  return a&&a.length===2&&a.every(function(x){return x!==null&&x!==''&&Number.isFinite(Number(x));})?a.map(Number):null;
 }
+function resultadoTexto(p){var r=marcador(p);return r?r.join(' - '):'Resultado pendiente';}
+function enCasa(p){return typeof p.casa==='boolean'?p.casa:/enrique soler/i.test(p.local||'');}
+function fechaPartido(p){
+  var f=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(p.fecha||'');
+  if(!f)return null;
+  var h=/^(\d{1,2}):(\d{2})$/.exec(p.hora||'');
+  return new Date(+f[3],+f[2]-1,+f[1],h?+h[1]:23,h?+h[2]:59,h?0:59);
+}
+// Comparamos el horario oficial en la zona del club, también desde el extranjero.
+function ahoraClub(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Madrid'}));}
+function esFuturo(p){var f=fechaPartido(p);return p.estado==='pendiente'&&!marcador(p)&&f&&f>=ahoraClub();}
+function siguientes(ps){return ps.filter(esFuturo).sort(function(a,b){return fechaPartido(a)-fechaPartido(b);});}
+function avisoPartido(p){var f=fechaPartido(p);return !marcador(p)&&f&&f<ahoraClub()?'Resultado pendiente':'Pendiente';}
+
+function proximo(){return siguientes(partidos())[0]||null;}
 function jugados(){ return partidos().filter(function(p){ return p.resultado; }); }
 function lider(campo){
   var mejor=null, mx=-1;
@@ -139,7 +152,7 @@ function lider(campo){
 /* ─── calendario .ics ─── */
 function icsEvento(p){
   var f=String(p.fecha||'').split('/'); if(f.length!==3) return null;
-  var enCasa=esNuestro(p.local), fechas;
+  var enCasaPartido=enCasa(p), fechas;
   if(p.hora){
     var hh=p.hora.split(':');
     var pad=function(n){ return ('0'+n).slice(-2); };
@@ -156,7 +169,7 @@ function icsEvento(p){
   return ['BEGIN:VEVENT','UID:ces-j'+p.jornada+'@cdenriquesoler.com']
     .concat(fechas).concat([
       'SUMMARY:'+p.local+' vs '+p.visitante,
-      'LOCATION:'+(p.pabellon || (enCasa?'Pabellón Guillermo García Pezzi, Melilla':'Por confirmar')),
+      'LOCATION:'+(p.pabellon || (enCasaPartido?'Pabellón Guillermo García Pezzi, Melilla':'Por confirmar')),
       'DESCRIPTION:Jornada '+p.jornada+' · Tercera FEB Grupo D-A'+(p.hora?'':' · hora por confirmar'),
       'END:VEVENT']);
 }
@@ -173,13 +186,13 @@ function bajarIcs(lista, nombre){
   buzz(14);
 }
 function mapa(p){
-  var q = esNuestro(p.local)
+  var q = enCasa(p)
     ? 'Pabellón Guillermo García Pezzi, Melilla'
     : (p.pabellon || p.local);
   window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q),'_blank','noopener');
 }
 function compartir(titulo, texto, url){
-  url = url || 'https://cdenriquesoler.com/primer-equipo.html';
+  url = url || 'https://cdenriquesoler-web.davidaserrafai.workers.dev/primer-equipo.html';
   if(navigator.share){
     navigator.share({title:titulo, text:texto, url:url}).catch(function(){});
   }else if(navigator.clipboard){
@@ -194,9 +207,9 @@ var V = {};
 
 /* ─── INICIO ─── */
 V.inicio = function(){
-  var px=proximo(), js=jugados(), casa=partidos().filter(function(p){ return esNuestro(p.local); });
+  var px=proximo(), js=jugados(), casa=partidos().filter(function(p){ return enCasa(p); });
   var t=(D.plantilla&&D.plantilla.temporada)||'2026-27';
-  var ap=D.apoyo||{}, socio=(ap.socio&&ap.socio.precio)||20;
+  var ap=D.apoyo||{};
   var nots=noticias();
   var dest=nots[0];
 
@@ -207,13 +220,13 @@ V.inicio = function(){
       <h1>MELILLA<br>CIUDAD DEL<br>DEPORTE</h1>
       <p>Temporada ${esc(t)} · Formamos campeones, construimos personas</p>
       <div class="hero-cta">
-        <button class="btn" data-go="club">Hazte del club · ${socio} €</button>
+        <button class="btn" data-go="club">Hazte del club</button>
         <button class="btn out" style="flex:0 0 54px" id="heroShare" aria-label="Compartir">↗</button>
       </div>
     </section>
 
     <div class="sect"><h2>Próximo partido</h2><button data-go="partidos">Calendario →</button></div>
-    ${px ? tarjetaProximo(px) : `<div class="empty"><b>🏀</b>Temporada terminada.<br>Nos vemos la próxima.</div>`}
+    ${px ? tarjetaProximo(px) : `<div class="empty"><b>🏀</b>No hay próximos partidos confirmados. Consulta el calendario.</div>`}
 
     <div class="sect"><h2>La temporada en números</h2></div>
     <div class="mets rev">
@@ -235,8 +248,8 @@ V.inicio = function(){
     <div class="card rev">
       <div class="li"><div class="li-ic">📅</div><div class="li-b"><b>Desde 1996</b><small>30 años formando jugadores en Melilla</small></div></div>
       <div class="li"><div class="li-ic">🏀</div><div class="li-b"><b>${((D.cantera&&D.cantera.equipos)||[]).length} equipos de cantera</b><small>Desde psicomotricidad hasta junior</small></div></div>
-      <div class="li"><div class="li-ic">🏟️</div><div class="li-b"><b>Pabellón Guillermo García Pezzi</b><small>Los partidos en casa, sábados a las 18:00</small></div></div>
-      <button class="li" data-go="club"><div class="li-ic">🧡</div><div class="li-b"><b>Ser del club cuesta ${socio} €</b><small>Toda la temporada ${esc(t)}</small></div><span class="li-a">›</span></button>
+      <div class="li"><div class="li-ic">🏟️</div><div class="li-b"><b>Pabellón Guillermo García Pezzi</b><small>Consulta fecha y hora en cada partido</small></div></div>
+      <button class="li" data-go="club"><div class="li-ic">🧡</div><div class="li-b"><b>Hazte del club</b><small>Toda la temporada ${esc(t)}</small></div><span class="li-a">›</span></button>
     </div>
     ${pie()}`;
 
@@ -248,23 +261,23 @@ V.inicio = function(){
 };
 
 function tarjetaProximo(p){
-  var enCasa=esNuestro(p.local);
-  var d=fchDate(p.fecha, p.hora||'18:00');
-  var rival=enCasa?p.visitante:p.local;
+  var enCasaPartido=enCasa(p);
+  var d=fchDate(p.fecha, p.hora||'00:00');
+  var rival=enCasaPartido?p.visitante:p.local;
   return h`
     <div class="next" id="nextCard">
       <div class="next-top">
         <span class="next-jor">Jornada ${esc(p.jornada)}</span>
-        <span class="chip ${enCasa?'casa':'fuera'}">${enCasa?'🏠 En casa':'✈️ Fuera'}</span>
+        <span class="chip ${enCasaPartido?'casa':'fuera'}">${enCasaPartido?'🏠 En casa':'✈️ Fuera'}</span>
       </div>
       <div class="next-vs">
         <div class="tm">
-          <div class="crest">${enCasa?escudoNuestro():escudoRival(p.local)}</div>
+          <div class="crest">${enCasaPartido?escudoNuestro():escudoRival(p.local)}</div>
           <b>${esc(cortar(p.local))}</b>
         </div>
         <span class="vs">VS</span>
         <div class="tm">
-          <div class="crest">${enCasa?escudoRival(p.visitante):escudoNuestro()}</div>
+          <div class="crest">${enCasaPartido?escudoRival(p.visitante):escudoNuestro()}</div>
           <b>${esc(cortar(p.visitante))}</b>
         </div>
       </div>
@@ -277,7 +290,7 @@ function tarjetaProximo(p){
       <div class="next-when">
         ${d?esc(DIA[d.getDay()]+' '+d.getDate()+' '+MES[d.getMonth()]+' '+d.getFullYear()):''}
         ${p.hora?' · '+esc(p.hora)+'h':' · <b>hora por confirmar</b>'}<br>
-        ${esc(p.pabellon || (enCasa?'Pabellón Guillermo García Pezzi':'Pista del rival'))}
+        ${esc([p.pabellon||'Pabellón pendiente',p.localidad].filter(Boolean).join(' · '))}
       </div>
       <div class="next-act">
         <button data-ics="${esc(p.jornada)}"><i>📅</i>Calendario</button>
@@ -296,11 +309,12 @@ function cortar(n){
 function arrancarCuentaAtras(){
   if(TICK){ clearInterval(TICK); TICK=null; }
   var p=proximo(); if(!p || !$('cdD')) return;
-  var meta=fchDate(p.fecha, p.hora||'18:00'); if(!meta) return;
+  if(!p.hora){$('cd').hidden=true;return;}
+  var meta=fechaPartido(p); if(!meta) return;
   var pon=function(){
-    var ms=meta-new Date();
+    var ms=meta-ahoraClub();
     if(ms<=0){
-      var c=$('cd'); if(c) c.innerHTML='<div class="cd-u" style="grid-column:1/-1"><b style="color:var(--o)">¡HOY SE JUEGA!</b><span>Vamos Soler</span></div>';
+      var c=$('cd'); if(c) c.innerHTML='<div class="cd-u" style="grid-column:1/-1"><b style="color:var(--o)">'+(meta.toDateString()===ahoraClub().toDateString()?'¡HOY SE JUEGA!':'Resultado pendiente')+'</b><span>Vamos Soler</span></div>';
       clearInterval(TICK); TICK=null; return;
     }
     var s=Math.floor(ms/1000), dd=Math.floor(s/86400), hh=Math.floor(s%86400/3600),
@@ -322,29 +336,29 @@ function bloqueLideres(){
         <span class="ldr-tag">${esc(d[1])}</span>
         <div class="ldr-val"><b>${esc(p[d[0]])}</b><i>${esc(d[2])}</i></div>
       </div>
-      <div class="ldr-nm">${esc(p.nombre)}<small>${esc(p.pos)} · #${esc(p.num)}</small></div>
+      <div class="ldr-nm">${esc(p.nombre)}<small>${esc(p.pos)} · #${esc(p.num)} · ${esc(p.temporadaStats||'Estadísticas pendientes')}</small></div>
     </button>`;
   }).join('');
   if(!cards.trim()) return '';
   return h`<div class="sect"><h2>Líderes del equipo</h2><button data-go="plantilla">Plantilla →</button></div>
     <div class="rail">${cards}</div>
-    <p class="lead">Promedios de la temporada pasada en Tercera FEB. Se actualizan cuando arranque la ${esc((D.plantilla&&D.plantilla.temporada)||'26-27')}.</p>`;
+    <p class="lead">La temporada de las estadísticas se indica en cada jugador.</p>`;
 }
 function animarLideres(){}
 function bloqueSiguientes(){
   var ahora=new Date();
   var sig=partidos().filter(function(p){
-    var d=fchDate(p.fecha,p.hora||'23:59'); return d&&d>=ahora;
+    return esFuturo(p);
   }).slice(1,4);
   if(!sig.length) return '';
   return h`<div class="sect"><h2>Y después…</h2></div>
     <div class="card rev">${sig.map(filaPartidoMini).join('')}</div>`;
 }
 function filaPartidoMini(p){
-  var enCasa=esNuestro(p.local), d=fchDate(p.fecha);
+  var enCasaPartido=enCasa(p), d=fchDate(p.fecha);
   return h`<button class="li" data-pt="${esc(p.jornada)}">
-    <div class="li-ic">${enCasa?'🏠':'✈️'}</div>
-    <div class="li-b"><b>${esc(cortar(enCasa?p.visitante:p.local))}</b>
+    <div class="li-ic">${enCasaPartido?'🏠':'✈️'}</div>
+    <div class="li-b"><b>${esc(cortar(enCasaPartido?p.visitante:p.local))}</b>
       <small>J${esc(p.jornada)} · ${d?esc(DIA[d.getDay()]+' '+d.getDate()+' '+MES[d.getMonth()]):''}${p.hora?' · '+esc(p.hora)+'h':''}</small></div>
     <span class="li-a">›</span></button>`;
 }
@@ -387,8 +401,8 @@ function calendario(f){
 function listaPartidos(f){
   var px=proximo();
   var lista=partidos().filter(function(p){
-    if(f==='casa') return esNuestro(p.local);
-    if(f==='fuera') return !esNuestro(p.local);
+    if(f==='casa') return enCasa(p);
+    if(f==='fuera') return !enCasa(p);
     return true;
   });
   if(!lista.length) return '<div class="empty"><b>📅</b>No hay partidos con este filtro.</div>';
@@ -402,20 +416,20 @@ function listaPartidos(f){
   return out;
 }
 function filaPartido(p, esProx){
-  var enCasa=esNuestro(p.local), d=fchDate(p.fecha), rival=enCasa?p.visitante:p.local;
+  var enCasaPartido=enCasa(p), d=fchDate(p.fecha), rival=enCasaPartido?p.visitante:p.local;
   var res='';
   if(p.resultado){
-    var g=String(p.resultado).split('-'), nl=num(g[0]), nv=num(g[1]);
-    var gano = enCasa ? nl>nv : nv>nl;
-    res=h`<div class="mt-r"><b class="${gano?'w':'l'}">${esc(p.resultado)}</b><small class="${gano?'w':'l'}">${gano?'Victoria':'Derrota'}</small></div>`;
+    var g=marcador(p), nl=g[0], nv=g[1];
+    var gano = enCasaPartido ? nl>nv : nv>nl;
+    res=h`<div class="mt-r"><b class="${gano?'w':'l'}">${esc(resultadoTexto(p))}</b><small class="${gano?'w':'l'}">${gano?'Victoria':'Derrota'}</small></div>`;
   }else{
-    res=h`<div class="mt-r"><span class="mt-h">${p.hora?esc(p.hora):'—'}</span><small style="color:var(--dim2)">${p.hora?'':'s/h'}</small></div>`;
+    res=h`<div class="mt-r"><span class="mt-h">${p.hora?esc(p.hora):'—'}</span><small style="color:var(--dim2)">${esc(avisoPartido(p))}</small></div>`;
   }
-  return h`<button class="mt ${esProx?'nx':''}" data-pt="${esc(p.jornada)}">
+  return h`<${p.resultado&&p.idFeb?'a href="../partido.html?id='+encodeURIComponent(p.idFeb)+'"':'button'} class="mt ${esProx?'nx':''}" ${p.resultado&&p.idFeb?'':'data-pt="'+esc(p.jornada)+'"'}>
     <div class="mt-d"><b>${d?d.getDate():'?'}</b><span>${d?esc(MES[d.getMonth()]):''}</span></div>
     <div class="mt-b"><b>${esc(cortar(rival))}</b>
-      <span><em style="font-style:normal;color:var(--dim2)">J${esc(p.jornada)}</em> · ${enCasa?'🏠 Casa':'✈️ Fuera'}${esProx?' · <em style="font-style:normal;color:var(--o);font-weight:800">PRÓXIMO</em>':''}</span></div>
-    ${res}</button>`;
+      <span><em style="font-style:normal;color:var(--dim2)">J${esc(p.jornada)}</em> · ${enCasaPartido?'🏠 Casa':'✈️ Fuera'}${esProx?' · <em style="font-style:normal;color:var(--o);font-weight:800">PRÓXIMO</em>':''}</span><span>${esc([p.hora,p.pabellon,p.localidad].filter(Boolean).join(' · '))}</span></div>
+    ${res}</${p.resultado&&p.idFeb?'a':'button'}>`;
 }
 function tablaClasif(){
   var c=clasif();
@@ -476,18 +490,17 @@ function rejillaJugadores(){
     Toca una ficha para ver los datos completos.</p>`;
 }
 function tarjetaJugador(p){
-  var nuevo=!p.pj;
   return h`<button class="pl rev" data-jug="${esc(p.num)}">
     <div class="pl-ph">
       ${p.foto?img(p.foto,p.nombre):h`<span class="pl-mono">${esc(siglas(p.nombre))}</span>`}
       <span class="pl-num">${esc(p.num)}</span>
-      ${nuevo?'<span class="pl-new">NUEVO</span>':''}
+
     </div>
     <div class="pl-bd">
-      <b>${esc(p.nombre)}</b><span>${esc(p.pos)}</span>
+      <b>${esc(p.nombre)}</b><span>${esc(p.pos)} · Estadísticas ${esc(p.temporadaStats||'PENDIENTE')}</span>
       ${p.pj?h`<div class="pl-st">
         <i><b>${esc(p.ppg||'–')}</b>PTS</i><i><b>${esc(p.rpg||'–')}</b>REB</i><i><b>${esc(p.apg||'–')}</b>AST</i>
-      </div>`:h`<div class="pl-st"><i style="color:var(--o)">Primera temporada en el club</i></div>`}
+      </div>`:h`<div class="pl-st"><i style="color:var(--o)">Estadísticas pendientes</i></div>`}
     </div></button>`;
 }
 function bloqueStaff(){
@@ -511,7 +524,7 @@ function comparador(){
       <select id="cmpB" aria-label="Jugador B">${ops(js[1].num)}</select>
     </div>
     <div class="card pad" id="cmpOut" style="margin-top:12px"></div>
-    <p class="lead">Promedios de la temporada pasada en Tercera FEB.</p>`;
+    <p class="lead">Consulta la temporada de estadísticas en la ficha de cada jugador.</p>`;
 }
 function engancharComparador(){
   var pinta=function(){
@@ -522,9 +535,9 @@ function engancharComparador(){
     var filas=[['ppg','Puntos'],['rpg','Rebotes'],['apg','Asistencias'],['pj','Partidos']];
     var extra=[['val','Valoración'],['min','Minutos']];
     var html=h`<div style="display:grid;grid-template-columns:1fr 62px 1fr;gap:9px;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line)">
-      <div style="text-align:right"><b style="font-size:14px;font-weight:800">${esc(a.nombre)}</b><br><small style="color:var(--dim2);font-size:11px">#${esc(a.num)} · ${esc(a.pos)}</small></div>
+      <div style="text-align:right"><b style="font-size:14px;font-weight:800">${esc(a.nombre)}</b><br><small style="color:var(--dim2);font-size:11px">#${esc(a.num)} · ${esc(a.pos)} · ${esc(a.temporadaStats||'PENDIENTE')}</small></div>
       <div class="cmp-lb">vs</div>
-      <div><b style="font-size:14px;font-weight:800">${esc(b.nombre)}</b><br><small style="color:var(--dim2);font-size:11px">#${esc(b.num)} · ${esc(b.pos)}</small></div>
+      <div><b style="font-size:14px;font-weight:800">${esc(b.nombre)}</b><br><small style="color:var(--dim2);font-size:11px">#${esc(b.num)} · ${esc(b.pos)} · ${esc(b.temporadaStats||'PENDIENTE')}</small></div>
     </div>`;
     filas.forEach(function(f){
       var va=num(a[f[0]]), vb=num(b[f[0]]), mx=Math.max(va,vb)||1;
@@ -593,8 +606,8 @@ var GAL=(function(){
   for(var i=1;i<=50;i++) l.push('foto-'+('00'+i).slice(-3));
   return l.concat(['foto-primer-equipo','foto-pabellon','foto-infantil-nacional','foto-pre-peques',
     'aficion-cantera','mario-gamez-accion','farid-chekri-accion','sergio-curbelo-accion',
-    'demba-sheriff-accion','juan-martin-accion','miracle-bamadu-accion','javi-bosch-accion',
-    'wasim-elotmani-accion','alvaro-bonnemaison-accion','faris-chekri-accion','tomas-liberatore-accion']);
+    'juan-martin-accion','miracle-bamadu-accion','javi-bosch-accion',
+    'wasim-elotmani-accion','faris-chekri-accion','tomas-liberatore-accion']);
 })();
 function galeria(){
   return h`<div class="gal">${GAL.map(function(f,i){
@@ -631,7 +644,7 @@ function cerrarLightbox(){ $('lb').hidden=true; $('lb').innerHTML=''; document.b
 /* ─── CLUB ─── */
 V.club = function(){
   var ap=D.apoyo||{};
-  var so=ap.socio||{precio:20}, en=ap.entrada||{precio:3}, pro=ap.protector, fam=ap.familiar;
+  var so=ap.socio||{}, en=ap.entrada||{}, pro=ap.protector, fam=ap.familiar;
   var wa=ap.whatsapp||'34952699700';
   var cats=(D.categorias&&D.categorias.categorias)||[];
   var eqs=(D.cantera&&D.cantera.equipos)||[];
@@ -641,25 +654,20 @@ V.club = function(){
   main.innerHTML = h`
     <div class="sect" style="margin-top:6px"><h2>Hazte del club</h2></div>
     <div class="ab hi rev">
-      <div class="ab-pr"><b>${esc(so.precio)}</b><i>€</i></div>
       <h3>${esc(so.titulo||'Abono de socio')}</h3>
       <p>${esc(so.periodo||'toda la temporada')}. Entras a todos los partidos en casa y sostienes al club.</p>
       <button class="btn" style="margin-top:13px" id="waSocio">Lo quiero · escribir por WhatsApp</button>
     </div>
     <div class="row2" style="margin-top:9px">
-      <div class="ab rev"><div class="ab-pr"><b>${esc(en.precio)}</b><i>€</i></div>
+      <div class="ab rev">
         <h3 style="font-size:14px">${esc(en.titulo||'Entrada')}</h3><p>${esc(en.periodo||'un partido')}</p></div>
-      ${fam?h`<div class="ab rev"><div class="ab-pr"><b>${esc(fam.precio)}</b><i>€</i></div>
+      ${fam?h`<div class="ab rev">
         <h3 style="font-size:14px">${esc(fam.titulo)}</h3><p>${esc(fam.gancho||'')}</p></div>`:''}
     </div>
     ${pro?h`<div class="ab rev" style="margin-top:9px">
-      <div class="ab-pr"><b>${esc(pro.precio)}</b><i>€</i></div>
       <h3>${esc(pro.titulo)}</h3><p>${esc(pro.gancho||'')}</p>
       ${pro.incluye?h`<ul>${pro.incluye.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')}</ul>`:''}
     </div>`:''}
-    ${ap.bizum?h`<button class="copy" id="copyBizum">
-      <div style="text-align:left"><span style="font-size:10px;font-weight:800;letter-spacing:.09em;color:var(--dim2);text-transform:uppercase">Bizum del club</span>
-        <b style="display:block">${esc(ap.bizum)}</b></div><span>COPIAR</span></button>`:''}
     ${ap.fila0&&ap.fila0.activa?h`<div class="card pad rev" style="margin-top:9px">
       <span class="kick">${esc(ap.fila0.gancho||'Fila 0')}</span>
       <h3 style="font-size:16px;margin-top:5px">${esc(ap.fila0.titulo)}</h3>
@@ -695,7 +703,7 @@ V.club = function(){
 
     <div class="sect"><h2>Dónde estamos</h2></div>
     <div class="card">
-      <button class="li" id="mapPab"><div class="li-ic">🏟️</div><div class="li-b"><b>Pabellón Guillermo García Pezzi</b><small>Los partidos en casa · sábados 18:00</small></div><span class="li-a">›</span></button>
+      <button class="li" id="mapPab"><div class="li-ic">🏟️</div><div class="li-b"><b>Pabellón Guillermo García Pezzi</b><small>Consulta fecha y hora en el calendario</small></div><span class="li-a">›</span></button>
       <button class="li" id="mapSede"><div class="li-ic">📍</div><div class="li-b"><b>Calle Escultor Mustafa Arruf nº 8</b><small>Sede del club · Melilla</small></div><span class="li-a">›</span></button>
       <a class="li" href="https://wa.me/${esc(wa)}" target="_blank" rel="noopener"><div class="li-ic">💬</div><div class="li-b"><b>WhatsApp del club</b><small>Dudas, abonos, inscripciones</small></div><span class="li-a">›</span></a>
       <a class="li" href="mailto:enriquesolergerencia@gmail.com"><div class="li-ic">✉️</div><div class="li-b"><b>enriquesolergerencia@gmail.com</b><small>Correo de gerencia</small></div><span class="li-a">›</span></a>
@@ -704,19 +712,14 @@ V.club = function(){
     <div class="socs">
       <a href="https://instagram.com/c.d.enriquesoler" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
       <a href="https://twitter.com/CAMESoler" target="_blank" rel="noopener" aria-label="X">𝕏</a>
-      <a href="https://cdenriquesoler.com" target="_blank" rel="noopener" aria-label="Web">🌐</a>
+      <a href="https://cdenriquesoler-web.davidaserrafai.workers.dev/" target="_blank" rel="noopener" aria-label="Web">🌐</a>
       <a href="https://baloncestoenvivo.feb.es/" target="_blank" rel="noopener" aria-label="FEB">📊</a>
     </div>
     ${pie()}`;
 
   var waMsg=function(t){ window.open('https://wa.me/'+wa+'?text='+encodeURIComponent(t),'_blank','noopener'); };
-  $('waSocio').onclick=function(){ waMsg('¡Hola! Quiero el abono de socio de la temporada '+((D.plantilla&&D.plantilla.temporada)||'26-27')+' ('+(so.precio)+' €). ¿Cómo lo hago?'); };
+  $('waSocio').onclick=function(){ waMsg('¡Hola! Quiero el abono de socio de la temporada '+((D.plantilla&&D.plantilla.temporada)||'26-27')+'. ¿Cómo lo hago?'); };
   if($('waInscribir')) $('waInscribir').onclick=function(){ waMsg('¡Hola! Quiero información para apuntar a un niño/a a la escuela del CD Enrique Soler.'); };
-  if($('copyBizum')) $('copyBizum').onclick=function(){
-    var n=String(ap.bizum);
-    if(navigator.clipboard) navigator.clipboard.writeText(n).then(function(){ toast('Bizum copiado: '+n); buzz(14); });
-    else toast('Bizum: '+n);
-  };
   $('mapPab').onclick=function(){ mapa({local:'Enrique Soler'}); };
   $('mapSede').onclick=function(){ window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('Calle Escultor Mustafa Arruf 8, Melilla'),'_blank','noopener'); };
   main.querySelectorAll('[data-prod]').forEach(function(b){
@@ -771,11 +774,11 @@ function fichaJugador(numero){
       </div>
       <div style="margin-top:12px">
         <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--dim2);font-weight:750">
-          <span>PUNTOS POR PARTIDO</span><span>${esc(p.ppg)} de ${maxP.toString().replace('.',',')} (tope del equipo)</span></div>
+          <span>PUNTOS POR PARTIDO · ${esc(p.temporadaStats||'PENDIENTE')}</span><span>${esc(p.ppg)} de ${maxP.toString().replace('.',',')} (tope del equipo)</span></div>
         <div class="bar-cmp"><i id="bJ" style="width:0"></i></div>
       </div>`:h`<div class="card pad" style="background:var(--surf2)">
-        <span class="kick">Nueva incorporación</span>
-        <p class="lead" style="margin:5px 0 0">Primera temporada con el Enrique Soler. Aún no tiene promedios en Tercera FEB con nosotros.</p></div>`}
+        <span class="kick">Estadísticas pendientes</span>
+        <p class="lead" style="margin:5px 0 0">No hay promedios disponibles para este jugador.</p></div>`}
 
       ${Object.keys(f).length?h`<div class="fichas">
         ${f.altura?h`<div class="ficha"><span>Altura</span><b>${esc(f.altura)}</b></div>`:''}
@@ -811,13 +814,13 @@ function fichaJugador(numero){
   if($('shJug')) $('shJug').onclick=function(){
     compartir(p.nombre+' · CD Enrique Soler',
       p.nombre+', '+p.pos.toLowerCase()+' del Enrique Soler'+(p.pj?' ('+p.ppg+' puntos por partido)':'')+'.',
-      pagWeb?'https://cdenriquesoler.com/'+pagWeb:null);
+      pagWeb?'https://cdenriquesoler-web.davidaserrafai.workers.dev/'+pagWeb:null);
   };
 }
 /* Enlaza con la página de fichaje/renovación de la web si existe */
 var PAGS=['fichaje-miracle-bamadu','fichaje-juan-martin','renovacion-mario-gamez','renovacion-sergio-curbelo',
-  'renovacion-wasim-elotmani','renovacion-farid-chekri','renovacion-faris-chekri','renovacion-demba-sheriff',
-  'renovacion-javi-bosch','renovacion-tomas-liberatore','renovacion-alvaro-bonnemaison'];
+  'renovacion-wasim-elotmani','renovacion-farid-chekri','renovacion-faris-chekri',
+  'renovacion-javi-bosch','renovacion-tomas-liberatore'];
 function nombreAPagina(nombre){
   var slug=String(nombre||'').toLowerCase()
     .normalize('NFD').replace(/[̀-ͯ]/g,'')
@@ -831,7 +834,8 @@ function nombreAPagina(nombre){
 function fichaPartido(jornada){
   var p=partidos().filter(function(x){ return String(x.jornada)===String(jornada); })[0];
   if(!p) return;
-  var enCasa=esNuestro(p.local), d=fchDate(p.fecha, p.hora||'18:00');
+  var enCasaPartido=enCasa(p), d=fchDate(p.fecha, p.hora||'00:00');
+  if(p.resultado&&p.idFeb){location.href='../partido.html?id='+encodeURIComponent(p.idFeb);return;}
   var cro=((D.cronicas&&D.cronicas.cronicas)||[]).filter(function(c){
     return !c.borrador && String(c.jornada)===String(p.jornada); })[0];
   abrirSheet(h`
@@ -839,14 +843,14 @@ function fichaPartido(jornada){
       <div style="text-align:center;padding:6px 0 14px">
         <span class="kick">Jornada ${esc(p.jornada)} · Tercera FEB</span>
         <div class="next-vs" style="padding:16px 0 4px">
-          <div class="tm"><div class="crest">${enCasa?escudoNuestro():escudoRival(p.local)}</div><b>${esc(cortar(p.local))}</b></div>
-          <span class="vs">${p.resultado?esc(p.resultado):'VS'}</span>
-          <div class="tm"><div class="crest">${enCasa?escudoRival(p.visitante):escudoNuestro()}</div><b>${esc(cortar(p.visitante))}</b></div>
+          <div class="tm"><div class="crest">${enCasaPartido?escudoNuestro():escudoRival(p.local)}</div><b>${esc(cortar(p.local))}</b></div>
+          <span class="vs">${p.resultado?esc(resultadoTexto(p)):esc(avisoPartido(p))}</span>
+          <div class="tm"><div class="crest">${enCasaPartido?escudoRival(p.visitante):escudoNuestro()}</div><b>${esc(cortar(p.visitante))}</b></div>
         </div>
       </div>
       <div class="card">
         <div class="li"><div class="li-ic">📅</div><div class="li-b"><b>${d?esc(DIA[d.getDay()]+' '+d.getDate()+' de '+MESL[d.getMonth()].toLowerCase()+' de '+d.getFullYear()):'Fecha por confirmar'}</b><small>${p.hora?esc(p.hora)+' h':'Hora por confirmar por la FEB'}</small></div></div>
-        <div class="li"><div class="li-ic">${enCasa?'🏠':'✈️'}</div><div class="li-b"><b>${enCasa?'Jugamos en casa':'Jugamos fuera'}</b><small>${esc(p.pabellon||(enCasa?'Pabellón Guillermo García Pezzi':'Pista del rival'))}</small></div></div>
+        <div class="li"><div class="li-ic">${enCasaPartido?'🏠':'✈️'}</div><div class="li-b"><b>${enCasaPartido?'Jugamos en casa':'Jugamos fuera'}</b><small>${esc([p.pabellon||'Pabellón pendiente',p.localidad].filter(Boolean).join(' · '))}</small></div></div>
       </div>
       ${cro?h`<div class="card pad" style="margin-top:9px"><span class="kick">Crónica</span>
         <h3 style="font-size:16px;margin-top:5px">${esc(cro.titular)}</h3>
@@ -881,7 +885,7 @@ function fichaNoticia(i){
       <button class="btn out" style="margin-top:9px" onclick="cerrarSheet()">Cerrar</button>
     </div>`);
   $('nwShr').onclick=function(){
-    compartir(n.titulo, n.titulo, n.enlace?'https://cdenriquesoler.com/'+n.enlace:null);
+    compartir(n.titulo, n.titulo, n.enlace?'https://cdenriquesoler-web.davidaserrafai.workers.dev/'+n.enlace:null);
   };
 }
 
@@ -909,7 +913,7 @@ function pintar(vista, arg){
       t.classList.toggle('is-on', t.dataset.go===vista);
     });
     var subs={inicio:'Tercera FEB · 2026-27',partidos:'Calendario y clasificación',
-      plantilla:'14 jugadores · 2026-27',media:'Noticias y galería',club:'Cantera, abonos y contacto'};
+      plantilla:jugadores().length+' jugadores · '+((D.plantilla&&D.plantilla.temporada)||''),media:'Noticias y galería',club:'Cantera, abonos y contacto'};
     $('barSub').textContent=subs[vista]||'';
     window.scrollTo(0,0);
     revelar();

@@ -1,403 +1,744 @@
 {
-  "_nota": "El primer equipo compite como 'Melilla Ciudad del Deporte Enrique Soler'. Calendario tomado del PDF oficial de la FEB (Tercera FEB Grupo D-A, 27/07/2026): la FEB fija los domingos y el equipo juega el SÁBADO, por eso las fechas van un día antes. Los partidos en casa son sábados a las 18:00 en el Pabellón Guillermo García Pezzi. Las jornadas 1 y 14 son de descanso y por eso no aparecen.",
-  "temporada": "2026-27",
-  "grupo": "Grupo D-A",
-  "partidos": [
-    {
-      "id": 1,
-      "jornada": 2,
-      "fecha": "10/10/2026",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "La Cartonera Lucentina · Coto · Lucena",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 2,
-      "jornada": 3,
-      "fecha": "17/10/2026",
-      "hora": "",
-      "local": "Baloncesto Comarca de la Axarquía",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 3,
-      "jornada": 4,
-      "fecha": "24/10/2026",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "Surseeds · B. Murgi",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 4,
-      "jornada": 5,
-      "fecha": "31/10/2026",
-      "hora": "",
-      "local": "CDBO Byspania Tíjola",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 5,
-      "jornada": 6,
-      "fecha": "07/11/2026",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "Jaén Paraíso Interior CB",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 6,
-      "jornada": 7,
-      "fecha": "14/11/2026",
-      "hora": "",
-      "local": "Ecoculture CB Almería",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 7,
-      "jornada": 8,
-      "fecha": "21/11/2026",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "Hospital Ochoa CB Marbella",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 8,
-      "jornada": 9,
-      "fecha": "28/11/2026",
-      "hora": "",
-      "local": "Dehesas R. Climanavas Agrometal Peñaroya",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 9,
-      "jornada": 10,
-      "fecha": "05/12/2026",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "CB Novaschool Rincón de la Victoria",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 10,
-      "jornada": 11,
-      "fecha": "12/12/2026",
-      "hora": "",
-      "local": "CB La Zubia",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 11,
-      "jornada": 12,
-      "fecha": "19/12/2026",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "Colegio El Pinar",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 12,
-      "jornada": 13,
-      "fecha": "09/01/2027",
-      "hora": "",
-      "local": "Molina Olea CB Costa Motril",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 13,
-      "jornada": 15,
-      "fecha": "23/01/2027",
-      "hora": "",
-      "local": "La Cartonera Lucentina · Coto · Lucena",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 14,
-      "jornada": 16,
-      "fecha": "30/01/2027",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "Baloncesto Comarca de la Axarquía",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 15,
-      "jornada": 17,
-      "fecha": "06/02/2027",
-      "hora": "",
-      "local": "Surseeds · B. Murgi",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 16,
-      "jornada": 18,
-      "fecha": "13/02/2027",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "CDBO Byspania Tíjola",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 17,
-      "jornada": 19,
-      "fecha": "20/02/2027",
-      "hora": "",
-      "local": "Jaén Paraíso Interior CB",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 18,
-      "jornada": 20,
-      "fecha": "27/02/2027",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "Ecoculture CB Almería",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 19,
-      "jornada": 21,
-      "fecha": "06/03/2027",
-      "hora": "",
-      "local": "Hospital Ochoa CB Marbella",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 20,
-      "jornada": 22,
-      "fecha": "13/03/2027",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "Dehesas R. Climanavas Agrometal Peñaroya",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 21,
-      "jornada": 23,
-      "fecha": "20/03/2027",
-      "hora": "",
-      "local": "CB Novaschool Rincón de la Victoria",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 22,
-      "jornada": 24,
-      "fecha": "03/04/2027",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "CB La Zubia",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 23,
-      "jornada": 25,
-      "fecha": "10/04/2027",
-      "hora": "",
-      "local": "Colegio El Pinar",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "pabellon": "",
-      "estado": "pendiente",
-      "resultado": null
-    },
-    {
-      "id": 24,
-      "jornada": 26,
-      "fecha": "17/04/2027",
-      "hora": "18:00",
-      "local": "Melilla Ciudad del Deporte Enrique Soler",
-      "visitante": "Molina Olea CB Costa Motril",
-      "pabellon": "Pabellón Guillermo García Pezzi",
-      "estado": "pendiente",
-      "resultado": null
-    }
-  ],
-  "clasificacion": [
-    {
-      "pos": 1,
-      "equipo": "Melilla Ciudad del Deporte Enrique Soler",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": true
-    },
-    {
-      "pos": 2,
-      "equipo": "CDBO Byspania Tíjola",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 3,
-      "equipo": "Ecoculture CB Almería",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 4,
-      "equipo": "Surseeds · B. Murgi",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 5,
-      "equipo": "CB La Zubia",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 6,
-      "equipo": "Molina Olea CB Costa Motril",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 7,
-      "equipo": "Hospital Ochoa CB Marbella",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 8,
-      "equipo": "Colegio El Pinar",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 9,
-      "equipo": "CB Novaschool Rincón de la Victoria",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 10,
-      "equipo": "Baloncesto Comarca de la Axarquía",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 11,
-      "equipo": "Jaén Paraíso Interior CB",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 12,
-      "equipo": "Dehesas R. Climanavas Agrometal Peñaroya",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    },
-    {
-      "pos": 13,
-      "equipo": "La Cartonera Lucentina · Coto · Lucena",
-      "pj": 0,
-      "g": 0,
-      "p": 0,
-      "pts": 0,
-      "zona": "normal",
-      "local": false
-    }
-  ]
+ "_nota": "Generado automáticamente desde la FEB (baloncestoenvivo.feb.es) por web_datos_feb.py. No editar a mano: se sobrescribe. La clasificación se calcula con los resultados oficiales (victorias; en empate, enfrentamientos directos y después diferencia de puntos).",
+ "temporada": "2026-27",
+ "grupo": "Grupo D-A",
+ "competicion": "Tercera FEB",
+ "actualizado": "2026-12-08T23:24",
+ "partidos": [
+  {
+   "id": 1,
+   "idFeb": "2536492",
+   "jornada": 2,
+   "fecha": "10/10/2026",
+   "hora": "18:00",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "La Cartonera Lucentina · Coto · Lucena",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "jugado",
+   "resultado": {
+    "local": 104,
+    "visitante": 54
+   },
+   "cuartos": [
+    [
+     34,
+     9
+    ],
+    [
+     18,
+     14
+    ],
+    [
+     26,
+     20
+    ],
+    [
+     26,
+     11
+    ]
+   ],
+   "boxscore": true,
+   "casa": true
+  },
+  {
+   "id": 2,
+   "idFeb": "2536494",
+   "jornada": 3,
+   "fecha": "17/10/2026",
+   "hora": "19:30",
+   "local": "Baloncesto Comarca de la Axarquía",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pabellón Torre del Mar Maestro Salvador Sánchez",
+   "localidad": "Torre del Mar (Málaga)",
+   "estado": "jugado",
+   "resultado": {
+    "local": 67,
+    "visitante": 79
+   },
+   "cuartos": [
+    [
+     19,
+     23
+    ],
+    [
+     14,
+     18
+    ],
+    [
+     18,
+     13
+    ],
+    [
+     16,
+     25
+    ]
+   ],
+   "boxscore": true,
+   "casa": false
+  },
+  {
+   "id": 3,
+   "idFeb": "2536505",
+   "jornada": 4,
+   "fecha": "24/10/2026",
+   "hora": "18:30",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Surseeds · B. Murgi",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "jugado",
+   "resultado": {
+    "local": 85,
+    "visitante": 92
+   },
+   "cuartos": [
+    [
+     20,
+     19
+    ],
+    [
+     24,
+     23
+    ],
+    [
+     22,
+     24
+    ],
+    [
+     19,
+     26
+    ]
+   ],
+   "boxscore": true,
+   "casa": true
+  },
+  {
+   "id": 4,
+   "idFeb": "2536509",
+   "jornada": 5,
+   "fecha": "31/10/2026",
+   "hora": "18:00",
+   "local": "CDBO Byspania Tíjola",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pabellon Municipal Tijola",
+   "localidad": "Tíjola (Almería)",
+   "estado": "jugado",
+   "resultado": {
+    "local": 96,
+    "visitante": 80
+   },
+   "cuartos": [
+    [
+     18,
+     24
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     25,
+     12
+    ],
+    [
+     29,
+     20
+    ]
+   ],
+   "boxscore": true,
+   "casa": false
+  },
+  {
+   "id": 5,
+   "idFeb": "2536518",
+   "jornada": 6,
+   "fecha": "07/11/2026",
+   "hora": "18:30",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Caja Rural Jaén Paraíso Interior CB",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "jugado",
+   "resultado": {
+    "local": 69,
+    "visitante": 72
+   },
+   "cuartos": [
+    [
+     18,
+     16
+    ],
+    [
+     13,
+     24
+    ],
+    [
+     21,
+     18
+    ],
+    [
+     17,
+     14
+    ]
+   ],
+   "boxscore": true,
+   "casa": true
+  },
+  {
+   "id": 6,
+   "idFeb": "2536524",
+   "jornada": 7,
+   "fecha": "15/11/2026",
+   "hora": "13:00",
+   "local": "Ecoculture CB Almería",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pabellón Moisés Ruiz",
+   "localidad": "Almería (Almería)",
+   "estado": "jugado",
+   "resultado": {
+    "local": 78,
+    "visitante": 86
+   },
+   "cuartos": [
+    [
+     20,
+     23
+    ],
+    [
+     22,
+     19
+    ],
+    [
+     21,
+     20
+    ],
+    [
+     15,
+     24
+    ]
+   ],
+   "boxscore": true,
+   "casa": false
+  },
+  {
+   "id": 7,
+   "idFeb": "2536531",
+   "jornada": 8,
+   "fecha": "21/11/2026",
+   "hora": "17:30",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Hospital Ochoa CB Marbella",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "jugado",
+   "resultado": {
+    "local": 99,
+    "visitante": 66
+   },
+   "cuartos": [
+    [
+     27,
+     15
+    ],
+    [
+     30,
+     15
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     17,
+     21
+    ]
+   ],
+   "boxscore": true,
+   "casa": true
+  },
+  {
+   "id": 8,
+   "idFeb": "2536539",
+   "jornada": 9,
+   "fecha": "28/11/2026",
+   "hora": "18:30",
+   "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pdvo. Lourdes Mohedano",
+   "localidad": "Peñarroya-Pueblonuevo (Córdoba)",
+   "estado": "jugado",
+   "resultado": {
+    "local": 75,
+    "visitante": 63
+   },
+   "cuartos": [
+    [
+     19,
+     20
+    ],
+    [
+     16,
+     12
+    ],
+    [
+     26,
+     10
+    ],
+    [
+     14,
+     21
+    ]
+   ],
+   "boxscore": true,
+   "casa": false
+  },
+  {
+   "id": 9,
+   "idFeb": "2536544",
+   "jornada": 10,
+   "fecha": "05/12/2026",
+   "hora": "19:30",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "CB Novaschool Rincón de la Victoria",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "jugado",
+   "resultado": {
+    "local": 86,
+    "visitante": 58
+   },
+   "cuartos": [
+    [
+     17,
+     14
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     23,
+     16
+    ],
+    [
+     30,
+     11
+    ]
+   ],
+   "boxscore": true,
+   "casa": true
+  },
+  {
+   "id": 10,
+   "idFeb": "2536554",
+   "jornada": 11,
+   "fecha": "12/12/2026",
+   "hora": "19:30",
+   "local": "CB La Zubia",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pabellón 11 de Marzo",
+   "localidad": "La Zubia (Granada)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": false
+  },
+  {
+   "id": 11,
+   "idFeb": "2536557",
+   "jornada": 12,
+   "fecha": "19/12/2026",
+   "hora": "17:30",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Colegio El Pinar",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": true
+  },
+  {
+   "id": 12,
+   "idFeb": "2536569",
+   "jornada": 13,
+   "fecha": "10/01/2027",
+   "hora": "12:00",
+   "local": "Molina Olea CB Costa Motril",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pabellon Municipal Motril",
+   "localidad": "Motril (Granada)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": false
+  },
+  {
+   "id": 13,
+   "idFeb": "2536583",
+   "jornada": 15,
+   "fecha": "24/01/2027",
+   "hora": "12:00",
+   "local": "La Cartonera Lucentina · Coto · Lucena",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pabellón Antonio Ruiz Canela Evangelista",
+   "localidad": "Lucena (Córdoba)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": false
+  },
+  {
+   "id": 14,
+   "idFeb": "2536585",
+   "jornada": 16,
+   "fecha": "30/01/2027",
+   "hora": "18:30",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Baloncesto Comarca de la Axarquía",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": true
+  },
+  {
+   "id": 15,
+   "idFeb": "2536596",
+   "jornada": 17,
+   "fecha": "07/02/2027",
+   "hora": "12:00",
+   "local": "Surseeds · B. Murgi",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pab.mun. Deportes El Ejido",
+   "localidad": "El Ejido (Almería)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": false
+  },
+  {
+   "id": 16,
+   "idFeb": "2536600",
+   "jornada": 18,
+   "fecha": "13/02/2027",
+   "hora": "18:30",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "CDBO Byspania Tíjola",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": true
+  },
+  {
+   "id": 17,
+   "idFeb": "2536609",
+   "jornada": 19,
+   "fecha": "21/02/2027",
+   "hora": "18:00",
+   "local": "Caja Rural Jaén Paraíso Interior CB",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Palacio de Deportes Olivo Arena",
+   "localidad": "Jaén (Jaén)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": false
+  },
+  {
+   "id": 18,
+   "idFeb": "2536615",
+   "jornada": 20,
+   "fecha": "27/02/2027",
+   "hora": "20:00",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Ecoculture CB Almería",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": true
+  },
+  {
+   "id": 19,
+   "idFeb": "2536622",
+   "jornada": 21,
+   "fecha": "06/03/2027",
+   "hora": "17:30",
+   "local": "Hospital Ochoa CB Marbella",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pol.bello Horizonte \"carlos Cabezas\"",
+   "localidad": "Marbella (Málaga)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": false
+  },
+  {
+   "id": 20,
+   "idFeb": "2536630",
+   "jornada": 22,
+   "fecha": "13/03/2027",
+   "hora": "17:30",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": true
+  },
+  {
+   "id": 21,
+   "idFeb": "2536635",
+   "jornada": 23,
+   "fecha": "20/03/2027",
+   "hora": "18:30",
+   "local": "CB Novaschool Rincón de la Victoria",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Pabellón Novaschool Añoreta",
+   "localidad": "Rincón de la Victoria (Málaga)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": false
+  },
+  {
+   "id": 22,
+   "idFeb": "2536645",
+   "jornada": 24,
+   "fecha": "03/04/2027",
+   "hora": "18:30",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "CB La Zubia",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": true
+  },
+  {
+   "id": 23,
+   "idFeb": "2536648",
+   "jornada": 25,
+   "fecha": "10/04/2027",
+   "hora": "19:00",
+   "local": "Colegio El Pinar",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "pabellon": "Colegio El Pinar",
+   "localidad": "Alhaurín de la Torre (Málaga)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": false
+  },
+  {
+   "id": 24,
+   "idFeb": "2536660",
+   "jornada": 26,
+   "fecha": "17/04/2027",
+   "hora": "19:00",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Molina Olea CB Costa Motril",
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "localidad": "Melilla (Melilla)",
+   "estado": "pendiente",
+   "resultado": null,
+   "cuartos": [],
+   "boxscore": false,
+   "casa": true
+  }
+ ],
+ "clasificacion": [
+  {
+   "pos": 1,
+   "equipo": "CDBO Byspania Tíjola",
+   "pj": 9,
+   "g": 9,
+   "p": 0,
+   "pts": 18,
+   "pf": 811,
+   "pc": 667,
+   "dif": 144,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 2,
+   "equipo": "Caja Rural Jaén Paraíso Interior CB",
+   "pj": 10,
+   "g": 8,
+   "p": 2,
+   "pts": 18,
+   "pf": 798,
+   "pc": 681,
+   "dif": 117,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 3,
+   "equipo": "Molina Olea CB Costa Motril",
+   "pj": 9,
+   "g": 7,
+   "p": 2,
+   "pts": 16,
+   "pf": 781,
+   "pc": 721,
+   "dif": 60,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 4,
+   "equipo": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+   "pj": 9,
+   "g": 6,
+   "p": 3,
+   "pts": 15,
+   "pf": 733,
+   "pc": 726,
+   "dif": 7,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 5,
+   "equipo": "Melilla Ciudad del Deporte Enrique Soler",
+   "pj": 9,
+   "g": 5,
+   "p": 4,
+   "pts": 14,
+   "pf": 751,
+   "pc": 658,
+   "dif": 93,
+   "zona": "normal",
+   "local": true
+  },
+  {
+   "pos": 6,
+   "equipo": "La Cartonera Lucentina · Coto · Lucena",
+   "pj": 9,
+   "g": 4,
+   "p": 5,
+   "pts": 13,
+   "pf": 652,
+   "pc": 734,
+   "dif": -82,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 7,
+   "equipo": "Baloncesto Comarca de la Axarquía",
+   "pj": 9,
+   "g": 4,
+   "p": 5,
+   "pts": 13,
+   "pf": 629,
+   "pc": 666,
+   "dif": -37,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 8,
+   "equipo": "Ecoculture CB Almería",
+   "pj": 10,
+   "g": 3,
+   "p": 7,
+   "pts": 13,
+   "pf": 711,
+   "pc": 774,
+   "dif": -63,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 9,
+   "equipo": "Colegio El Pinar",
+   "pj": 9,
+   "g": 4,
+   "p": 5,
+   "pts": 13,
+   "pf": 670,
+   "pc": 590,
+   "dif": 80,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 10,
+   "equipo": "CB La Zubia",
+   "pj": 9,
+   "g": 3,
+   "p": 6,
+   "pts": 12,
+   "pf": 691,
+   "pc": 731,
+   "dif": -40,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 11,
+   "equipo": "Hospital Ochoa CB Marbella",
+   "pj": 9,
+   "g": 3,
+   "p": 6,
+   "pts": 12,
+   "pf": 667,
+   "pc": 718,
+   "dif": -51,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 12,
+   "equipo": "Surseeds · B. Murgi",
+   "pj": 8,
+   "g": 3,
+   "p": 5,
+   "pts": 11,
+   "pf": 606,
+   "pc": 671,
+   "dif": -65,
+   "zona": "normal",
+   "local": false
+  },
+  {
+   "pos": 13,
+   "equipo": "CB Novaschool Rincón de la Victoria",
+   "pj": 9,
+   "g": 0,
+   "p": 9,
+   "pts": 9,
+   "pf": 615,
+   "pc": 778,
+   "dif": -163,
+   "zona": "normal",
+   "local": false
+  }
+ ]
 }

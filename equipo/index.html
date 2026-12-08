@@ -174,30 +174,50 @@ function cargar(){
 }
 
 /* ── Vistas ─────────────────────────────────────────────────── */
+
+// Contrato FEB: marcador actual y compatibilidad con el formato antiguo.
+function marcador(p){
+  var r=p.resultado, a=typeof r==='string'?r.split(/\s*[-–]\s*/):r&&[r.local,r.visitante];
+  return a&&a.length===2&&a.every(function(x){return x!==null&&x!==''&&Number.isFinite(Number(x));})?a.map(Number):null;
+}
+function resultadoTexto(p){var r=marcador(p);return r?r.join(' - '):'Resultado pendiente';}
+function enCasa(p){return typeof p.casa==='boolean'?p.casa:/enrique soler/i.test(p.local||'');}
+function fechaPartido(p){
+  var f=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(p.fecha||'');
+  if(!f)return null;
+  var h=/^(\d{1,2}):(\d{2})$/.exec(p.hora||'');
+  return new Date(+f[3],+f[2]-1,+f[1],h?+h[1]:23,h?+h[2]:59,h?0:59);
+}
+// Comparamos el horario oficial en la zona del club, también desde el extranjero.
+function ahoraClub(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Madrid'}));}
+function esFuturo(p){var f=fechaPartido(p);return p.estado==='pendiente'&&!marcador(p)&&f&&f>=ahoraClub();}
+function siguientes(ps){return ps.filter(esFuturo).sort(function(a,b){return fechaPartido(a)-fechaPartido(b);});}
+function avisoPartido(p){var f=fechaPartido(p);return !marcador(p)&&f&&f<ahoraClub()?'Resultado pendiente':'Pendiente';}
+
 function vInicio(){
-  var pend = D.partidos.filter(function(p){ return !p.resultado; });
+  var pend = siguientes(D.partidos);
   var jug  = D.partidos.filter(function(p){ return p.resultado; });
   var p = pend[0] || jug[jug.length-1];
   var h = '';
 
   if(p){
-    var casa = esNuestro(p.local);
+    var casa = enCasa(p);
     var f = (p.fecha||'').split('/');
     h += '<div class="prox">'
       + '<span class="et">'+(pend[0]?'Próximo partido':'Último resultado')+'</span>'
       + '<div class="eq">'+esc(p.local)+'</div>'
-      + '<div class="vs">'+(p.resultado ? esc(p.resultado) : 'VS')+'</div>'
+      + '<div class="vs">'+(p.resultado ? esc(resultadoTexto(p)) : 'VS')+'</div>'
       + '<div class="eq">'+esc(p.visitante)+'</div>'
       + '<div class="meta">'+(casa?'🏟️ En casa':'✈️ Fuera')+' · Jornada '+esc(p.jornada)+' · '+esc(p.fecha)
-        + (p.hora?' · '+esc(p.hora):'') + '</div>';
-    if(pend[0] && f.length===3){
+        + (p.hora?' · '+esc(p.hora):' · Hora pendiente')+' · '+esc([p.pabellon||'Pabellón pendiente',p.localidad].filter(Boolean).join(' · ')) + '</div>';
+    if(pend[0] && p.hora && f.length===3){
       h += '<div class="cuenta" id="cuenta">'
          +   '<div><b id="cD">--</b><span>días</span></div>'
          +   '<div><b id="cH">--</b><span>horas</span></div>'
          +   '<div><b id="cM">--</b><span>min</span></div>'
          + '</div>';
     }
-    h += '</div>';
+    h += (p.resultado&&p.idFeb?'<a href="/partido.html?id='+encodeURIComponent(p.idFeb)+'">Ficha y estadísticas →</a>':'')+'</div>';
   }
 
   var mi = D.clasificacion.filter(function(t){return t.local;})[0];
@@ -233,16 +253,16 @@ function vPartidos(){
 
 function pintaPartidos(filtro){
   var lista = D.partidos.filter(function(p){
-    if(filtro==='casa')  return esNuestro(p.local);
-    if(filtro==='fuera') return esNuestro(p.visitante);
+    if(filtro==='casa')  return enCasa(p);
+    if(filtro==='fuera') return !enCasa(p);
     return true;
   });
   if(!lista.length) return '<div class="vacio">No hay partidos con ese filtro.</div>';
   return lista.map(function(p){
-    var casa=esNuestro(p.local), f=(p.fecha||'').split('/');
+    var casa=enCasa(p), f=(p.fecha||'').split('/');
     var gan=null;
     if(p.resultado){
-      var r=String(p.resultado).split('-').map(Number);
+      var r=marcador(p);
       if(r.length===2) gan = casa ? r[0]>r[1] : r[1]>r[0];
     }
     var nombre=function(n){ return esNuestro(n) ? '<span class="yo">'+esc(n)+'</span>' : esc(n); };
@@ -253,13 +273,14 @@ function pintaPartidos(filtro){
           : '<span>TBD</span>')+'</div>'
       + '<div class="eqs"><div class="j">Jornada '+esc(p.jornada)+'</div>'
       +   '<div class="n">'+nombre(p.local)+' <span style="color:var(--txt3)">vs</span> '+nombre(p.visitante)+'</div>'
-      +   (p.pabellon ? '<div class="pab">📍 '+esc(p.pabellon)+'</div>' : '')
+      +   (p.pabellon ? '<div class="pab">📍 '+esc([p.pabellon,p.localidad].filter(Boolean).join(' · '))+'</div>' : '')
       +   (D.cronicas[p.jornada] ? '<a class="cron" href="/cronica.html?id='+esc(D.cronicas[p.jornada])+'">📝 Leer la crónica →</a>' : '')
+      + (p.resultado&&p.idFeb?'<a class="cron" href="/partido.html?id='+encodeURIComponent(p.idFeb)+'">Ficha y estadísticas →</a>':'')
       + '</div>'
       + '<div class="der">'
-      +   (p.resultado ? '<div class="res">'+esc(p.resultado)+'</div>' : '')
+      +   (p.resultado ? '<div class="res">'+esc(resultadoTexto(p))+'</div>' : '')
       +   '<span class="badge'+(gan===true?' g':gan===false?' p':'')+'">'
-      +     (gan===true?'Victoria':gan===false?'Derrota':'Pendiente')+'</span>'
+      +     (gan===true?'Victoria':gan===false?'Derrota':avisoPartido(p))+'</span>'
       + '</div></div>';
   }).join('');
 }
@@ -276,15 +297,15 @@ function vClasificacion(){
 
 function vPlantilla(){
   if(!D.plantilla.length) return '<div class="vacio">La plantilla aún no está publicada.</div>';
-  return '<div class="tit">Plantilla</div><div class="sub">Temporada 2026-27 · medias de la 2025-26</div>'
+  return '<div class="tit">Plantilla</div><div class="sub">Plantilla del primer equipo</div>'
    + D.plantilla.map(function(j){
        var f=j.ficha||{};
        var stats = (j.pj!==undefined)
          ? '<div class="s"><b>'+esc(j.ppg)+'</b>PTS</div>'
-         : '<div class="s" style="font-size:10px;color:var(--txt3)">Sin partidos<br>en 2025-26</div>';
+         : '<div class="s" style="font-size:10px;color:var(--txt3)">Estadísticas pendientes</div>';
        return '<div class="jug"><div class="d">'+esc(j.num)+'</div>'
         + '<div class="i"><b>'+esc(j.nombre)+'</b><span>'+esc(j.pos)
-        + (f.edad?' · '+esc(f.edad):'')+(f.altura?' · '+esc(f.altura):'')+'</span></div>'
+        + (f.edad?' · '+esc(f.edad):'')+(f.altura?' · '+esc(f.altura):'')+' · Estadísticas '+esc(j.temporadaStats||'PENDIENTE')+'</span></div>'
         + stats + '</div>'; }).join('');
 }
 
@@ -328,13 +349,12 @@ function enlazaFiltros(){
 }
 
 function arrancaCuenta(){
-  var p = D.partidos.filter(function(x){ return !x.resultado; })[0];
+  var p = siguientes(D.partidos)[0];
   if(!p || !document.getElementById('cuenta')) return;
   var f=(p.fecha||'').split('/'); if(f.length!==3) return;
-  var destino=new Date(+f[2], +f[1]-1, +f[0],
-      p.hora? +p.hora.split(':')[0] : 18, p.hora? +(p.hora.split(':')[1]||0) : 0);
+  var destino=fechaPartido(p);
   function pinta(){
-    var ms=destino-Date.now();
+    var ms=destino-ahoraClub();
     var c=document.getElementById('cuenta'); if(!c) return;
     if(ms<=0){ c.style.display='none'; return; }
     var min=Math.floor(ms/60000), hs=Math.floor(min/60);

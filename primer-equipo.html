@@ -433,6 +433,39 @@
     .stat-val-mini{font-family:'Bebas Neue';font-size:22px;color:var(--o);line-height:1;}
     .stat-lbl-mini{font-size:8px;font-weight:700;color:rgba(255,255,255,.3);text-transform:uppercase;margin-top:3px;}
     @media(max-width:768px){.modal-body{grid-template-columns:1fr;gap:24px;padding:24px;}}
+  /* ── Resumen y estadísticas (temporada en curso) ── */
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+  .pe-rec-item{min-width:0}
+  .pe-racha{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;font-size:.5em!important;letter-spacing:0}
+  .pe-racha b{width:1.35em;height:1.35em;border-radius:50%;display:inline-grid;place-items:center;font-family:'Bebas Neue';color:#0b0b0b}
+  .pe-racha b.g{background:#4ade80}.pe-racha b.p{background:rgba(239,68,68,.75)}
+  .match-stats-link{display:inline-block;margin-top:6px;margin-right:12px;font-size:12px;color:var(--o);font-weight:600}
+  .est-equipo{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:28px}
+  .est-kpi{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:16px}
+  .est-kpi b{display:block;font-family:'Bebas Neue';font-size:32px;line-height:1;color:#fff}
+  .est-kpi span{font-size:12px;color:rgba(255,255,255,.5);line-height:1.4;display:block;margin-top:6px}
+  .est-tabla-wrap{overflow-x:auto;border:1px solid rgba(255,255,255,.08);border-radius:12px;-webkit-overflow-scrolling:touch}
+  .est-tabla{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}
+  .est-tabla th,.est-tabla td{padding:10px 8px;text-align:right;border-bottom:1px solid rgba(255,255,255,.06);white-space:nowrap}
+  .est-tabla th{font-family:'Bebas Neue';font-size:15px;letter-spacing:.04em;color:rgba(255,255,255,.55);cursor:pointer;user-select:none;background:rgba(255,255,255,.03)}
+  .est-tabla th.act,.est-tabla th.act .est-sort{color:var(--o)}
+  .est-sort{all:unset;cursor:pointer;font:inherit;letter-spacing:inherit;color:inherit}
+  .est-sort:focus-visible{outline:2px solid var(--o);outline-offset:3px;border-radius:3px}
+  .est-tabla .est-jug{text-align:left;position:sticky;left:0;background:#111;z-index:1}
+  .est-tabla td.est-jug{font-weight:600}
+  .est-tabla td.est-jug small{color:rgba(255,255,255,.4);font-weight:400;margin-right:6px}
+  .est-tabla tr.fuera td{color:rgba(255,255,255,.45)}
+  .est-nota{font-size:12px;color:rgba(255,255,255,.35);margin-top:10px}
+  .est-h3{font-family:'Bebas Neue';font-size:26px;margin:36px 0 14px}
+  .est-lideres{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+  .est-lid{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:16px}
+  .est-lid h4{font-family:'Bebas Neue';font-size:18px;letter-spacing:.04em;color:var(--o);margin-bottom:10px}
+  .est-lid ol{list-style:none;margin:0;padding:0}
+  .est-lid li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.05);font-size:13px}
+  .est-lid li:last-child{border-bottom:0}
+  .est-lid li.nuestro{color:var(--o);font-weight:700}
+  .est-lid li small{display:block;color:rgba(255,255,255,.4);font-weight:400;font-size:11px}
+  .est-lid li b{font-family:'Bebas Neue';font-size:20px}
   </style>
 <script type="application/ld+json">
 {
@@ -594,28 +627,28 @@
 <!-- REF BANNER -->
 <div class="ref-banner">
   <span>✅</span>
-  <strong>Nueva temporada 2026-27 · Tercera FEB Grupo DA</strong>
-  <span>— Calendario 2026-27 ya disponible · Debut en casa el 10 de octubre</span>
+  <strong id="bnTitulo">Tercera FEB · Grupo D-A · 2026-27</strong>
+  <span id="bnTexto">— Cargando resultados…</span>
   <a href="#resultados">📅 Ver el calendario</a>
 </div>
 
-<!-- RECORD STRIP · Nueva temporada 2026-27 -->
+<!-- RECORD STRIP · se rellena con data/partidos.json y data/estadisticas.json -->
 <div class="pe-record">
   <div class="pe-rec-item">
-    <div class="pe-rec-num gold">14</div>
-    <div class="pe-rec-label">Jugadores en plantilla</div>
+    <div class="pe-rec-num gold" id="recPos">—</div>
+    <div class="pe-rec-label">Puesto · Grupo D-A</div>
   </div>
   <div class="pe-rec-item">
-    <div class="pe-rec-num" style="color:#4ade80">7</div>
-    <div class="pe-rec-label">Caras nuevas</div>
+    <div class="pe-rec-num" style="color:#4ade80" id="recBal">—</div>
+    <div class="pe-rec-label">Victorias · Derrotas</div>
   </div>
   <div class="pe-rec-item">
-    <div class="pe-rec-num" style="color:var(--o)">27<span style="font-size:.42em;vertical-align:middle;letter-spacing:.04em;"> JUL</span></div>
-    <div class="pe-rec-label">Sorteo del calendario</div>
+    <div class="pe-rec-num" style="color:var(--o)" id="recPpg">—</div>
+    <div class="pe-rec-label">Puntos por partido</div>
   </div>
   <div class="pe-rec-item">
-    <div class="pe-rec-num">3ª</div>
-    <div class="pe-rec-label">FEB · Grupo DA</div>
+    <div class="pe-rec-num pe-racha" id="recRacha">—</div>
+    <div class="pe-rec-label">Últimos 5 partidos</div>
   </div>
 </div>
 
@@ -625,21 +658,22 @@
   <a href="#noticias"     class="pe-qn-link">📰 Noticias</a>
   <a href="#resultados"   class="pe-qn-link">📅 Calendario</a>
   <a href="#clasificacion" class="pe-qn-link">📊 Clasificación</a>
+  <a href="#estadisticas" class="pe-qn-link">📈 Estadísticas</a>
   <a href="#fanzone"      class="pe-qn-link">🎟️ Ven al partido</a>
 </nav>
 
-<!-- HIGHLIGHTS: ÚLTIMO RESULTADO + PRÓXIMA TEMPORADA -->
+<!-- HIGHLIGHTS: ÚLTIMO RESULTADO + PRÓXIMO PARTIDO (se rellenan con data/partidos.json) -->
 <div class="pe-highlights" style="padding:40px 8%;">
   <div class="pe-highlight-card">
-    <div class="pe-hl-label">Plantilla 2026-27</div>
-    <div class="pe-hl-title">14 JUGADORES<br><em>7 caras nuevas</em></div>
-    <div class="pe-hl-text">La plantilla de la nueva temporada ya está confirmada, con Daniel Terrón de nuevo al frente. Bases, aleros, alas-pívot y pívots listos para competir en la Tercera FEB.</div>
-    <a href="#squad" class="pe-hl-btn">👥 Ver la plantilla</a>
+    <div class="pe-hl-label" id="hlUltEt">Último resultado</div>
+    <div class="pe-hl-title" id="hlUltTit">—</div>
+    <div class="pe-hl-text" id="hlUltTxt">Cargando…</div>
+    <a href="#resultados" class="pe-hl-btn" id="hlUltBtn">📊 Ver el partido</a>
   </div>
   <div class="pe-highlight-card orange">
-    <div class="pe-hl-label">Próxima temporada</div>
-    <div class="pe-hl-title">TEMPORADA<br><em>2026 – 27</em></div>
-    <div class="pe-hl-text">¡Ya hay calendario! El equipo <strong style="color:#fff">debuta en casa el sábado 10 de octubre a las 18:00</strong> ante La Cartonera Lucentina · Coto · Lucena. Todos los partidos en el Pabellón Guillermo García Pezzi se juegan <strong style="color:#fff">los sábados a las 18:00</strong>. ¡Nos vemos allí!</div>
+    <div class="pe-hl-label" id="hlProxEt">Próximo partido</div>
+    <div class="pe-hl-title" id="hlProxTit">—</div>
+    <div class="pe-hl-text" id="hlProxTxt">Cargando…</div>
     <a href="https://wa.me/34952699700?text=Hola!%20Quiero%20recibir%20avisos%20del%20primer%20equipo%20temporada%202026-27." target="_blank" class="pe-hl-btn" rel="noopener">💬 Recibir avisos</a>
   </div>
 </div>
@@ -666,7 +700,7 @@
   <div class="pe-sec-head">
     <h2>Plantilla</h2>
     <div class="pe-sec-line"></div>
-    <span class="pe-sec-head-sub">Temporada 2026-27 · 14 jugadores · las medias son de la 2025-26</span>
+    <span class="pe-sec-head-sub" id="squadSub">Temporada 2026-27</span>
   </div>
   <div class="player-grid" id="playerGrid"></div>
 
@@ -692,7 +726,7 @@
   <div class="pe-sec-head">
     <h2>Calendario y resultados</h2>
     <div class="pe-sec-line"></div>
-    <span class="pe-sec-head-sub">Temporada 2026-27 · Grupo D-A · 24 partidos · En casa, sábados a las 18:00</span>
+    <span class="pe-sec-head-sub">Temporada 2026-27 · Grupo D-A · 24 partidos · horarios oficiales de la FEB</span>
   </div>
 
   <div class="pe-results-wrap">
@@ -716,7 +750,7 @@
       <div class="standings-box">
         <div class="standings-head">
           <h3>Clasificación</h3>
-          <p>Grupo DA · Temporada 2026-27 · Por comenzar</p>
+          <p id="clasifSub">Grupo D-A · Temporada 2026-27</p>
         </div>
         <table class="standings-table">
           <thead>
@@ -727,13 +761,38 @@
           <tbody id="standingsBody"></tbody>
         </table>
         <div class="standings-legend">
-          <div class="leg-i"><div class="leg-dot" style="background:#4ade80"></div>Ascenso</div>
-          <div class="leg-i"><div class="leg-dot" style="background:#FFD166"></div>Playoff</div>
-          <div class="leg-i"><div class="leg-dot" style="background:rgba(239,68,68,.6)"></div>Descenso</div>
+          <div class="leg-i">Puntos FEB: 2 por victoria y 1 por derrota. En empate, enfrentamientos directos.</div>
         </div>
       </div>
     </div>
   </div>
+</section>
+
+<!-- ESTADÍSTICAS · data/estadisticas.json (generado desde la FEB) -->
+<section class="pe-section-alt" id="estadisticas">
+  <div class="pe-sec-head">
+    <h2>Estadísticas</h2>
+    <div class="pe-sec-line"></div>
+    <span class="pe-sec-head-sub" id="estSub">Temporada 2026-27 · datos oficiales de la FEB</span>
+  </div>
+  <div class="est-equipo" id="estEquipo"></div>
+  <div class="est-tabla-wrap">
+    <table class="est-tabla" id="estTabla">
+      <caption class="sr-only">Promedios por jugador del primer equipo</caption>
+      <thead><tr>
+        <th scope="col" class="est-jug">Jugador</th>
+        <th scope="col" data-k="pj">PJ</th><th scope="col" data-k="mpg">MIN</th>
+        <th scope="col" data-k="ppg" class="act">PTS</th><th scope="col" data-k="rpg">REB</th>
+        <th scope="col" data-k="apg">AST</th><th scope="col" data-k="spg">ROB</th><th scope="col" data-k="bpg">TAP</th>
+        <th scope="col" data-k="valpg">VAL</th><th scope="col" data-k="tcp">TC%</th><th scope="col" data-k="t3p">T3%</th>
+        <th scope="col" data-k="tlp">TL%</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p class="est-nota">Promedios por partido jugado. Pulsa una columna para ordenar.</p>
+  <h3 class="est-h3">Líderes del Grupo D-A</h3>
+  <div class="est-lideres" id="estLideres"></div>
 </section>
 
 <!-- FAN ZONE -->
@@ -859,7 +918,7 @@ document.addEventListener('keydown', function(e){
    Sustituir con datos reales de la temporada 2026-27
 ===================================================================== */
 /* ── DATOS: cargados desde /data/*.json vía fetch ── */
-var PLANTILLA = [], STAFF = [], NOTICIAS = [], PARTIDOS = [], CLASIFICACION = [];
+var PLANTILLA = [], STAFF = [], NOTICIAS = [], PARTIDOS = [], CLASIFICACION = [], ACTUALIZADO = '';
 var CRONICAS = {};   // jornada -> id de crónica publicada
 
 /* ── POSITION STYLES ──────────────────────────────────────── */
@@ -874,7 +933,9 @@ var POS = {
 /* ── MESES ── */
 var MESES = ['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'];
 
-function isUs(n){ return n.toLowerCase().includes('enrique soler'); }
+function isUs(n){ return String(n||'').toLowerCase().includes('enrique soler'); }
+/* Todo lo que viene de los JSON (sobre todo lo que sale de la FEB) se escapa antes de ir a innerHTML */
+function esc(v){ return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
 
 /* ── RENDER PLANTILLA ─────────────────────────────────────── */
 function renderPlantilla(){
@@ -882,18 +943,18 @@ function renderPlantilla(){
     var style = POS[p.pos] || POS['Base'];
     var dorsal = p.num !== undefined ? p.num : '—';
     var s = p.stats || {};
-    var statsHtml = (s.pj !== undefined)
+    var temp = p.temporadaStats ? p.temporadaStats.replace(/^20(\d\d)-(\d\d)$/,'$1-$2') : '';
+    var statsHtml = (s.pj)
       ? '<div class="player-stats">'
           +'<div class="player-stat"><div class="player-stat-val">'+s.ppg+'</div><div class="player-stat-lbl">PTS</div></div>'
           +'<div class="player-stat"><div class="player-stat-val">'+s.rpg+'</div><div class="player-stat-lbl">REB</div></div>'
           +'<div class="player-stat"><div class="player-stat-val">'+s.apg+'</div><div class="player-stat-lbl">AST</div></div>'
         +'</div>'
-        +'<span class="player-pj">'+s.pj+' PJ · medias 25-26</span>'
-      : '<span class="player-pj" style="color:rgba(255,154,108,.45)">Sin partidos en 25-26</span>';
-    var etq = p.nombre + ', ' + p.pos + (dorsal!=='—' ? ', dorsal ' + dorsal : '');
-    var etq = p.nombre + ', ' + p.pos + (dorsal!=='—' ? ', dorsal ' + dorsal : '');
+        +'<span class="player-pj">'+s.pj+' PJ · medias '+(temp||'temporada')+'</span>'
+      : '<span class="player-pj" style="color:rgba(255,154,108,.45)">Sin minutos esta temporada</span>';
+    var etq = esc(p.nombre) + ', ' + esc(p.pos) + (dorsal!=='—' ? ', dorsal ' + dorsal : '');
     var foto = p.foto
-      ? '<span class="pc-foto"><img src="'+p.foto+'" alt="" loading="lazy"></span>'
+      ? '<span class="pc-foto"><img src="'+esc(p.foto)+'" alt="" loading="lazy"></span>'
       : '<span class="pc-foto sin"><span class="pc-ghost">'+dorsal+'</span></span>';
     return '<button type="button" class="player-card" onclick="openPlayerModal('+idx+')"'
       +' aria-label="Ver ficha de '+etq+'">'
@@ -902,8 +963,8 @@ function renderPlantilla(){
         +'<span class="pc-dorsal">'+dorsal+'</span>'
       +'</span>'
       +'<span class="player-info">'
-        +'<span class="player-name">'+p.nombre+'</span>'
-        +'<span class="player-pos" style="background:'+style.badge+'33;color:'+style.text+'">'+p.pos+'</span>'
+        +'<span class="player-name">'+esc(p.nombre)+'</span>'
+        +'<span class="player-pos" style="background:'+style.badge+'33;color:'+style.text+'">'+esc(p.pos)+'</span>'
         +(p.cap?'<span class="player-cap">★ Capitán</span>':'')
         +statsHtml
       +'</span>'
@@ -930,7 +991,7 @@ function openPlayerModal(idx) {
   document.getElementById('ficha-nacimiento').textContent = f.nacimiento || '—';
   document.getElementById('ficha-nacionalidad').textContent = f.nacionalidad || '—';
   var trayHtml = (p.trayectoria && p.trayectoria.length)
-    ? p.trayectoria.map(function(t){ return '<div class="tray-item"><div class="tray-years">'+t.temporadas+'</div><div class="tray-club">'+t.club+'</div></div>'; }).join('')
+    ? p.trayectoria.map(function(t){ return '<div class="tray-item"><div class="tray-years">'+esc(t.temporadas)+'</div><div class="tray-club">'+esc(t.club)+'</div></div>'; }).join('')
     : '<div style="font-size:12px;color:rgba(255,255,255,.3)">Historial no disponible</div>';
   document.getElementById('modalTrayectoria').innerHTML = trayHtml;
   var sd = p.statsDetalle || {}; var s = p.stats || {};
@@ -942,13 +1003,13 @@ function openPlayerModal(idx) {
   document.getElementById('stat-det-apg').textContent = s.apg || '—';
   document.getElementById('stat-det-rob').textContent = sd.rob || '—';
   document.getElementById('stat-det-tap').textContent = sd.tap || '—';
-  document.getElementById('pct-t2').textContent = sd.tc || '—';
+  document.getElementById('pct-t2').textContent = sd.t2 || '—';
   document.getElementById('pct-t3').textContent = sd.t3 || '—';
   document.getElementById('pct-tl').textContent = sd.tl || '—';
   // Foto del jugador
   var photoWrap = document.getElementById('modalPhotoWrap');
   if (p.foto) {
-    photoWrap.innerHTML = '<img src="'+p.foto+'" alt="'+p.nombre+'" />';
+    photoWrap.innerHTML = '<img src="'+esc(p.foto)+'" alt="'+esc(p.nombre)+'" />';
   } else {
     photoWrap.innerHTML = '<div class="modal-photo-placeholder"><div class="ph-num">'+dorsal+'</div><div class="ph-lbl">Sin foto</div></div>';
   }
@@ -997,7 +1058,7 @@ function renderStaff(){
   var html = STAFF.map(function(s){
     return '<div class="staff-card">'
       +'<div class="staff-icon">'+s.icon+'</div>'
-      +'<div><div class="staff-name">'+s.nombre+'</div><div class="staff-rol">'+s.rol+'</div></div>'
+      +'<div><div class="staff-name">'+esc(s.nombre)+'</div><div class="staff-rol">'+esc(s.rol)+'</div></div>'
     +'</div>';
   }).join('');
   document.getElementById('staffGrid').innerHTML = html;
@@ -1030,21 +1091,21 @@ function renderNoticias(){
   function tarjetaGrande(n){
     var enlace = n.enlace || n.imagen || '#';
     return '<a class="news-card feat" href="'+enlace+'" style="--tag-color:'+n.color+';--tag-bg:'+n.bg+'">'
-      + (n.imagen ? '<span class="feat-img"><img src="'+n.imagen+'" alt="" loading="lazy"></span>' : '')
+      + (n.imagen ? '<span class="feat-img"><img src="'+esc(n.imagen)+'" alt="" loading="lazy"></span>' : '')
       + '<span class="feat-body">'
-        + '<span class="news-top"><span class="news-tag">'+n.tag+'</span><span class="news-date">'+n.fecha+'</span></span>'
-        + '<span class="news-title" style="font-size:30px">'+n.titulo+'</span>'
-        + '<span class="news-text">'+n.texto+'</span>'
+        + '<span class="news-top"><span class="news-tag">'+esc(n.tag)+'</span><span class="news-date">'+esc(n.fecha)+'</span></span>'
+        + '<span class="news-title" style="font-size:30px">'+esc(n.titulo)+'</span>'
+        + '<span class="news-text">'+esc(n.texto)+'</span>'
       + '</span></a>';
   }
   function tarjetaMini(n, oculta){
     var enlace = n.enlace || n.imagen || '#';
     return '<a class="news-mini'+(oculta?' oculta':'')+'" href="'+enlace+'" style="--tag-color:'+n.color+';--tag-bg:'+n.bg+'">'
-      + (n.imagen ? '<span class="nm-img"><img src="'+n.imagen+'" alt="" loading="lazy"></span>' : '<span class="nm-img"></span>')
+      + (n.imagen ? '<span class="nm-img"><img src="'+esc(n.imagen)+'" alt="" loading="lazy"></span>' : '<span class="nm-img"></span>')
       + '<span class="nm-body">'
-        + '<span class="news-tag">'+n.tag+'</span>'
-        + '<span class="nm-tit">'+n.titulo+'</span>'
-        + '<span class="nm-fecha">'+n.fecha+'</span>'
+        + '<span class="news-tag">'+esc(n.tag)+'</span>'
+        + '<span class="nm-tit">'+esc(n.titulo)+'</span>'
+        + '<span class="nm-fecha">'+esc(n.fecha)+'</span>'
       + '</span></a>';
   }
 
@@ -1081,8 +1142,7 @@ function renderNoticias(){
 /* ── RENDER PARTIDOS ──────────────────────────────────────── */
 function buildMatchCard(p){
   var us = isUs(p.local) ? 'local' : isUs(p.visitante) ? 'visitante' : null;
-  var validFecha = p.fecha && p.fecha !== '—';
-  var parts = validFecha ? p.fecha.split('/') : null;
+  var parts = /^\d{2}\/\d{2}\/\d{4}$/.test(p.fecha||'') ? p.fecha.split('/') : null;
   var dateBlock = parts
     ? '<div class="match-day">'+parts[0]+'</div><div class="match-month">'+MESES[parseInt(parts[1])-1]+'</div>'+(p.hora && p.hora!=='—'?'<div class="match-time">'+p.hora+'</div>':'')
     : '<div style="font-size:11px;color:rgba(255,255,255,.2);text-align:center">TBD</div>';
@@ -1108,14 +1168,15 @@ function buildMatchCard(p){
   return '<div class="'+cls+'" data-tipo="'+tipo+'">'
     +'<div class="match-date">'+dateBlock+'</div>'
     +'<div class="match-teams">'
-      +'<div class="match-jornada">Jornada '+p.jornada+'</div>'
+      +'<div class="match-jornada">Jornada '+esc(p.jornada)+'</div>'
       +'<div class="match-vs">'
-        +'<span class="match-team'+(isUs(p.local)?' us':'')+'">'+p.local+'</span>'
+        +'<span class="match-team'+(isUs(p.local)?' us':'')+'">'+esc(p.local)+'</span>'
         +'<span class="match-sep">vs</span>'
-        +'<span class="match-team'+(isUs(p.visitante)?' us':'')+'">'+p.visitante+'</span>'
+        +'<span class="match-team'+(isUs(p.visitante)?' us':'')+'">'+esc(p.visitante)+'</span>'
       +'</div>'
-      +(p.pabellon?'<div class="match-venue">📍 '+p.pabellon+'</div>':'')
-      +(CRONICAS[p.jornada]?'<a class="match-cronica" href="cronica.html?id='+CRONICAS[p.jornada]+'">📝 Leer la crónica →</a>':'')
+      +(p.pabellon&&p.pabellon!=='PENDIENTE'?'<div class="match-venue">📍 '+esc(p.pabellon)+'</div>':'')
+      +(p.boxscore&&p.idFeb?'<a class="match-stats-link" href="partido.html?id='+encodeURIComponent(p.idFeb)+'">📊 Estadística del partido →</a>':'')
+      +(CRONICAS[p.jornada]?'<a class="match-cronica" href="cronica.html?id='+encodeURIComponent(CRONICAS[p.jornada])+'">📝 Leer la crónica →</a>':'')
     +'</div>'
     +'<div class="match-right">'+result+'</div>'
   +'</div>';
@@ -1136,6 +1197,101 @@ function filterMatches(tipo, btn){
   });
 }
 
+/* ── RESUMEN DE LA TEMPORADA (banner, tira y tarjetas) ───────── */
+function fechaHora(p){
+  if(!/^\d{2}\/\d{2}\/\d{4}$/.test(p.fecha||'')) return null;
+  var f = p.fecha.split('/'), h = (p.hora||'23:59').split(':');
+  return new Date(+f[2], +f[1]-1, +f[0], +h[0]||0, +h[1]||0);
+}
+function ganado(p){
+  var us = isUs(p.local) ? 'local' : 'visitante';
+  return us==='local' ? p.resultado.local>p.resultado.visitante : p.resultado.visitante>p.resultado.local;
+}
+function setTxt(id, v){ var el=document.getElementById(id); if(el) el.textContent=v; }
+function renderResumen(){
+  var porFecha = function(a,b){ var fa=fechaHora(a), fb=fechaHora(b); return (fa?fa.getTime():Infinity)-(fb?fb.getTime():Infinity) || a.jornada-b.jornada; };
+  var jug = PARTIDOS.filter(function(p){ return p.estado==='jugado' && p.resultado; }).sort(porFecha);
+  var ahora = new Date();
+  var pend = PARTIDOS.filter(function(p){ return p.estado!=='jugado'; }).sort(porFecha);
+  var prox = pend.filter(function(p){ return !fechaHora(p) || fechaHora(p) >= new Date(ahora - 3*3600e3); })[0];
+  var sinResultado = pend.filter(function(p){ return fechaHora(p) && fechaHora(p) < new Date(ahora - 3*3600e3); }).length;
+  var yo = CLASIFICACION.filter(function(c){ return c.local; })[0];
+  var ult = jug[jug.length-1];
+  if(yo){
+    setTxt('recPos', yo.pos+'º');
+    setTxt('recBal', yo.g+'-'+yo.p);
+    setTxt('recPpg', yo.pj ? (yo.pf/yo.pj).toFixed(1).replace('.',',') : '—');
+    setTxt('clasifSub', 'Grupo D-A · tras '+yo.pj+' partidos jugados' + (ACTUALIZADO ? ' · actualizada el '+ACTUALIZADO : ''));
+  }
+  var racha = jug.slice(-5).map(function(p){ return ganado(p) ? '<b class="g">V</b>' : '<b class="p">D</b>'; }).join('');
+  var rEl = document.getElementById('recRacha'); if(rEl) rEl.innerHTML = racha || '—';
+  if(ult){
+    var g = ganado(ult), rival = isUs(ult.local) ? ult.visitante : ult.local;
+    setTxt('hlUltEt', 'Último resultado · Jornada '+ult.jornada);
+    document.getElementById('hlUltTit').innerHTML = (g?'VICTORIA':'DERROTA')+'<br><em>'+ult.resultado.local+' – '+ult.resultado.visitante+'</em>';
+    setTxt('hlUltTxt', (isUs(ult.local)?'En casa ante ':'En la pista de ')+rival+', el '+ult.fecha+'.');
+    var b = document.getElementById('hlUltBtn');
+    if(b && ult.boxscore){ b.href = 'partido.html?id='+ult.idFeb; } else if(b){ b.href='#resultados'; b.textContent='📅 Ver resultados'; }
+  }
+  if(prox){
+    var casa = isUs(prox.local), rv = casa ? prox.visitante : prox.local;
+    setTxt('hlProxEt', 'Próximo partido · Jornada '+prox.jornada);
+    document.getElementById('hlProxTit').innerHTML = (casa?'EN CASA':'FUERA')+'<br><em>'+(fechaHora(prox)?esc(prox.fecha.slice(0,5))+(prox.hora?' · '+esc(prox.hora):''):'Fecha por confirmar')+'</em>';
+    setTxt('hlProxTxt', (casa?'Recibimos a ':'Visitamos a ')+rv+(prox.pabellon&&prox.pabellon!=='PENDIENTE'?' · '+prox.pabellon:'')+(prox.localidad&&!casa&&prox.localidad!=='PENDIENTE'?' · '+prox.localidad:'')+'.'
+      + (sinResultado ? ' Hay '+sinResultado+' partido(s) ya jugado(s) con el resultado pendiente de publicar.' : ''));
+  } else if(pend.length){
+    document.getElementById('hlProxTit').innerHTML = 'RESULTADO<br><em>pendiente</em>';
+    setTxt('hlProxTxt', 'Los partidos que quedan ya se han jugado y falta publicar su resultado.');
+  } else {
+    document.getElementById('hlProxTit').innerHTML = 'FIN DE LA<br><em>liga regular</em>';
+    setTxt('hlProxTxt', 'No quedan partidos de liga regular en el calendario.');
+  }
+  var t = yo ? yo.pos+'º con '+yo.g+' victorias y '+yo.p+' derrotas' : '';
+  setTxt('bnTexto', '— ' + t + (prox ? ' · Próximo: '+(isUs(prox.local)?prox.visitante:prox.local)+(fechaHora(prox)?', '+prox.fecha.slice(0,5):'') : ''));
+  setTxt('squadSub', 'Temporada 2026-27 · '+PLANTILLA.length+' jugadores · medias de esta temporada (FEB)');
+}
+
+/* ── ESTADÍSTICAS (data/estadisticas.json) ─────────────────── */
+var EST = null, EST_ORDEN = 'ppg';
+function num(v, d){ return (v===null||v===undefined) ? '—' : Number(v).toFixed(d===undefined?1:d).replace('.',','); }
+function renderEstadisticas(){
+  if(!EST) return;
+  var e = EST.equipo || {};
+  var kpis = [
+    [num(e.ppg), 'Puntos a favor por partido'], [num(e.oppg), 'Puntos en contra por partido'],
+    [(e.net>0?'+':'')+num(e.net), 'Diferencia por 100 posesiones'], [num(e.ritmo), 'Posesiones por partido'],
+    [num(e.efg)+'%', 'Tiro efectivo (eFG%)'], [num(e.t3p)+'%', 'Acierto en triples']
+  ];
+  document.getElementById('estEquipo').innerHTML = kpis.map(function(k){ return '<div class="est-kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>'; }).join('');
+  if(EST.actualizado){ setTxt('estSub', 'Temporada 2026-27 · datos oficiales de la FEB · actualizado el '+EST.actualizado.slice(8,10)+'/'+EST.actualizado.slice(5,7)); }
+  var enPlantilla = {}; PLANTILLA.forEach(function(p){ enPlantilla[p.nombre.toLowerCase()] = 1; });
+  var filas = (EST.jugadores||[]).slice().sort(function(a,b){ return (b[EST_ORDEN]||0)-(a[EST_ORDEN]||0); });
+  document.querySelector('#estTabla tbody').innerHTML = filas.map(function(j){
+    var fuera = !enPlantilla[j.nombre.toLowerCase()];
+    return '<tr'+(fuera?' class="fuera" title="Jugador vinculado (no está en la plantilla)"':'')+'>'
+      +'<td class="est-jug"><small>'+esc(j.dorsal||'')+'</small>'+esc(j.nombre)+'</td>'
+      +'<td>'+j.pj+'</td><td>'+num(j.mpg)+'</td><td>'+num(j.ppg)+'</td><td>'+num(j.rpg)+'</td><td>'+num(j.apg)+'</td>'
+      +'<td>'+num(j.spg)+'</td><td>'+num(j.bpg)+'</td><td>'+num(j.valpg)+'</td>'
+      +'<td>'+num(j.tcp)+'</td><td>'+num(j.t3p)+'</td><td>'+num(j.tlp)+'</td></tr>';
+  }).join('');
+  document.querySelectorAll('#estTabla th[data-k]').forEach(function(th){
+    var b = th.querySelector('button');
+    if(!b){ b = document.createElement('button'); b.type='button'; b.className='est-sort'; b.textContent = th.textContent; th.textContent=''; th.appendChild(b); }
+    th.classList.toggle('act', th.dataset.k===EST_ORDEN);
+    th.setAttribute('aria-sort', th.dataset.k===EST_ORDEN ? 'descending' : 'none');
+    b.setAttribute('aria-label', 'Ordenar por '+b.textContent);
+    b.onclick = function(){ EST_ORDEN = th.dataset.k; renderEstadisticas(); var nb=document.querySelector('#estTabla th[data-k="'+EST_ORDEN+'"] button'); if(nb) nb.focus(); };
+  });
+  var cats = [['pts','Puntos'],['reb','Rebotes'],['ast','Asistencias'],['val','Valoración'],['t3p','Triples (%)'],['rob','Robos']];
+  var L = EST.lideres || {};
+  document.getElementById('estLideres').innerHTML = cats.map(function(c){
+    var lst = L[c[0]] || [];
+    return '<div class="est-lid"><h4>'+c[1]+'</h4><ol>'+lst.map(function(x,i){
+      return '<li'+(x.nuestro?' class="nuestro"':'')+'><span>'+(i+1)+'. '+esc(x.nombre)+'<small>'+esc(x.equipo)+'</small></span><b>'+num(x.valor)+'</b></li>';
+    }).join('')+'</ol></div>';
+  }).join('');
+}
+
 /* ── RENDER CLASIFICACIÓN ─────────────────────────────────── */
 function renderClasificacion(){
   var zColors = { ascenso:'#4ade80', playoff:'#FFD166', normal:'transparent', descenso:'rgba(239,68,68,.6)' };
@@ -1143,7 +1299,7 @@ function renderClasificacion(){
     var pts = t.g*2+t.p;
     return '<tr'+(t.local?' class="us"':'')+'>'
       +'<td><span class="pos-n'+(t.pos<=2?' t':'')+'">'+t.pos+'</span></td>'
-      +'<td><span style="display:inline-block;width:5px;height:14px;border-radius:2px;background:'+zColors[t.zona]+';margin-right:6px;vertical-align:middle"></span>'+t.equipo+'</td>'
+      +'<td><span style="display:inline-block;width:5px;height:14px;border-radius:2px;background:'+zColors[t.zona]+';margin-right:6px;vertical-align:middle"></span>'+esc(t.equipo)+'</td>'
       +'<td>'+t.pj+'</td>'
       +'<td style="color:rgba(74,222,128,.7)">'+t.g+'</td>'
       +'<td style="color:rgba(239,68,68,.5)">'+t.p+'</td>'
@@ -1167,30 +1323,27 @@ function renderApoyo(){
     /* ── Tarjetas ── */
     var tarjetas = [];
     var socio = A.socio, entrada = A.entrada;
-    var unidad = (socio.precio/enCasa).toFixed(2).replace('.',',');
-    tarjetas.push({dest:false, gancho:'', nom:socio.titulo, precio:socio.precio, periodo:socio.periodo,
-      lista:[enCasa+' partidos en casa', 'Sale a '+unidad+' € por partido',
-             'Ahorras '+(enCasa*entrada.precio - socio.precio)+' € frente a pagar suelto'],
+    tarjetas.push({dest:false, gancho:'', nom:socio.titulo, periodo:socio.periodo,
+      lista:[enCasa+' partidos en casa', 'Para toda la temporada', 'Te contamos las condiciones por WhatsApp'],
       btn:'Hacerme socio →',
-      msg:'Hola! Quiero hacerme socio ('+socio.titulo.toLowerCase()+', '+socio.precio+' €) del Melilla Ciudad del Deporte Enrique Soler.'});
+      msg:'Hola! Quiero hacerme socio ('+socio.titulo.toLowerCase()+') del Melilla Ciudad del Deporte Enrique Soler. ¿Cómo lo hago?'});
 
     if(A.familiar) tarjetas.push({dest:false, gancho:A.familiar.gancho, nom:A.familiar.titulo,
-      precio:A.familiar.precio, periodo:A.familiar.periodo, lista:A.familiar.incluye,
+      periodo:A.familiar.periodo, lista:A.familiar.incluye,
       btn:'Quiero el familiar →',
-      msg:'Hola! Me interesa el '+A.familiar.titulo.toLowerCase()+' ('+A.familiar.precio+' €) para venir con la familia.'});
+      msg:'Hola! Me interesa el '+A.familiar.titulo.toLowerCase()+' para venir con la familia.'});
 
     if(A.protector) tarjetas.push({dest:true, gancho:A.protector.gancho, nom:A.protector.titulo,
-      precio:A.protector.precio, periodo:A.protector.periodo, lista:A.protector.incluye,
+      periodo:A.protector.periodo, lista:A.protector.incluye,
       btn:'Ser protector →',
-      msg:'Hola! Quiero el '+A.protector.titulo.toLowerCase()+' ('+A.protector.precio+' €) para apoyar al club.'});
+      msg:'Hola! Quiero el '+A.protector.titulo.toLowerCase()+' para apoyar al club.'});
 
     document.getElementById('apGrid').innerHTML = tarjetas.map(function(t){
       return '<div class="ap-card'+(t.dest?' dest':'')+'">'
-        + (t.gancho ? '<span class="ap-gancho">'+t.gancho+'</span>' : '')
-        + '<div class="ap-nom">'+t.nom+'</div>'
-        + '<div class="ap-precio">'+t.precio+'<span>€</span></div>'
-        + '<div class="ap-periodo">'+t.periodo+'</div>'
-        + '<ul class="ap-lista">'+t.lista.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>'
+        + (t.gancho ? '<span class="ap-gancho">'+esc(t.gancho)+'</span>' : '')
+        + '<div class="ap-nom">'+esc(t.nom)+'</div>'
+        + '<div class="ap-periodo">'+esc(t.periodo)+'</div>'
+        + '<ul class="ap-lista">'+t.lista.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'
         + '<a class="ap-btn'+(t.dest?'':' sec')+'" href="'+wa(t.msg)+'" target="_blank" rel="noopener">'+t.btn+'</a>'
       + '</div>';
     }).join('');
@@ -1205,7 +1358,7 @@ function renderApoyo(){
     }
 
     document.getElementById('apPie').textContent =
-      'Se paga por Bizum al ' + A.bizum + ' o por transferencia. Escríbenos por WhatsApp y te lo explicamos en un minuto.';
+      'Escríbenos por WhatsApp y te explicamos en un minuto cómo hacerte socio o colaborar.';
 
     /* ── Taquilla inversa: ¿hubo partido en casa hace poco? ── */
     var caja = document.getElementById('apInversa');
@@ -1213,7 +1366,7 @@ function renderApoyo(){
     var hoy = new Date(); hoy.setHours(0,0,0,0);
     var ultimo = null;
     PARTIDOS.forEach(function(p){
-      if(!isUs(p.local)) return;
+      if(!isUs(p.local) || p.estado!=='jugado' || !p.resultado) return;
       var f = (p.fecha||'').split('/'); if(f.length!==3) return;
       var d = new Date(+f[2], +f[1]-1, +f[0]);
       var dias = Math.floor((hoy - d)/86400000);
@@ -1224,10 +1377,10 @@ function renderApoyo(){
     if(!ultimo){ caja.hidden = true; return; }
     document.getElementById('apInvTit').textContent = A.inversa.titulo;
     document.getElementById('apInvTxt').textContent = A.inversa.texto;
-    document.getElementById('apInvRef').textContent = A.inversa.referencia;
+    document.getElementById('apInvRef').textContent = A.inversa.referencia || '';
     document.getElementById('apInvBtn').href = wa(
       'Hola! Vengo del partido contra ' + ultimo.visitante + ' del ' + ultimo.fecha
-      + '. Quiero aportar lo que creo que ha valido. ¿Os hago un Bizum al ' + A.bizum + '?');
+      + '. Me gustaría colaborar con el club. ¿Cómo puedo hacerlo?');
     caja.hidden = false;
   }).catch(function(){ /* si falla, la sección se queda como está */ });
 }
@@ -1353,6 +1506,7 @@ Promise.all([
              ficha: p.ficha || {},
              trayectoria: p.trayectoria || [],
              statsDetalle: p.statsDetalle || {},
+             temporadaStats: p.temporadaStats || '',
              foto: p.foto || '' };
   });
   STAFF = pData.staff || [];
@@ -1360,6 +1514,7 @@ Promise.all([
   /* Partidos y clasificación */
   PARTIDOS      = tData.partidos || [];
   CLASIFICACION = tData.clasificacion || [];
+  ACTUALIZADO   = tData.actualizado ? tData.actualizado.slice(8,10)+'/'+tData.actualizado.slice(5,7) : '';
 
   /* Noticias: solo las del primer equipo */
   NOTICIAS = nData.items.filter(function(n){ return n.seccion === 'equipo'; })
@@ -1375,6 +1530,10 @@ Promise.all([
   renderNoticias();
   renderPartidos();
   renderClasificacion();
+  renderResumen();
+  fetch('/data/estadisticas.json').then(function(r){ return r.json(); })
+    .then(function(e){ EST = e; renderEstadisticas(); }).catch(function(){
+      var s = document.getElementById('estadisticas'); if(s) s.hidden = true; });
   renderDatosEstructurados();
   renderFanzone();
   renderApoyo();

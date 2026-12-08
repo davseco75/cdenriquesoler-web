@@ -9,7 +9,7 @@
        pesadas: no tiene sentido volver a bajarlas.
    Al tocar cualquier fichero, subir CACHE.
    ============================================================ */
-const CACHE = 'ces-fan-v3';
+const CACHE = 'ces-fan-v5';
 const SHELL = [
   './','./index.html','./app.css','./app.js','./manifest.webmanifest',
   './icons/icon-192.png','./icons/icon-512.png',

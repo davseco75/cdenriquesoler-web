@@ -1,0 +1,11 @@
+# Archivos del repositorio que Cloudflare NO debe publicar
+.git
+.gitignore
+.assetsignore
+docs
+*.md
+*.sql
+*.command
+*.bak
+*.bak2526
+_inactivas

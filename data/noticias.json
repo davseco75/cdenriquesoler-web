@@ -98,19 +98,6 @@
       "tag": "RENOVACIÓN",
       "color": "#FF6B2B",
       "bg": "rgba(255,107,43,.12)",
-      "titulo": "Demba Sheriff renueva: el poder interior se queda",
-      "texto": "El pívot internacional gambiano Demba Sheriff (21 años) renueva con el CD Enrique Soler. Fue el mejor reboteador (5,0) y taponador (0,9) del equipo la pasada temporada en Tercera FEB, imponiendo su físico en la pintura.",
-      "imagen": "galeria/renovacion-demba-sheriff.jpg",
-      "fecha": "Julio 2026",
-      "enlace": "renovacion-demba-sheriff.html"
-    },
-    {
-      "seccion": "equipo",
-      "tipo": "card",
-      "destacado": true,
-      "tag": "RENOVACIÓN",
-      "color": "#FF6B2B",
-      "bg": "rgba(255,107,43,.12)",
       "titulo": "Javi Bosch renueva: otra joya de la cantera sigue",
       "texto": "El joven alero melillense Javi Bosch, de solo 18 años y producto de la cantera, renueva con el CD Enrique Soler. La pasada temporada fue el más eficaz en el tiro con un 63% en lanzamientos de 2 en Tercera FEB.",
       "imagen": "galeria/renovacion-javi-bosch.jpg",
@@ -129,19 +116,6 @@
       "imagen": "galeria/renovacion-tomas-liberatore.jpg",
       "fecha": "Julio 2026",
       "enlace": "renovacion-tomas-liberatore.html"
-    },
-    {
-      "seccion": "equipo",
-      "tipo": "card",
-      "destacado": true,
-      "tag": "RENOVACIÓN",
-      "color": "#FF6B2B",
-      "bg": "rgba(255,107,43,.12)",
-      "titulo": "Álvaro Bonnemaison renueva: la cantera da un paso más",
-      "texto": "El joven alero canterano Álvaro Bonnemaison (18 años) renueva con el CD Enrique Soler. Producto de la casa, dio sus primeros pasos en el primer equipo la pasada temporada y seguirá creciendo en Tercera FEB.",
-      "imagen": "galeria/renovacion-alvaro-bonnemaison.jpg",
-      "fecha": "Julio 2026",
-      "enlace": "renovacion-alvaro-bonnemaison.html"
     }
   ]
 }

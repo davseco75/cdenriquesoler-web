@@ -1,0 +1,1934 @@
+{
+ "actualizado": "2026-12-08T23:24",
+ "cobertura": {
+  "partidos_jugados": 59,
+  "con_estadistica": 59
+ },
+ "equipo": {
+  "pos": 5,
+  "pj": 9,
+  "g": 5,
+  "p": 4,
+  "pf": 751,
+  "pc": 658,
+  "ppg": 83.4,
+  "oppg": 73.1,
+  "ritmo": 80.9,
+  "ortg": 103.2,
+  "drtg": 90.4,
+  "net": 12.8,
+  "efg": 47.0,
+  "t3p": 32.3,
+  "ftp": 60.2,
+  "ultimos5": [
+   "P",
+   "G",
+   "G",
+   "P",
+   "G"
+  ]
+ },
+ "jugadores": [
+  {
+   "nombre": "Javi Bosch",
+   "clave": "VICENTE BOSCH JAVIER",
+   "dorsal": "13",
+   "pj": 4,
+   "titular": 3,
+   "seg": 4565,
+   "mpg": 19.0,
+   "ppg": 15.2,
+   "rpg": 4.8,
+   "apg": 1.8,
+   "spg": 1.2,
+   "bpg": 0.8,
+   "topg": 2.0,
+   "valpg": 18.2,
+   "mas_menos": 46,
+   "tot": {
+    "pts": 61,
+    "reb": 19,
+    "ast": 7,
+    "rob": 5,
+    "tap": 3,
+    "val": 73
+   },
+   "t2": [
+    10,
+    14
+   ],
+   "t3": [
+    10,
+    18
+   ],
+   "tl": [
+    11,
+    14
+   ],
+   "tc": [
+    20,
+    32
+   ],
+   "t2p": 71.4,
+   "t3p": 55.6,
+   "tlp": 78.6,
+   "tcp": 62.5,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 19.5,
+     "pts": 16,
+     "reb": 7,
+     "ast": 1,
+     "val": 24
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 19.6,
+     "pts": 15,
+     "reb": 2,
+     "ast": 4,
+     "val": 23
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 25.5,
+     "pts": 18,
+     "reb": 7,
+     "ast": 1,
+     "val": 15
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 11.5,
+     "pts": 12,
+     "reb": 3,
+     "ast": 1,
+     "val": 11
+    }
+   ]
+  },
+  {
+   "nombre": "Wasim El Otmani",
+   "clave": "EL OTMANI MOHAMED WASIM",
+   "dorsal": "9",
+   "pj": 9,
+   "titular": 4,
+   "seg": 13957,
+   "mpg": 25.8,
+   "ppg": 12.2,
+   "rpg": 3.1,
+   "apg": 1.3,
+   "spg": 1.4,
+   "bpg": 0.2,
+   "topg": 1.6,
+   "valpg": 8.2,
+   "mas_menos": 53,
+   "tot": {
+    "pts": 110,
+    "reb": 28,
+    "ast": 12,
+    "rob": 13,
+    "tap": 2,
+    "val": 74
+   },
+   "t2": [
+    9,
+    21
+   ],
+   "t3": [
+    23,
+    65
+   ],
+   "tl": [
+    23,
+    36
+   ],
+   "tc": [
+    32,
+    86
+   ],
+   "t2p": 42.9,
+   "t3p": 35.4,
+   "tlp": 63.9,
+   "tcp": 37.2,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 22.9,
+     "pts": 13,
+     "reb": 1,
+     "ast": 5,
+     "val": 13
+    },
+    {
+     "j": 3,
+     "idFeb": "2536494",
+     "rival": "Baloncesto Comarca de la Axarquía",
+     "casa": false,
+     "min": 23.8,
+     "pts": 18,
+     "reb": 5,
+     "ast": 1,
+     "val": 13
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 26.0,
+     "pts": 13,
+     "reb": 4,
+     "ast": 0,
+     "val": 7
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 33.8,
+     "pts": 20,
+     "reb": 3,
+     "ast": 1,
+     "val": 16
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 21.7,
+     "pts": 4,
+     "reb": 3,
+     "ast": 1,
+     "val": 0
+    },
+    {
+     "j": 7,
+     "idFeb": "2536524",
+     "rival": "Ecoculture CB Almería",
+     "casa": false,
+     "min": 31.3,
+     "pts": 14,
+     "reb": 5,
+     "ast": 1,
+     "val": 10
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 19.2,
+     "pts": 4,
+     "reb": 1,
+     "ast": 1,
+     "val": -1
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 28.0,
+     "pts": 14,
+     "reb": 3,
+     "ast": 0,
+     "val": 13
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 25.9,
+     "pts": 10,
+     "reb": 3,
+     "ast": 2,
+     "val": 3
+    }
+   ]
+  },
+  {
+   "nombre": "Ednilson Andrade",
+   "clave": "ANDRADE EDNILSON LUIS AGUIAR",
+   "dorsal": "4",
+   "pj": 9,
+   "titular": 8,
+   "seg": 11027,
+   "mpg": 20.4,
+   "ppg": 10.4,
+   "rpg": 7.4,
+   "apg": 0.7,
+   "spg": 1.1,
+   "bpg": 0.3,
+   "topg": 2.3,
+   "valpg": 10.2,
+   "mas_menos": 24,
+   "tot": {
+    "pts": 94,
+    "reb": 67,
+    "ast": 6,
+    "rob": 10,
+    "tap": 3,
+    "val": 92
+   },
+   "t2": [
+    21,
+    44
+   ],
+   "t3": [
+    13,
+    46
+   ],
+   "tl": [
+    13,
+    19
+   ],
+   "tc": [
+    34,
+    90
+   ],
+   "t2p": 47.7,
+   "t3p": 28.3,
+   "tlp": 68.4,
+   "tcp": 37.8,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 17.2,
+     "pts": 13,
+     "reb": 11,
+     "ast": 1,
+     "val": 15
+    },
+    {
+     "j": 3,
+     "idFeb": "2536494",
+     "rival": "Baloncesto Comarca de la Axarquía",
+     "casa": false,
+     "min": 32.1,
+     "pts": 14,
+     "reb": 8,
+     "ast": 1,
+     "val": 13
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 16.1,
+     "pts": 17,
+     "reb": 7,
+     "ast": 1,
+     "val": 16
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 23.6,
+     "pts": 10,
+     "reb": 8,
+     "ast": 0,
+     "val": 11
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 15.8,
+     "pts": 6,
+     "reb": 4,
+     "ast": 1,
+     "val": 6
+    },
+    {
+     "j": 7,
+     "idFeb": "2536524",
+     "rival": "Ecoculture CB Almería",
+     "casa": false,
+     "min": 17.8,
+     "pts": 7,
+     "reb": 4,
+     "ast": 0,
+     "val": 1
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 21.2,
+     "pts": 18,
+     "reb": 9,
+     "ast": 1,
+     "val": 18
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 16.6,
+     "pts": 0,
+     "reb": 2,
+     "ast": 1,
+     "val": -3
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 23.4,
+     "pts": 9,
+     "reb": 14,
+     "ast": 0,
+     "val": 15
+    }
+   ]
+  },
+  {
+   "nombre": "Miracle Bamadu",
+   "clave": "BAMADU MIRACLE",
+   "dorsal": "18",
+   "pj": 8,
+   "titular": 0,
+   "seg": 8582,
+   "mpg": 17.9,
+   "ppg": 9.8,
+   "rpg": 5.1,
+   "apg": 0.2,
+   "spg": 0.6,
+   "bpg": 0.5,
+   "topg": 1.1,
+   "valpg": 9.6,
+   "mas_menos": 100,
+   "tot": {
+    "pts": 78,
+    "reb": 41,
+    "ast": 2,
+    "rob": 5,
+    "tap": 4,
+    "val": 77
+   },
+   "t2": [
+    18,
+    36
+   ],
+   "t3": [
+    9,
+    28
+   ],
+   "tl": [
+    15,
+    26
+   ],
+   "tc": [
+    27,
+    64
+   ],
+   "t2p": 50.0,
+   "t3p": 32.1,
+   "tlp": 57.7,
+   "tcp": 42.2,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 19.0,
+     "pts": 16,
+     "reb": 4,
+     "ast": 0,
+     "val": 17
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 14.6,
+     "pts": 7,
+     "reb": 4,
+     "ast": 0,
+     "val": 6
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 13.1,
+     "pts": 4,
+     "reb": 4,
+     "ast": 1,
+     "val": 1
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 20.0,
+     "pts": 11,
+     "reb": 4,
+     "ast": 1,
+     "val": 11
+    },
+    {
+     "j": 7,
+     "idFeb": "2536524",
+     "rival": "Ecoculture CB Almería",
+     "casa": false,
+     "min": 26.5,
+     "pts": 15,
+     "reb": 10,
+     "ast": 0,
+     "val": 16
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 14.5,
+     "pts": 13,
+     "reb": 4,
+     "ast": 0,
+     "val": 12
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 15.6,
+     "pts": 0,
+     "reb": 5,
+     "ast": 0,
+     "val": -3
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 19.7,
+     "pts": 12,
+     "reb": 6,
+     "ast": 0,
+     "val": 17
+    }
+   ]
+  },
+  {
+   "nombre": "Mario Gámez",
+   "clave": "GAMEZ SANCHEZ MARIO",
+   "dorsal": "55",
+   "pj": 9,
+   "titular": 9,
+   "seg": 13700,
+   "mpg": 25.4,
+   "ppg": 9.1,
+   "rpg": 3.4,
+   "apg": 6.2,
+   "spg": 0.7,
+   "bpg": 0.0,
+   "topg": 2.1,
+   "valpg": 10.1,
+   "mas_menos": 26,
+   "tot": {
+    "pts": 82,
+    "reb": 31,
+    "ast": 56,
+    "rob": 6,
+    "tap": 0,
+    "val": 91
+   },
+   "t2": [
+    5,
+    12
+   ],
+   "t3": [
+    22,
+    65
+   ],
+   "tl": [
+    6,
+    9
+   ],
+   "tc": [
+    27,
+    77
+   ],
+   "t2p": 41.7,
+   "t3p": 33.8,
+   "tlp": 66.7,
+   "tcp": 35.1,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 20.1,
+     "pts": 9,
+     "reb": 3,
+     "ast": 5,
+     "val": 11
+    },
+    {
+     "j": 3,
+     "idFeb": "2536494",
+     "rival": "Baloncesto Comarca de la Axarquía",
+     "casa": false,
+     "min": 23.4,
+     "pts": 10,
+     "reb": 4,
+     "ast": 7,
+     "val": 11
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 20.4,
+     "pts": 6,
+     "reb": 3,
+     "ast": 5,
+     "val": 4
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 31.3,
+     "pts": 8,
+     "reb": 2,
+     "ast": 8,
+     "val": 5
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 28.9,
+     "pts": 6,
+     "reb": 7,
+     "ast": 8,
+     "val": 12
+    },
+    {
+     "j": 7,
+     "idFeb": "2536524",
+     "rival": "Ecoculture CB Almería",
+     "casa": false,
+     "min": 29.3,
+     "pts": 16,
+     "reb": 5,
+     "ast": 7,
+     "val": 21
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 24.2,
+     "pts": 8,
+     "reb": 3,
+     "ast": 6,
+     "val": 13
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 25.1,
+     "pts": 12,
+     "reb": 2,
+     "ast": 0,
+     "val": 4
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 25.5,
+     "pts": 7,
+     "reb": 2,
+     "ast": 10,
+     "val": 10
+    }
+   ]
+  },
+  {
+   "nombre": "Tomás Liberatore",
+   "clave": "LIBERATORE DARGAM TOMAS",
+   "dorsal": "12",
+   "pj": 9,
+   "titular": 4,
+   "seg": 10871,
+   "mpg": 20.1,
+   "ppg": 8.7,
+   "rpg": 2.9,
+   "apg": 1.8,
+   "spg": 1.7,
+   "bpg": 0.1,
+   "topg": 1.4,
+   "valpg": 8.4,
+   "mas_menos": 64,
+   "tot": {
+    "pts": 78,
+    "reb": 26,
+    "ast": 16,
+    "rob": 15,
+    "tap": 1,
+    "val": 76
+   },
+   "t2": [
+    16,
+    33
+   ],
+   "t3": [
+    12,
+    37
+   ],
+   "tl": [
+    10,
+    20
+   ],
+   "tc": [
+    28,
+    70
+   ],
+   "t2p": 48.5,
+   "t3p": 32.4,
+   "tlp": 50.0,
+   "tcp": 40.0,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 20.1,
+     "pts": 11,
+     "reb": 0,
+     "ast": 0,
+     "val": 10
+    },
+    {
+     "j": 3,
+     "idFeb": "2536494",
+     "rival": "Baloncesto Comarca de la Axarquía",
+     "casa": false,
+     "min": 23.2,
+     "pts": 13,
+     "reb": 4,
+     "ast": 2,
+     "val": 17
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 26.1,
+     "pts": 10,
+     "reb": 5,
+     "ast": 3,
+     "val": 11
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 20.4,
+     "pts": 14,
+     "reb": 2,
+     "ast": 3,
+     "val": 15
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 11.8,
+     "pts": 3,
+     "reb": 4,
+     "ast": 1,
+     "val": 1
+    },
+    {
+     "j": 7,
+     "idFeb": "2536524",
+     "rival": "Ecoculture CB Almería",
+     "casa": false,
+     "min": 13.1,
+     "pts": 3,
+     "reb": 1,
+     "ast": 0,
+     "val": 0
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 18.8,
+     "pts": 7,
+     "reb": 2,
+     "ast": 3,
+     "val": 11
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 25.0,
+     "pts": 5,
+     "reb": 4,
+     "ast": 1,
+     "val": 1
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 22.7,
+     "pts": 12,
+     "reb": 4,
+     "ast": 3,
+     "val": 10
+    }
+   ]
+  },
+  {
+   "nombre": "Juan Martín",
+   "clave": "MARTIN GARCIA JUAN",
+   "dorsal": "43",
+   "pj": 9,
+   "titular": 8,
+   "seg": 11407,
+   "mpg": 21.1,
+   "ppg": 7.9,
+   "rpg": 7.2,
+   "apg": 0.9,
+   "spg": 0.1,
+   "bpg": 0.8,
+   "topg": 1.4,
+   "valpg": 11.7,
+   "mas_menos": 35,
+   "tot": {
+    "pts": 71,
+    "reb": 65,
+    "ast": 8,
+    "rob": 1,
+    "tap": 7,
+    "val": 105
+   },
+   "t2": [
+    31,
+    60
+   ],
+   "t3": [
+    0,
+    0
+   ],
+   "tl": [
+    9,
+    19
+   ],
+   "tc": [
+    31,
+    60
+   ],
+   "t2p": 51.7,
+   "t3p": null,
+   "tlp": 47.4,
+   "tcp": 51.7,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 21.0,
+     "pts": 2,
+     "reb": 7,
+     "ast": 1,
+     "val": 4
+    },
+    {
+     "j": 3,
+     "idFeb": "2536494",
+     "rival": "Baloncesto Comarca de la Axarquía",
+     "casa": false,
+     "min": 24.8,
+     "pts": 6,
+     "reb": 12,
+     "ast": 0,
+     "val": 8
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 13.9,
+     "pts": 9,
+     "reb": 8,
+     "ast": 1,
+     "val": 20
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 21.9,
+     "pts": 14,
+     "reb": 3,
+     "ast": 0,
+     "val": 9
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 23.0,
+     "pts": 2,
+     "reb": 7,
+     "ast": 1,
+     "val": 7
+    },
+    {
+     "j": 7,
+     "idFeb": "2536524",
+     "rival": "Ecoculture CB Almería",
+     "casa": false,
+     "min": 19.9,
+     "pts": 12,
+     "reb": 7,
+     "ast": 1,
+     "val": 20
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 23.8,
+     "pts": 12,
+     "reb": 8,
+     "ast": 3,
+     "val": 21
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 26.0,
+     "pts": 1,
+     "reb": 5,
+     "ast": 0,
+     "val": 1
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 15.8,
+     "pts": 13,
+     "reb": 8,
+     "ast": 1,
+     "val": 15
+    }
+   ]
+  },
+  {
+   "nombre": "Farid Chekri",
+   "clave": "CHEKRI KOURAYCHE FARID",
+   "dorsal": "1",
+   "pj": 6,
+   "titular": 0,
+   "seg": 5699,
+   "mpg": 15.8,
+   "ppg": 7.2,
+   "rpg": 2.8,
+   "apg": 2.2,
+   "spg": 1.0,
+   "bpg": 0.0,
+   "topg": 2.5,
+   "valpg": 6.0,
+   "mas_menos": 53,
+   "tot": {
+    "pts": 43,
+    "reb": 17,
+    "ast": 13,
+    "rob": 6,
+    "tap": 0,
+    "val": 36
+   },
+   "t2": [
+    9,
+    28
+   ],
+   "t3": [
+    7,
+    19
+   ],
+   "tl": [
+    4,
+    5
+   ],
+   "tc": [
+    16,
+    47
+   ],
+   "t2p": 32.1,
+   "t3p": 36.8,
+   "tlp": 80.0,
+   "tcp": 34.0,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 19.9,
+     "pts": 10,
+     "reb": 6,
+     "ast": 3,
+     "val": 12
+    },
+    {
+     "j": 3,
+     "idFeb": "2536494",
+     "rival": "Baloncesto Comarca de la Axarquía",
+     "casa": false,
+     "min": 20.7,
+     "pts": 7,
+     "reb": 4,
+     "ast": 2,
+     "val": 8
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 17.8,
+     "pts": 2,
+     "reb": 0,
+     "ast": 2,
+     "val": -9
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 3.3,
+     "pts": 0,
+     "reb": 1,
+     "ast": 2,
+     "val": 1
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 15.0,
+     "pts": 15,
+     "reb": 3,
+     "ast": 0,
+     "val": 17
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 18.3,
+     "pts": 9,
+     "reb": 3,
+     "ast": 4,
+     "val": 7
+    }
+   ]
+  },
+  {
+   "nombre": "Sergio Curbelo",
+   "clave": "CURBELO MENENDEZ SERGIO",
+   "dorsal": "10",
+   "pj": 9,
+   "titular": 5,
+   "seg": 10656,
+   "mpg": 19.7,
+   "ppg": 6.2,
+   "rpg": 2.3,
+   "apg": 1.0,
+   "spg": 0.9,
+   "bpg": 0.1,
+   "topg": 0.9,
+   "valpg": 4.7,
+   "mas_menos": 4,
+   "tot": {
+    "pts": 56,
+    "reb": 21,
+    "ast": 9,
+    "rob": 8,
+    "tap": 1,
+    "val": 42
+   },
+   "t2": [
+    7,
+    14
+   ],
+   "t3": [
+    10,
+    46
+   ],
+   "tl": [
+    12,
+    17
+   ],
+   "tc": [
+    17,
+    60
+   ],
+   "t2p": 50.0,
+   "t3p": 21.7,
+   "tlp": 70.6,
+   "tcp": 28.3,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 17.1,
+     "pts": 6,
+     "reb": 1,
+     "ast": 1,
+     "val": 3
+    },
+    {
+     "j": 3,
+     "idFeb": "2536494",
+     "rival": "Baloncesto Comarca de la Axarquía",
+     "casa": false,
+     "min": 14.5,
+     "pts": 1,
+     "reb": 3,
+     "ast": 0,
+     "val": -5
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 13.1,
+     "pts": 2,
+     "reb": 2,
+     "ast": 0,
+     "val": 1
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 27.3,
+     "pts": 7,
+     "reb": 3,
+     "ast": 0,
+     "val": 5
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 24.8,
+     "pts": 14,
+     "reb": 1,
+     "ast": 1,
+     "val": 13
+    },
+    {
+     "j": 7,
+     "idFeb": "2536524",
+     "rival": "Ecoculture CB Almería",
+     "casa": false,
+     "min": 19.4,
+     "pts": 6,
+     "reb": 3,
+     "ast": 0,
+     "val": 4
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 21.9,
+     "pts": 6,
+     "reb": 1,
+     "ast": 2,
+     "val": 3
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 23.9,
+     "pts": 12,
+     "reb": 4,
+     "ast": 1,
+     "val": 12
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 15.4,
+     "pts": 2,
+     "reb": 3,
+     "ast": 4,
+     "val": 6
+    }
+   ]
+  },
+  {
+   "nombre": "Miguel Callejon",
+   "clave": "CALLEJON GAMEZ MIGUEL",
+   "dorsal": "5",
+   "pj": 1,
+   "titular": 0,
+   "seg": 483,
+   "mpg": 8.1,
+   "ppg": 6.0,
+   "rpg": 3.0,
+   "apg": 0.0,
+   "spg": 0.0,
+   "bpg": 0.0,
+   "topg": 0.0,
+   "valpg": 6.0,
+   "mas_menos": 0,
+   "tot": {
+    "pts": 6,
+    "reb": 3,
+    "ast": 0,
+    "rob": 0,
+    "tap": 0,
+    "val": 6
+   },
+   "t2": [
+    1,
+    3
+   ],
+   "t3": [
+    1,
+    2
+   ],
+   "tl": [
+    1,
+    1
+   ],
+   "tc": [
+    2,
+    5
+   ],
+   "t2p": 33.3,
+   "t3p": 50.0,
+   "tlp": 100.0,
+   "tcp": 40.0,
+   "log": [
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 8.1,
+     "pts": 6,
+     "reb": 3,
+     "ast": 0,
+     "val": 6
+    }
+   ]
+  },
+  {
+   "nombre": "Manuel Crujeiras",
+   "clave": "CRUJEIRAS MOREIRAS MANUEL",
+   "dorsal": "15",
+   "pj": 9,
+   "titular": 1,
+   "seg": 6746,
+   "mpg": 12.5,
+   "ppg": 4.1,
+   "rpg": 2.7,
+   "apg": 0.1,
+   "spg": 0.2,
+   "bpg": 0.3,
+   "topg": 1.2,
+   "valpg": 2.8,
+   "mas_menos": 13,
+   "tot": {
+    "pts": 37,
+    "reb": 24,
+    "ast": 1,
+    "rob": 2,
+    "tap": 3,
+    "val": 25
+   },
+   "t2": [
+    15,
+    36
+   ],
+   "t3": [
+    0,
+    0
+   ],
+   "tl": [
+    7,
+    14
+   ],
+   "tc": [
+    15,
+    36
+   ],
+   "t2p": 41.7,
+   "t3p": null,
+   "tlp": 50.0,
+   "tcp": 41.7,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 3.3,
+     "pts": 2,
+     "reb": 0,
+     "ast": 0,
+     "val": 0
+    },
+    {
+     "j": 3,
+     "idFeb": "2536494",
+     "rival": "Baloncesto Comarca de la Axarquía",
+     "casa": false,
+     "min": 15.2,
+     "pts": 8,
+     "reb": 3,
+     "ast": 0,
+     "val": 2
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 10.1,
+     "pts": 0,
+     "reb": 1,
+     "ast": 1,
+     "val": -4
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 10.7,
+     "pts": 3,
+     "reb": 3,
+     "ast": 0,
+     "val": 2
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 15.3,
+     "pts": 5,
+     "reb": 4,
+     "ast": 0,
+     "val": 9
+    },
+    {
+     "j": 7,
+     "idFeb": "2536524",
+     "rival": "Ecoculture CB Almería",
+     "casa": false,
+     "min": 17.6,
+     "pts": 10,
+     "reb": 2,
+     "ast": 0,
+     "val": 10
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 16.3,
+     "pts": 2,
+     "reb": 2,
+     "ast": 0,
+     "val": -1
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 12.8,
+     "pts": 3,
+     "reb": 1,
+     "ast": 0,
+     "val": -2
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 11.2,
+     "pts": 4,
+     "reb": 8,
+     "ast": 0,
+     "val": 9
+    }
+   ]
+  },
+  {
+   "nombre": "Faris Chekri",
+   "clave": "CHEKRI KOURAYCHE FARIS",
+   "dorsal": "7",
+   "pj": 9,
+   "titular": 3,
+   "seg": 10004,
+   "mpg": 18.5,
+   "ppg": 3.6,
+   "rpg": 5.2,
+   "apg": 1.6,
+   "spg": 2.1,
+   "bpg": 0.0,
+   "topg": 0.6,
+   "valpg": 7.8,
+   "mas_menos": 46,
+   "tot": {
+    "pts": 32,
+    "reb": 47,
+    "ast": 14,
+    "rob": 19,
+    "tap": 0,
+    "val": 70
+   },
+   "t2": [
+    11,
+    34
+   ],
+   "t3": [
+    1,
+    10
+   ],
+   "tl": [
+    7,
+    16
+   ],
+   "tc": [
+    12,
+    44
+   ],
+   "t2p": 32.4,
+   "t3p": 10.0,
+   "tlp": 43.8,
+   "tcp": 27.3,
+   "log": [
+    {
+     "j": 2,
+     "idFeb": "2536492",
+     "rival": "La Cartonera Lucentina · Coto · Lucena",
+     "casa": true,
+     "min": 19.9,
+     "pts": 6,
+     "reb": 6,
+     "ast": 1,
+     "val": 15
+    },
+    {
+     "j": 3,
+     "idFeb": "2536494",
+     "rival": "Baloncesto Comarca de la Axarquía",
+     "casa": false,
+     "min": 22.3,
+     "pts": 2,
+     "reb": 7,
+     "ast": 4,
+     "val": 12
+    },
+    {
+     "j": 4,
+     "idFeb": "2536505",
+     "rival": "Surseeds · B. Murgi",
+     "casa": true,
+     "min": 22.1,
+     "pts": 4,
+     "reb": 6,
+     "ast": 2,
+     "val": 6
+    },
+    {
+     "j": 5,
+     "idFeb": "2536509",
+     "rival": "CDBO Byspania Tíjola",
+     "casa": false,
+     "min": 14.6,
+     "pts": 0,
+     "reb": 2,
+     "ast": 0,
+     "val": -3
+    },
+    {
+     "j": 6,
+     "idFeb": "2536518",
+     "rival": "Caja Rural Jaén Paraíso Interior CB",
+     "casa": true,
+     "min": 13.2,
+     "pts": 0,
+     "reb": 3,
+     "ast": 2,
+     "val": 4
+    },
+    {
+     "j": 7,
+     "idFeb": "2536524",
+     "rival": "Ecoculture CB Almería",
+     "casa": false,
+     "min": 25.1,
+     "pts": 3,
+     "reb": 10,
+     "ast": 2,
+     "val": 6
+    },
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 16.9,
+     "pts": 11,
+     "reb": 6,
+     "ast": 2,
+     "val": 19
+    },
+    {
+     "j": 9,
+     "idFeb": "2536539",
+     "rival": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "casa": false,
+     "min": 12.0,
+     "pts": 1,
+     "reb": 0,
+     "ast": 0,
+     "val": 1
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 20.6,
+     "pts": 5,
+     "reb": 7,
+     "ast": 1,
+     "val": 10
+    }
+   ]
+  },
+  {
+   "nombre": "Aimar Agnaoui",
+   "clave": "AGNAOUI BERRUEZO AIMAR",
+   "dorsal": "3",
+   "pj": 2,
+   "titular": 0,
+   "seg": 301,
+   "mpg": 2.5,
+   "ppg": 1.5,
+   "rpg": 1.0,
+   "apg": 0.0,
+   "spg": 0.0,
+   "bpg": 0.0,
+   "topg": 0.5,
+   "valpg": 2.0,
+   "mas_menos": 1,
+   "tot": {
+    "pts": 3,
+    "reb": 2,
+    "ast": 0,
+    "rob": 0,
+    "tap": 0,
+    "val": 4
+   },
+   "t2": [
+    0,
+    1
+   ],
+   "t3": [
+    1,
+    1
+   ],
+   "tl": [
+    0,
+    0
+   ],
+   "tc": [
+    1,
+    2
+   ],
+   "t2p": 0.0,
+   "t3p": 100.0,
+   "tlp": null,
+   "tcp": 50.0,
+   "log": [
+    {
+     "j": 8,
+     "idFeb": "2536531",
+     "rival": "Hospital Ochoa CB Marbella",
+     "casa": true,
+     "min": 3.6,
+     "pts": 0,
+     "reb": 2,
+     "ast": 0,
+     "val": 1
+    },
+    {
+     "j": 10,
+     "idFeb": "2536544",
+     "rival": "CB Novaschool Rincón de la Victoria",
+     "casa": true,
+     "min": 1.4,
+     "pts": 3,
+     "reb": 0,
+     "ast": 0,
+     "val": 3
+    }
+   ]
+  }
+ ],
+ "lideres": {
+  "pts": [
+   {
+    "nombre": "Daniel Ogoro",
+    "equipo": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+    "nuestro": false,
+    "valor": 25.0,
+    "pj": 7
+   },
+   {
+    "nombre": "Hugo Marín",
+    "equipo": "CDBO Byspania Tíjola",
+    "nuestro": false,
+    "valor": 21.0,
+    "pj": 9
+   },
+   {
+    "nombre": "Pedro López",
+    "equipo": "Hospital Ochoa CB Marbella",
+    "nuestro": false,
+    "valor": 17.2,
+    "pj": 5
+   },
+   {
+    "nombre": "Adrian Ramirez",
+    "equipo": "Baloncesto Comarca de la Axarquía",
+    "nuestro": false,
+    "valor": 15.9,
+    "pj": 9
+   },
+   {
+    "nombre": "Tyrone Perry",
+    "equipo": "Caja Rural Jaén Paraíso Interior CB",
+    "nuestro": false,
+    "valor": 15.4,
+    "pj": 8
+   }
+  ],
+  "reb": [
+   {
+    "nombre": "Christopher Mortellaro",
+    "equipo": "Hospital Ochoa CB Marbella",
+    "nuestro": false,
+    "valor": 10.6,
+    "pj": 9
+   },
+   {
+    "nombre": "Saviour Edokpayi",
+    "equipo": "CB Novaschool Rincón de la Victoria",
+    "nuestro": false,
+    "valor": 9.8,
+    "pj": 8
+   },
+   {
+    "nombre": "Kehasson Oulai",
+    "equipo": "Surseeds · B. Murgi",
+    "nuestro": false,
+    "valor": 9.3,
+    "pj": 6
+   },
+   {
+    "nombre": "Jorge Rodriguez",
+    "equipo": "CB La Zubia",
+    "nuestro": false,
+    "valor": 8.8,
+    "pj": 8
+   },
+   {
+    "nombre": "Hugo Marín",
+    "equipo": "CDBO Byspania Tíjola",
+    "nuestro": false,
+    "valor": 8.7,
+    "pj": 9
+   }
+  ],
+  "ast": [
+   {
+    "nombre": "Mario Gámez",
+    "equipo": "Melilla Ciudad del Deporte Enrique Soler",
+    "nuestro": true,
+    "valor": 6.2,
+    "pj": 9
+   },
+   {
+    "nombre": "Alejandro López",
+    "equipo": "Hospital Ochoa CB Marbella",
+    "nuestro": false,
+    "valor": 5.6,
+    "pj": 7
+   },
+   {
+    "nombre": "Alonso Ballesteros",
+    "equipo": "CB La Zubia",
+    "nuestro": false,
+    "valor": 4.4,
+    "pj": 9
+   },
+   {
+    "nombre": "Luis Rueda",
+    "equipo": "CDBO Byspania Tíjola",
+    "nuestro": false,
+    "valor": 4.3,
+    "pj": 9
+   },
+   {
+    "nombre": "Kenneth Rodriguez",
+    "equipo": "Baloncesto Comarca de la Axarquía",
+    "nuestro": false,
+    "valor": 3.9,
+    "pj": 9
+   }
+  ],
+  "val": [
+   {
+    "nombre": "Hugo Marín",
+    "equipo": "CDBO Byspania Tíjola",
+    "nuestro": false,
+    "valor": 29.4,
+    "pj": 9
+   },
+   {
+    "nombre": "Daniel Ogoro",
+    "equipo": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+    "nuestro": false,
+    "valor": 27.9,
+    "pj": 7
+   },
+   {
+    "nombre": "Christopher Mortellaro",
+    "equipo": "Hospital Ochoa CB Marbella",
+    "nuestro": false,
+    "valor": 20.0,
+    "pj": 9
+   },
+   {
+    "nombre": "Kehasson Oulai",
+    "equipo": "Surseeds · B. Murgi",
+    "nuestro": false,
+    "valor": 18.5,
+    "pj": 6
+   },
+   {
+    "nombre": "Pedro López",
+    "equipo": "Hospital Ochoa CB Marbella",
+    "nuestro": false,
+    "valor": 17.0,
+    "pj": 5
+   }
+  ],
+  "rob": [
+   {
+    "nombre": "Jaime Llabrés",
+    "equipo": "Molina Olea CB Costa Motril",
+    "nuestro": false,
+    "valor": 2.6,
+    "pj": 9
+   },
+   {
+    "nombre": "Javier Ortega",
+    "equipo": "La Cartonera Lucentina · Coto · Lucena",
+    "nuestro": false,
+    "valor": 2.4,
+    "pj": 9
+   },
+   {
+    "nombre": "Alonso Ballesteros",
+    "equipo": "CB La Zubia",
+    "nuestro": false,
+    "valor": 2.3,
+    "pj": 9
+   },
+   {
+    "nombre": "Jorge Pina",
+    "equipo": "CB La Zubia",
+    "nuestro": false,
+    "valor": 2.2,
+    "pj": 9
+   },
+   {
+    "nombre": "Joaquin Garcia",
+    "equipo": "Colegio El Pinar",
+    "nuestro": false,
+    "valor": 2.2,
+    "pj": 9
+   }
+  ],
+  "tap": [
+   {
+    "nombre": "Daniel Gutiérrez",
+    "equipo": "Baloncesto Comarca de la Axarquía",
+    "nuestro": false,
+    "valor": 2.0,
+    "pj": 8
+   },
+   {
+    "nombre": "Jerónimo Maidana",
+    "equipo": "Baloncesto Comarca de la Axarquía",
+    "nuestro": false,
+    "valor": 1.2,
+    "pj": 9
+   },
+   {
+    "nombre": "Diego Viera",
+    "equipo": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+    "nuestro": false,
+    "valor": 1.0,
+    "pj": 9
+   },
+   {
+    "nombre": "Mamadou Diawara",
+    "equipo": "Molina Olea CB Costa Motril",
+    "nuestro": false,
+    "valor": 1.0,
+    "pj": 9
+   },
+   {
+    "nombre": "Pablo Fernandez",
+    "equipo": "Molina Olea CB Costa Motril",
+    "nuestro": false,
+    "valor": 0.9,
+    "pj": 9
+   }
+  ],
+  "t3p": [
+   {
+    "nombre": "Pedro López",
+    "equipo": "Hospital Ochoa CB Marbella",
+    "nuestro": false,
+    "valor": 52.6,
+    "detalle": "10/19",
+    "pj": 5
+   },
+   {
+    "nombre": "Daniel Ogoro",
+    "equipo": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+    "nuestro": false,
+    "valor": 48.3,
+    "detalle": "14/29",
+    "pj": 7
+   },
+   {
+    "nombre": "Manuel Sanchez",
+    "equipo": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+    "nuestro": false,
+    "valor": 46.7,
+    "detalle": "7/15",
+    "pj": 6
+   },
+   {
+    "nombre": "Euken Hidalgo",
+    "equipo": "CDBO Byspania Tíjola",
+    "nuestro": false,
+    "valor": 45.0,
+    "detalle": "9/20",
+    "pj": 9
+   },
+   {
+    "nombre": "Ailton Lopes",
+    "equipo": "Caja Rural Jaén Paraíso Interior CB",
+    "nuestro": false,
+    "valor": 45.0,
+    "detalle": "9/20",
+    "pj": 9
+   }
+  ]
+ },
+ "fuente": "FEB · baloncestoenvivo.feb.es"
+}

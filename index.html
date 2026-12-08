@@ -912,8 +912,8 @@
       <div class="bs-img" style="background:linear-gradient(135deg,#3D1500,var(--o));display:flex;align-items:center;justify-content:center;font-size:60px;">👥</div>
       <div class="bs-body">
         <div class="bs-tag">Escuela</div>
-        <h4>Abierto el periodo de inscripción en la escuela</h4>
-        <div class="bs-date">📅 Abril 2026</div>
+        <h4>Inscripciones abiertas todo el año en la escuela</h4>
+        <div class="bs-date">📅 Temporada 2026-27</div>
         <a href="inscripciones.html" style="display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:11px;font-weight:700;color:var(--o);text-transform:uppercase;letter-spacing:.1em;">Ver proceso →</a>
       </div>
     </div>
@@ -1047,23 +1047,12 @@
           <div class="cc-icon">🎯</div>
           <div>
             <div class="cc-name">Daniel Terrón García</div>
-            <div class="cc-role">Entrenador principal · Pabellón Guillermo García Pezzi · Sáb. 18:30</div>
+            <div class="cc-role">Entrenador principal · Pabellón Guillermo García Pezzi</div>
           </div>
         </div>
 
         <div class="pwrap-title">Plantilla 2026–27</div>
-        <div class="pro-roster" id="proRoster">
-          <div class="pri"><span class="pri-name">Mario Gámez</span><span class="pri-note">Base · 1,78 m</span></div>
-          <div class="pri"><span class="pri-name">Farid Chekri</span><span class="pri-note">Base · 1.84 m</span></div>
-          <div class="pri"><span class="pri-name">Tomás Liberatore</span><span class="pri-note">Base · 1.95 m</span></div>
-          <div class="pri"><span class="pri-name">Wasim El Otmani</span><span class="pri-note">Alero · 1.87 m</span></div>
-          <div class="pri"><span class="pri-name">Sergio Curbelo</span><span class="pri-note">Alero · 1.96 m</span></div>
-          <div class="pri"><span class="pri-name">Faris Chekri</span><span class="pri-note">Alero · 1.99 m</span></div>
-          <div class="pri"><span class="pri-name">Javi Bosch</span><span class="pri-note">Alero</span></div>
-          <div class="pri"><span class="pri-name">Miracle Bamadu</span><span class="pri-note">Ala-Pívot</span></div>
-          <div class="pri"><span class="pri-name">Ednilson Andrade</span><span class="pri-note">Ala-Pívot</span></div>
-          <div class="pri"><span class="pri-name">Manuel Crujeiras</span><span class="pri-note">Jugador</span></div>
-          <div class="pri"><span class="pri-name">Juan Martín</span><span class="pri-note">Pívot · 2,08 m</span></div>
+        <div class="pro-roster" id="proRoster">Cargando plantilla…
         </div>
       </div>
 
@@ -1799,9 +1788,29 @@ function handleForm(e){
      Bloque independiente para que se ejecute siempre. Si falla la carga
      (p. ej. sin conexión), se mantiene la tabla fija de respaldo del HTML. -->
 <script>
+
+// Contrato FEB: marcador actual y compatibilidad con el formato antiguo.
+function marcador(p){
+  var r=p.resultado, a=typeof r==='string'?r.split(/\s*[-–]\s*/):r&&[r.local,r.visitante];
+  return a&&a.length===2&&a.every(function(x){return x!==null&&x!==''&&Number.isFinite(Number(x));})?a.map(Number):null;
+}
+function resultadoTexto(p){var r=marcador(p);return r?r.join(' - '):'Resultado pendiente';}
+function enCasa(p){return typeof p.casa==='boolean'?p.casa:/enrique soler/i.test(p.local||'');}
+function fechaPartido(p){
+  var f=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(p.fecha||'');
+  if(!f)return null;
+  var h=/^(\d{1,2}):(\d{2})$/.exec(p.hora||'');
+  return new Date(+f[3],+f[2]-1,+f[1],h?+h[1]:23,h?+h[2]:59,h?0:59);
+}
+// Comparamos el horario oficial en la zona del club, también desde el extranjero.
+function ahoraClub(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Madrid'}));}
+function esFuturo(p){var f=fechaPartido(p);return p.estado==='pendiente'&&!marcador(p)&&f&&f>=ahoraClub();}
+function siguientes(ps){return ps.filter(esFuturo).sort(function(a,b){return fechaPartido(a)-fechaPartido(b);});}
+function avisoPartido(p){var f=fechaPartido(p);return !marcador(p)&&f&&f<ahoraClub()?'Resultado pendiente':'Pendiente';}
+
 fetch('/data/partidos.json').then(function(r){return r.json();}).then(function(d){
   var cl = (d && d.clasificacion) || [];
-  if(!cl.length) return;
+
   var body = document.getElementById('febBody');
   if(body){
     body.innerHTML = cl.map(function(t){
@@ -1834,33 +1843,33 @@ fetch('/data/partidos.json').then(function(r){return r.json();}).then(function(d
   var tit  = document.getElementById('proResTitle');
   if(cont && pts.length){
     var esNuestro = function(x){ return /Enrique Soler/i.test(x||''); };
-    var jugados = pts.filter(function(p){ return p.resultado; });
+    var jugados = pts.filter(function(p){ return marcador(p); });
     var lista, proximos = false;
     if(jugados.length){
       lista = jugados.slice(-4).reverse();          // últimos resultados
       if(tit) tit.textContent = 'Últimos resultados';
     } else {
-      lista = pts.filter(function(p){ return p.estado === 'pendiente'; }).slice(0,4);
+      lista = pts.filter(function(p){return !marcador(p);}).slice(0,4);
       proximos = true;
-      if(tit) tit.textContent = 'Próximos partidos';
+      if(tit) tit.textContent = 'Calendario';
     }
     cont.innerHTML = lista.map(function(p){
-      var casa = esNuestro(p.local);
+      var casa = enCasa(p);
       if(proximos){
         return '<div class="pres">'
           +'<div class="pr-teams"><span>'+p.local+'</span>'
-          +'<span class="pr-score">'+(p.hora || 'vs')+'</span>'
+          +'<span class="pr-score">'+(esFuturo(p)?(p.hora || 'Hora pendiente'):avisoPartido(p))+'</span>'
           +'<span>'+p.visitante+'</span></div>'
-          +'<div class="pr-note">'+(casa?'🏟️ Casa':'✈️ Fuera')+' · Jornada '+p.jornada+' · '+p.fecha+'</div>'
+          +'<div class="pr-note">'+(casa?'🏟️ Casa':'✈️ Fuera')+' · Jornada '+p.jornada+' · '+p.fecha+' · '+(p.hora||'Hora pendiente')+' · '+(p.pabellon||'Pabellón pendiente')+(p.localidad?' · '+p.localidad:'')+'</div>'
         +'</div>';
       }
-      var r = String(p.resultado).split('-');
+      var r = marcador(p);
       var nuestros = casa ? +r[0] : +r[1], suyos = casa ? +r[1] : +r[0];
       return '<div class="pres '+(nuestros>suyos?'win':'loss')+'">'
         +'<div class="pr-teams"><span>'+p.local+'</span>'
-        +'<span class="pr-score">'+p.resultado+'</span>'
+        +'<span class="pr-score">'+(p.idFeb?'<a href="partido.html?id='+encodeURIComponent(p.idFeb)+'">'+resultadoTexto(p)+'</a>':resultadoTexto(p))+'</span>'
         +'<span>'+p.visitante+'</span></div>'
-        +'<div class="pr-note">'+(casa?'🏟️ Casa':'✈️ Fuera')+' · Jornada '+p.jornada+' · '+p.fecha+'</div>'
+        +'<div class="pr-note">'+(casa?'🏟️ Casa':'✈️ Fuera')+' · Jornada '+p.jornada+' · '+p.fecha+' · '+(p.hora||'Hora pendiente')+' · '+(p.pabellon||'Pabellón pendiente')+(p.localidad?' · '+p.localidad:'')+'</div>'
       +'</div>';
     }).join('');
   }
@@ -1873,11 +1882,11 @@ fetch('/data/plantilla.json').then(function(r){return r.json();}).then(function(
   if(!items.length || !cont) return;
   cont.innerHTML = items.map(function(p){
     var f = p.ficha || {};
-    var nota = [p.pos, f.edad, f.altura].filter(Boolean).join(' · ') || '—';
-    return '<div class="pri"><span class="pri-name">'+p.nombre+'</span>'
+    var nota = [p.pos, f.edad, f.altura, p.temporadaStats?'Estadísticas '+p.temporadaStats:null].filter(Boolean).join(' · ') || '—';
+    return '<div class="pri"><span class="pri-name">'+'#'+p.num+' · '+p.nombre+'</span>'
          + '<span class="pri-note">'+nota+'</span></div>';
   }).join('');
-}).catch(function(){ /* se conserva la plantilla fija de respaldo */ });
+}).catch(function(){ var c=document.getElementById('proRoster');if(c)c.textContent='No se pudo cargar la plantilla.'; });
 </script>
 
 <!-- VENTANA PLANTILLA DE CANTERA -->
@@ -2007,12 +2016,12 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   fetch('/data/partidos.json').then(function(r){return r.json();}).then(function(d){
     var ps=(d&&d.partidos)||[]; if(!ps.length) return;
     var sec=document.getElementById('proximo'); if(!sec) return;
-    var jugados=ps.filter(function(p){return p.resultado;});
-    var prox=ps.filter(function(p){return !p.resultado;})[0];
+    var jugados=ps.filter(function(p){return marcador(p);});
+    var prox=siguientes(ps)[0];
     var p = prox || jugados[jugados.length-1];
     if(!p) return;
 
-    var casa=/Enrique Soler/i.test(p.local||'');
+    var casa=enCasa(p);
     document.getElementById('npLocal').textContent=p.local;
     document.getElementById('npVisit').textContent=p.visitante;
     // La primera columna es SIEMPRE el equipo local del acta, la segunda el visitante.
@@ -2022,25 +2031,23 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
 
     var f=(p.fecha||'').split('/');
     var fechaTxt=p.fecha+(p.hora?' · '+p.hora:'');
-    var sitio=p.pabellon || (casa?'Pabellón Guillermo García Pezzi':'');
+    var sitio=[p.pabellon||'Pabellón pendiente',p.localidad].filter(Boolean).join(' · ');
     document.getElementById('npMeta').innerHTML=
       (casa?'🏟️ En casa':'✈️ Fuera')+' · '+fechaTxt+(sitio?' · '+sitio:'')
       +(p.hora?'':' <span style="opacity:.5">(hora por confirmar)</span>');
 
     if(!prox){                                   // temporada terminada
       document.getElementById('npTag').textContent='Último resultado';
-      document.getElementById('npVs').textContent=p.resultado;
+      document.getElementById('npVs').innerHTML=p.idFeb?'<a href="partido.html?id='+encodeURIComponent(p.idFeb)+'">'+resultadoTexto(p)+'</a>':resultadoTexto(p);
       document.getElementById('npCount').style.display='none';
       sec.hidden=false; return;
     }
 
-    if(f.length!==3){ sec.hidden=false; return; }
-    var destino=new Date(+f[2], +f[1]-1, +f[0],
-                         p.hora? +p.hora.split(':')[0] : 18,
-                         p.hora? +(p.hora.split(':')[1]||0) : 0);
+    if(f.length!==3 || !p.hora){ document.getElementById('npCount').style.display='none'; sec.hidden=false; return; }
+    var destino=fechaPartido(p);
     function pinta(){
-      var ms=destino-Date.now();
-      if(ms<=0){ document.getElementById('npTag').textContent='¡Hoy se juega!';
+      var ms=destino-ahoraClub();
+      if(ms<=0){ document.getElementById('npTag').textContent=destino.toDateString()===ahoraClub().toDateString()?'¡Hoy se juega!':'Resultado pendiente';
                  document.getElementById('npCount').style.display='none'; return; }
       var min=Math.floor(ms/60000), h=Math.floor(min/60), dias=Math.floor(h/24);
       document.getElementById('npD').textContent=dias;

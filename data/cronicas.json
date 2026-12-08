@@ -1,38 +1,374 @@
 {
-  "_nota": "Crónicas de partido. Cada entrada genera una tarjeta en primer-equipo y alimenta cronica.html?id=<id>. Para publicar una nueva: copiar el bloque de ejemplo, rellenar y quitar \"borrador\": true. El equipo compite como 'Melilla Ciudad del Deporte Enrique Soler' (nombre obligado por patrocinio): usarlo en local/visitante.",
-  "cronicas": [
+ "_nota": "Crónicas de partido. Las que llevan \"auto\": true las genera web_datos_feb.py con los datos de la FEB tras cada jornada (se rehacen solas: no editarlas). Para publicar una escrita a mano: añadir un bloque SIN \"auto\" con la misma jornada; esa manda y la automática deja de generarse. \"borrador\": true la oculta.",
+ "cronicas": [
+  {
+   "id": "j02-2536492",
+   "auto": true,
+   "jornada": 2,
+   "idFeb": "2536492",
+   "fecha": "10/10/2026",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "La Cartonera Lucentina · Coto · Lucena",
+   "resultado": "104-54",
+   "cuartos": [
+    "34-9",
+    "18-14",
+    "26-20",
+    "26-11"
+   ],
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "titular": "Victoria por 50 puntos en el García Pezzi ante La Cartonera Lucentina · Coto · Lucena",
+   "entradilla": "El Melilla Ciudad del Deporte Enrique Soler se impuso a La Cartonera Lucentina · Coto · Lucena por 104-54 en la jornada 2 de la Tercera FEB (Grupo D-A), disputada el 10/10/2026 en el Pabellón Guillermo García Pezzi.",
+   "cuerpo": [
+    "Parciales: 34-9, 18-14, 26-20, 26-11. Al descanso el marcador era 52-23 a favor del equipo melillense. El mejor tramo llegó en el primer cuarto (34-9).",
+    "Javi Bosch y Miracle Bamadu fueron los máximos anotadores con 16 puntos; Ednilson Andrade capturó 11 rebotes, y Wasim El Otmani repartió 5 asistencias. La mejor valoración fue la de Javi Bosch (24). 6 jugadores terminaron con 10 puntos o más.",
+    "En el tiro, el equipo firmó 19/45 en tiros de dos (42 %), 18/39 en triples (46 %) y 12/20 en tiros libres. Rebotes: 46 frente a 47; asistencias: 18 frente a 7; pérdidas: 10 frente a 27.",
+    "Con este resultado el equipo suma 1 victoria y 0 derrotas. El siguiente partido, jornada 3: visita a Baloncesto Comarca de la Axarquía el 17/10/2026.",
+    "Crónica elaborada automáticamente con los datos oficiales de la FEB."
+   ],
+   "destacados": [
     {
-      "id": "ejemplo-j2",
-      "borrador": true,
-      "jornada": 2,
-      "fecha": "11/10/2026",
-      "local": "La Cartonera Lucentina · Coto · Lucena",
-      "visitante": "Melilla Ciudad del Deporte Enrique Soler",
-      "resultado": "68-74",
-      "cuartos": [
-        "18-20",
-        "15-19",
-        "20-16",
-        "15-19"
-      ],
-      "titular": "Primer triunfo del curso a domicilio",
-      "entradilla": "El Enrique Soler se lleva el debut en Lucena con una segunda parte muy sólida.",
-      "cuerpo": [
-        "Párrafo de crónica.",
-        "Otro párrafo."
-      ],
-      "destacados": [
-        {
-          "jugador": "Sergio Curbelo",
-          "linea": "18 pts · 5 reb"
-        },
-        {
-          "jugador": "Demba Sheriff",
-          "linea": "12 pts · 9 reb"
-        }
-      ],
-      "foto": "",
-      "pabellon": ""
+     "jugador": "Javi Bosch",
+     "linea": "16 pts · 7 reb · 1 ast · 24 val"
+    },
+    {
+     "jugador": "Miracle Bamadu",
+     "linea": "16 pts · 4 reb · 0 ast · 17 val"
+    },
+    {
+     "jugador": "Ednilson Andrade",
+     "linea": "13 pts · 11 reb · 1 ast · 15 val"
     }
-  ]
+   ],
+   "foto": ""
+  },
+  {
+   "id": "j03-2536494",
+   "auto": true,
+   "jornada": 3,
+   "idFeb": "2536494",
+   "fecha": "17/10/2026",
+   "local": "Baloncesto Comarca de la Axarquía",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "resultado": "67-79",
+   "cuartos": [
+    "19-23",
+    "14-18",
+    "18-13",
+    "16-25"
+   ],
+   "pabellon": "Pabellón Torre del Mar Maestro Salvador Sánchez",
+   "titular": "Victoria por 12 puntos en Torre del Mar ante Baloncesto Comarca de la Axarquía",
+   "entradilla": "El Melilla Ciudad del Deporte Enrique Soler se impuso a Baloncesto Comarca de la Axarquía por 67-79 en la jornada 3 de la Tercera FEB (Grupo D-A), disputada el 17/10/2026 en el Pabellón Torre del Mar Maestro Salvador Sánchez.",
+   "cuerpo": [
+    "Parciales: 23-19, 18-14, 13-18, 25-16. Al descanso el marcador era 41-33 a favor del equipo melillense. El mejor tramo llegó en el último cuarto (25-16), mientras que el tercero se lo llevó el rival (13-18).",
+    "Wasim El Otmani fue el máximo anotador con 18 puntos; Juan Martín capturó 12 rebotes, y Mario Gámez repartió 7 asistencias. La mejor valoración fue la de Tomás Liberatore (17). 4 jugadores terminaron con 10 puntos o más.",
+    "En el tiro, el equipo firmó 16/37 en tiros de dos (43 %), 11/44 en triples (25 %) y 14/24 en tiros libres. Rebotes: 50 frente a 48; asistencias: 17 frente a 12; pérdidas: 22 frente a 29.",
+    "Con este resultado el equipo suma 2 victorias y 0 derrotas. El siguiente partido, jornada 4: en casa ante Surseeds · B. Murgi el 24/10/2026.",
+    "Crónica elaborada automáticamente con los datos oficiales de la FEB."
+   ],
+   "destacados": [
+    {
+     "jugador": "Tomás Liberatore",
+     "linea": "13 pts · 4 reb · 2 ast · 17 val"
+    },
+    {
+     "jugador": "Wasim El Otmani",
+     "linea": "18 pts · 5 reb · 1 ast · 13 val"
+    },
+    {
+     "jugador": "Ednilson Andrade",
+     "linea": "14 pts · 8 reb · 1 ast · 13 val"
+    }
+   ],
+   "foto": ""
+  },
+  {
+   "id": "j04-2536505",
+   "auto": true,
+   "jornada": 4,
+   "idFeb": "2536505",
+   "fecha": "24/10/2026",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Surseeds · B. Murgi",
+   "resultado": "85-92",
+   "cuartos": [
+    "20-19",
+    "24-23",
+    "22-24",
+    "19-26"
+   ],
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "titular": "Derrota por 7 puntos en el García Pezzi ante Surseeds · B. Murgi",
+   "entradilla": "El Melilla Ciudad del Deporte Enrique Soler cayó ante Surseeds · B. Murgi por 85-92 en la jornada 4 de la Tercera FEB (Grupo D-A), disputada el 24/10/2026 en el Pabellón Guillermo García Pezzi.",
+   "cuerpo": [
+    "Parciales: 20-19, 24-23, 22-24, 19-26. Al descanso el marcador era 44-42 a favor del equipo melillense. El mejor tramo llegó en el primer cuarto (20-19), mientras que el último se lo llevó el rival (19-26).",
+    "Ednilson Andrade fue el máximo anotador con 17 puntos; Juan Martín capturó 8 rebotes, y Mario Gámez repartió 5 asistencias. La mejor valoración fue la de Javi Bosch (23). 4 jugadores terminaron con 10 puntos o más.",
+    "En el tiro, el equipo firmó 20/41 en tiros de dos (49 %), 9/37 en triples (24 %) y 18/28 en tiros libres. Rebotes: 42 frente a 42; asistencias: 19 frente a 20; pérdidas: 16 frente a 20.",
+    "Con este resultado el equipo suma 2 victorias y 1 derrota. El siguiente partido, jornada 5: visita a CDBO Byspania Tíjola el 31/10/2026.",
+    "Crónica elaborada automáticamente con los datos oficiales de la FEB."
+   ],
+   "destacados": [
+    {
+     "jugador": "Javi Bosch",
+     "linea": "15 pts · 2 reb · 4 ast · 23 val"
+    },
+    {
+     "jugador": "Juan Martín",
+     "linea": "9 pts · 8 reb · 1 ast · 20 val"
+    },
+    {
+     "jugador": "Ednilson Andrade",
+     "linea": "17 pts · 7 reb · 1 ast · 16 val"
+    }
+   ],
+   "foto": ""
+  },
+  {
+   "id": "j05-2536509",
+   "auto": true,
+   "jornada": 5,
+   "idFeb": "2536509",
+   "fecha": "31/10/2026",
+   "local": "CDBO Byspania Tíjola",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "resultado": "96-80",
+   "cuartos": [
+    "18-24",
+    "24-24",
+    "25-12",
+    "29-20"
+   ],
+   "pabellon": "Pabellon Municipal Tijola",
+   "titular": "Derrota por 16 puntos en Tíjola ante CDBO Byspania Tíjola",
+   "entradilla": "El Melilla Ciudad del Deporte Enrique Soler cayó ante CDBO Byspania Tíjola por 96-80 en la jornada 5 de la Tercera FEB (Grupo D-A), disputada el 31/10/2026 en el Pabellon Municipal Tijola.",
+   "cuerpo": [
+    "Parciales: 24-18, 24-24, 12-25, 20-29. Al descanso el marcador era 48-42 a favor del equipo melillense. El mejor tramo llegó en el primer cuarto (24-18), mientras que el tercero se lo llevó el rival (12-25).",
+    "Wasim El Otmani fue el máximo anotador con 20 puntos; Ednilson Andrade capturó 8 rebotes, y Mario Gámez repartió 8 asistencias. Wasim El Otmani fue además el mejor valorado (16). 4 jugadores terminaron con 10 puntos o más.",
+    "En el tiro, el equipo firmó 18/38 en tiros de dos (47 %), 11/35 en triples (31 %) y 11/18 en tiros libres. Rebotes: 31 frente a 38; asistencias: 15 frente a 17; pérdidas: 11 frente a 15.",
+    "Con este resultado el equipo suma 2 victorias y 2 derrotas. El siguiente partido, jornada 6: en casa ante Caja Rural Jaén Paraíso Interior CB el 07/11/2026.",
+    "Crónica elaborada automáticamente con los datos oficiales de la FEB."
+   ],
+   "destacados": [
+    {
+     "jugador": "Wasim El Otmani",
+     "linea": "20 pts · 3 reb · 1 ast · 16 val"
+    },
+    {
+     "jugador": "Tomás Liberatore",
+     "linea": "14 pts · 2 reb · 3 ast · 15 val"
+    },
+    {
+     "jugador": "Ednilson Andrade",
+     "linea": "10 pts · 8 reb · 0 ast · 11 val"
+    }
+   ],
+   "foto": ""
+  },
+  {
+   "id": "j06-2536518",
+   "auto": true,
+   "jornada": 6,
+   "idFeb": "2536518",
+   "fecha": "07/11/2026",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Caja Rural Jaén Paraíso Interior CB",
+   "resultado": "69-72",
+   "cuartos": [
+    "18-16",
+    "13-24",
+    "21-18",
+    "17-14"
+   ],
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "titular": "Derrota por 3 puntos en el García Pezzi ante Caja Rural Jaén Paraíso Interior CB",
+   "entradilla": "El Melilla Ciudad del Deporte Enrique Soler cayó ante Caja Rural Jaén Paraíso Interior CB por 69-72 en la jornada 6 de la Tercera FEB (Grupo D-A), disputada el 07/11/2026 en el Pabellón Guillermo García Pezzi.",
+   "cuerpo": [
+    "Parciales: 18-16, 13-24, 21-18, 17-14. Al descanso el marcador era 31-40 favorable al rival. El mejor tramo llegó en el tercer cuarto (21-18), mientras que el segundo se lo llevó el rival (13-24).",
+    "Javi Bosch fue el máximo anotador con 18 puntos, además de 7 rebotes, y Mario Gámez repartió 8 asistencias. Javi Bosch fue además el mejor valorado (15). 3 jugadores terminaron con 10 puntos o más.",
+    "En el tiro, el equipo firmó 11/32 en tiros de dos (34 %), 11/36 en triples (31 %) y 14/22 en tiros libres. Rebotes: 44 frente a 44; asistencias: 17 frente a 8; pérdidas: 13 frente a 15.",
+    "Con este resultado el equipo suma 2 victorias y 3 derrotas. El siguiente partido, jornada 7: visita a Ecoculture CB Almería el 15/11/2026.",
+    "Crónica elaborada automáticamente con los datos oficiales de la FEB."
+   ],
+   "destacados": [
+    {
+     "jugador": "Javi Bosch",
+     "linea": "18 pts · 7 reb · 1 ast · 15 val"
+    },
+    {
+     "jugador": "Sergio Curbelo",
+     "linea": "14 pts · 1 reb · 1 ast · 13 val"
+    },
+    {
+     "jugador": "Mario Gámez",
+     "linea": "6 pts · 7 reb · 8 ast · 12 val"
+    }
+   ],
+   "foto": ""
+  },
+  {
+   "id": "j07-2536524",
+   "auto": true,
+   "jornada": 7,
+   "idFeb": "2536524",
+   "fecha": "15/11/2026",
+   "local": "Ecoculture CB Almería",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "resultado": "78-86",
+   "cuartos": [
+    "20-23",
+    "22-19",
+    "21-20",
+    "15-24"
+   ],
+   "pabellon": "Pabellón Moisés Ruiz",
+   "titular": "Victoria por 8 puntos en Almería ante Ecoculture CB Almería",
+   "entradilla": "El Melilla Ciudad del Deporte Enrique Soler se impuso a Ecoculture CB Almería por 78-86 en la jornada 7 de la Tercera FEB (Grupo D-A), disputada el 15/11/2026 en el Pabellón Moisés Ruiz.",
+   "cuerpo": [
+    "Parciales: 23-20, 19-22, 20-21, 24-15. Al descanso el marcador era 42-42, con empate. El mejor tramo llegó en el último cuarto (24-15), mientras que el segundo se lo llevó el rival (19-22).",
+    "Mario Gámez fue el máximo anotador con 16 puntos; Faris Chekri capturó 10 rebotes, y Mario Gámez repartió 7 asistencias. Mario Gámez fue además el mejor valorado (21). 5 jugadores terminaron con 10 puntos o más.",
+    "En el tiro, el equipo firmó 20/33 en tiros de dos (61 %), 11/35 en triples (31 %) y 13/26 en tiros libres. Rebotes: 47 frente a 29; asistencias: 11 frente a 8; pérdidas: 12 frente a 7.",
+    "Con este resultado el equipo suma 3 victorias y 3 derrotas. El siguiente partido, jornada 8: en casa ante Hospital Ochoa CB Marbella el 21/11/2026.",
+    "Crónica elaborada automáticamente con los datos oficiales de la FEB."
+   ],
+   "destacados": [
+    {
+     "jugador": "Mario Gámez",
+     "linea": "16 pts · 5 reb · 7 ast · 21 val"
+    },
+    {
+     "jugador": "Juan Martín",
+     "linea": "12 pts · 7 reb · 1 ast · 20 val"
+    },
+    {
+     "jugador": "Miracle Bamadu",
+     "linea": "15 pts · 10 reb · 0 ast · 16 val"
+    }
+   ],
+   "foto": ""
+  },
+  {
+   "id": "j08-2536531",
+   "auto": true,
+   "jornada": 8,
+   "idFeb": "2536531",
+   "fecha": "21/11/2026",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "Hospital Ochoa CB Marbella",
+   "resultado": "99-66",
+   "cuartos": [
+    "27-15",
+    "30-15",
+    "25-15",
+    "17-21"
+   ],
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "titular": "Victoria por 33 puntos en el García Pezzi ante Hospital Ochoa CB Marbella",
+   "entradilla": "El Melilla Ciudad del Deporte Enrique Soler se impuso a Hospital Ochoa CB Marbella por 99-66 en la jornada 8 de la Tercera FEB (Grupo D-A), disputada el 21/11/2026 en el Pabellón Guillermo García Pezzi.",
+   "cuerpo": [
+    "Parciales: 27-15, 30-15, 25-15, 17-21. Al descanso el marcador era 57-30 a favor del equipo melillense. El mejor tramo llegó en el segundo cuarto (30-15), mientras que el último se lo llevó el rival (17-21).",
+    "Ednilson Andrade fue el máximo anotador con 18 puntos, además de 9 rebotes, y Mario Gámez repartió 6 asistencias. La mejor valoración fue la de Juan Martín (21). 5 jugadores terminaron con 10 puntos o más.",
+    "En el tiro, el equipo firmó 20/39 en tiros de dos (51 %), 15/37 en triples (41 %) y 14/21 en tiros libres. Rebotes: 44 frente a 31; asistencias: 19 frente a 4; pérdidas: 17 frente a 22.",
+    "Con este resultado el equipo suma 4 victorias y 3 derrotas. El siguiente partido, jornada 9: visita a Dehesas Reunidas Climanavas Agrometal Peñarroya el 28/11/2026.",
+    "Crónica elaborada automáticamente con los datos oficiales de la FEB."
+   ],
+   "destacados": [
+    {
+     "jugador": "Juan Martín",
+     "linea": "12 pts · 8 reb · 3 ast · 21 val"
+    },
+    {
+     "jugador": "Faris Chekri",
+     "linea": "11 pts · 6 reb · 2 ast · 19 val"
+    },
+    {
+     "jugador": "Ednilson Andrade",
+     "linea": "18 pts · 9 reb · 1 ast · 18 val"
+    }
+   ],
+   "foto": ""
+  },
+  {
+   "id": "j09-2536539",
+   "auto": true,
+   "jornada": 9,
+   "idFeb": "2536539",
+   "fecha": "28/11/2026",
+   "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+   "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+   "resultado": "75-63",
+   "cuartos": [
+    "19-20",
+    "16-12",
+    "26-10",
+    "14-21"
+   ],
+   "pabellon": "Pdvo. Lourdes Mohedano",
+   "titular": "Derrota por 12 puntos en Peñarroya-Pueblonuevo ante Dehesas Reunidas Climanavas Agrometal Peñarroya",
+   "entradilla": "El Melilla Ciudad del Deporte Enrique Soler cayó ante Dehesas Reunidas Climanavas Agrometal Peñarroya por 75-63 en la jornada 9 de la Tercera FEB (Grupo D-A), disputada el 28/11/2026 en el Pdvo. Lourdes Mohedano.",
+   "cuerpo": [
+    "Parciales: 20-19, 12-16, 10-26, 21-14. Al descanso el marcador era 32-35 favorable al rival. El mejor tramo llegó en el último cuarto (21-14), mientras que el tercero se lo llevó el rival (10-26).",
+    "Farid Chekri fue el máximo anotador con 15 puntos. Farid Chekri fue además el mejor valorado (17). 4 jugadores terminaron con 10 puntos o más.",
+    "En el tiro, el equipo firmó 8/24 en tiros de dos (33 %), 12/35 en triples (34 %) y 11/18 en tiros libres. Rebotes: 29 frente a 28; asistencias: 3 frente a 10; pérdidas: 21 frente a 12.",
+    "Con este resultado el equipo suma 4 victorias y 4 derrotas. El siguiente partido, jornada 10: en casa ante CB Novaschool Rincón de la Victoria el 05/12/2026.",
+    "Crónica elaborada automáticamente con los datos oficiales de la FEB."
+   ],
+   "destacados": [
+    {
+     "jugador": "Farid Chekri",
+     "linea": "15 pts · 3 reb · 0 ast · 17 val"
+    },
+    {
+     "jugador": "Wasim El Otmani",
+     "linea": "14 pts · 3 reb · 0 ast · 13 val"
+    },
+    {
+     "jugador": "Sergio Curbelo",
+     "linea": "12 pts · 4 reb · 1 ast · 12 val"
+    }
+   ],
+   "foto": ""
+  },
+  {
+   "id": "j10-2536544",
+   "auto": true,
+   "jornada": 10,
+   "idFeb": "2536544",
+   "fecha": "05/12/2026",
+   "local": "Melilla Ciudad del Deporte Enrique Soler",
+   "visitante": "CB Novaschool Rincón de la Victoria",
+   "resultado": "86-58",
+   "cuartos": [
+    "17-14",
+    "16-17",
+    "23-16",
+    "30-11"
+   ],
+   "pabellon": "Pabellón Guillermo García Pezzi",
+   "titular": "Victoria por 28 puntos en el García Pezzi ante CB Novaschool Rincón de la Victoria",
+   "entradilla": "El Melilla Ciudad del Deporte Enrique Soler se impuso a CB Novaschool Rincón de la Victoria por 86-58 en la jornada 10 de la Tercera FEB (Grupo D-A), disputada el 05/12/2026 en el Pabellón Guillermo García Pezzi.",
+   "cuerpo": [
+    "Parciales: 17-14, 16-17, 23-16, 30-11. Al descanso el marcador era 33-31 a favor del equipo melillense. El mejor tramo llegó en el último cuarto (30-11), mientras que el segundo se lo llevó el rival (16-17).",
+    "Juan Martín fue el máximo anotador con 13 puntos; Ednilson Andrade capturó 14 rebotes, y Mario Gámez repartió 10 asistencias. La mejor valoración fue la de Miracle Bamadu (17). 4 jugadores terminaron con 10 puntos o más.",
+    "En el tiro, el equipo firmó 21/47 en tiros de dos (45 %), 11/39 en triples (28 %) y 11/19 en tiros libres. Rebotes: 58 frente a 42; asistencias: 25 frente a 13; pérdidas: 15 frente a 22.",
+    "Con este resultado el equipo suma 5 victorias y 4 derrotas. El siguiente partido, jornada 11: visita a CB La Zubia el 12/12/2026.",
+    "Crónica elaborada automáticamente con los datos oficiales de la FEB."
+   ],
+   "destacados": [
+    {
+     "jugador": "Miracle Bamadu",
+     "linea": "12 pts · 6 reb · 0 ast · 17 val"
+    },
+    {
+     "jugador": "Juan Martín",
+     "linea": "13 pts · 8 reb · 1 ast · 15 val"
+    },
+    {
+     "jugador": "Ednilson Andrade",
+     "linea": "9 pts · 14 reb · 0 ast · 15 val"
+    }
+   ],
+   "foto": ""
+  }
+ ]
 }

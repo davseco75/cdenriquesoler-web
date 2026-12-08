@@ -6,10 +6,7 @@
       "categoria": "Junior & Cadete",
       "genero": "Masculino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugador de ejemplo 1" },
-        { "num": 5, "nombre": "Jugador de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "cadete-junior-f",
@@ -17,10 +14,7 @@
       "categoria": "Junior & Cadete",
       "genero": "Femenino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugadora de ejemplo 1" },
-        { "num": 5, "nombre": "Jugadora de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "cadete-m-naranja",
@@ -28,10 +22,7 @@
       "categoria": "Junior & Cadete",
       "genero": "Masculino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugador de ejemplo 1" },
-        { "num": 5, "nombre": "Jugador de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "cadete-m-azul",
@@ -39,10 +30,7 @@
       "categoria": "Junior & Cadete",
       "genero": "Masculino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugador de ejemplo 1" },
-        { "num": 5, "nombre": "Jugador de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "infantil-m",
@@ -50,10 +38,7 @@
       "categoria": "Infantil & Pre-Infantil",
       "genero": "Masculino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugador de ejemplo 1" },
-        { "num": 5, "nombre": "Jugador de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "infantil-f",
@@ -61,10 +46,7 @@
       "categoria": "Infantil & Pre-Infantil",
       "genero": "Femenino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugadora de ejemplo 1" },
-        { "num": 5, "nombre": "Jugadora de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "preinfantil-m",
@@ -72,10 +54,7 @@
       "categoria": "Infantil & Pre-Infantil",
       "genero": "Masculino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugador de ejemplo 1" },
-        { "num": 5, "nombre": "Jugador de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "preinfantil-f",
@@ -83,10 +62,7 @@
       "categoria": "Infantil & Pre-Infantil",
       "genero": "Femenino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugadora de ejemplo 1" },
-        { "num": 5, "nombre": "Jugadora de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "mini-m",
@@ -94,10 +70,7 @@
       "categoria": "Mini",
       "genero": "Masculino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugador de ejemplo 1" },
-        { "num": 5, "nombre": "Jugador de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "mini-f",
@@ -105,10 +78,7 @@
       "categoria": "Mini",
       "genero": "Femenino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugadora de ejemplo 1" },
-        { "num": 5, "nombre": "Jugadora de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "peque4-m",
@@ -116,10 +86,7 @@
       "categoria": "Peques",
       "genero": "Masculino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugador de ejemplo 1" },
-        { "num": 5, "nombre": "Jugador de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "peque4-f",
@@ -127,10 +94,7 @@
       "categoria": "Peques",
       "genero": "Femenino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugadora de ejemplo 1" },
-        { "num": 5, "nombre": "Jugadora de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "peque3-m",
@@ -138,10 +102,7 @@
       "categoria": "Peques",
       "genero": "Masculino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugador de ejemplo 1" },
-        { "num": 5, "nombre": "Jugador de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "peque3-f",
@@ -149,10 +110,7 @@
       "categoria": "Peques",
       "genero": "Femenino",
       "entrenador": "",
-      "jugadores": [
-        { "num": 4, "nombre": "Jugadora de ejemplo 1" },
-        { "num": 5, "nombre": "Jugadora de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "baby1",
@@ -160,10 +118,7 @@
       "categoria": "Iniciación",
       "genero": "Mixto",
       "entrenador": "",
-      "jugadores": [
-        { "num": 1, "nombre": "Peque de ejemplo 1" },
-        { "num": 2, "nombre": "Peque de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "baby2",
@@ -171,10 +126,7 @@
       "categoria": "Iniciación",
       "genero": "Mixto",
       "entrenador": "",
-      "jugadores": [
-        { "num": 1, "nombre": "Peque de ejemplo 1" },
-        { "num": 2, "nombre": "Peque de ejemplo 2" }
-      ]
+      "jugadores": []
     },
     {
       "id": "psicomotricidad",
@@ -182,10 +134,7 @@
       "categoria": "Iniciación",
       "genero": "Mixto",
       "entrenador": "",
-      "jugadores": [
-        { "num": 1, "nombre": "Peque de ejemplo 1" },
-        { "num": 2, "nombre": "Peque de ejemplo 2" }
-      ]
+      "jugadores": []
     }
   ]
 }
