@@ -19,6 +19,13 @@
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://cdenriquesoler-web.davidaserrafai.workers.dev/galeria/og-primer-equipo.jpg">
+<script>
+/* URL canónica propia de cada ficha (?d= / ?id=), para que Google no las agrupe en una sola */
+(function(){ var q=new URLSearchParams(location.search), k='d', v=q.get(k);
+  if(v && /^[\w-]{1,40}$/.test(v)){ var u='https://cdenriquesoler-web.davidaserrafai.workers.dev/jugador.html?'+k+'='+encodeURIComponent(v);
+    var c=document.querySelector('link[rel=canonical]'); if(c) c.href=u; var o=document.querySelector('meta[property="og:url"]'); if(o) o.content=u; }
+})();
+</script>
 </head><body><a class="skip" href="#perfil">Saltar al perfil</a>
 <!-- NAV -->
 <nav>

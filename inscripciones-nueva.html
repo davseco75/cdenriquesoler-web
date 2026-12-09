@@ -693,7 +693,7 @@ function handleFile(input, type) {
   if (file.type.startsWith('image/')) {
     const r = new FileReader();
     r.onload = e => {
-      pv.innerHTML = `<img src="${e.target.result}" alt="Vista previa"><div class="pv-name">${file.name}</div><div class="pv-change" onclick="triggerFile('f-${id}')">Cambiar</div>`;
+      pv.innerHTML = `<img src="${escHtml(e.target.result)}" alt="Vista previa"><div class="pv-name">${escHtml(file.name)}</div><div class="pv-change" onclick="triggerFile('f-${escHtml(id)}')">Cambiar</div>`;
       pv.style.display = 'flex';
       ph.style.display = 'none';
     };
@@ -725,9 +725,11 @@ function buildSummary() {
   ];
   document.getElementById('summaryCard').innerHTML = `
     <h4>Resumen de la solicitud</h4>
-    ${rows.map(([k,v]) => `<div class="sum-row"><span>${k}</span><strong>${v}</strong></div>`).join('')}
+    ${rows.map(([k,v]) => `<div class="sum-row"><span>${escHtml(k)}</span><strong>${escHtml(v)}</strong></div>`).join('')}
   `;
 }
+
+function escHtml(v){ return String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
 function formatDate(d) {
   if (!d) return '—';

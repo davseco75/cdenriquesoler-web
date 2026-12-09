@@ -4,3 +4,4 @@ Disallow: /_inactivas/
 Disallow: /app.html
 
 Sitemap: https://cdenriquesoler-web.davidaserrafai.workers.dev/sitemap.xml
+Sitemap: https://cdenriquesoler-web.davidaserrafai.workers.dev/sitemap-fichas.xml

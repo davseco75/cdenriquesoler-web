@@ -120,7 +120,7 @@
     .plan-features{display:flex;flex-direction:column;gap:10px;margin-bottom:24px;}
     .pf{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:rgba(255,255,255,.75);}
     .pf-icon{color:var(--o);flex-shrink:0;font-size:14px;margin-top:1px;}
-    .pf.dim{color:rgba(255,255,255,.25);}
+    .pf.dim{color:rgba(255,255,255,.58);}
     .pf.dim .pf-icon{color:rgba(255,255,255,.15);}
     .plan-cta{display:block;width:100%;text-align:center;padding:13px;border-radius:10px;font-family:'Bebas Neue';font-size:18px;letter-spacing:.06em;transition:all .3s;cursor:pointer;border:none;}
 
@@ -160,7 +160,7 @@
     .plan-colaborador .plan-cta:hover{border-color:rgba(255,255,255,.35);color:#fff;}
 
     /* Plan comparison callout */
-    .plans-note{margin-top:20px;text-align:center;font-size:13px;color:rgba(255,255,255,.35);}
+    .plans-note{margin-top:20px;text-align:center;font-size:13px;color:rgba(255,255,255,.58);}
     .plans-note strong{color:rgba(255,255,255,.6);}
 
     /* CURRENT SPONSORS */
@@ -171,7 +171,7 @@
     .sponsors-strip-header p{font-size:13px;color:rgba(255,255,255,.4);}
     .sponsors-tiers{display:flex;flex-direction:column;gap:32px;}
     .sponsors-tier-row{display:flex;flex-direction:column;gap:16px;}
-    .tier-label{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:rgba(255,255,255,.3);}
+    .tier-label{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:rgba(255,255,255,.58);}
     .tier-label span{display:block;height:1px;flex:1;background:rgba(255,255,255,.07);}
     .sponsors-logos{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
     .sponsor-logo-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:18px 28px;display:flex;align-items:center;justify-content:center;min-width:120px;height:64px;transition:all .3s ease;font-weight:700;font-size:13px;color:rgba(255,255,255,.5);transform:translateY(0) scale(1);box-shadow:none;}
@@ -222,20 +222,20 @@
     .form-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.4);}
     .form-input,.form-select,.form-textarea{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:13px 16px;color:#fff;font-family:'Inter';font-size:14px;width:100%;transition:border-color .2s;outline:none;-webkit-appearance:none;}
     .form-input:focus,.form-select:focus,.form-textarea:focus{border-color:rgba(255,107,43,.5);background:rgba(255,255,255,.08);}
-    .form-input::placeholder,.form-textarea::placeholder{color:rgba(255,255,255,.25);}
+    .form-input::placeholder,.form-textarea::placeholder{color:rgba(255,255,255,.58);}
     .form-select option{background:#1a0800;color:#fff;}
     .form-textarea{resize:none;min-height:100px;}
-    .form-privacy{font-size:11px;color:rgba(255,255,255,.3);margin-bottom:20px;line-height:1.5;}
+    .form-privacy{font-size:11px;color:rgba(255,255,255,.58);margin-bottom:20px;line-height:1.5;}
     .form-privacy a{color:rgba(255,107,43,.6);}
     .btn-submit{width:100%;background:linear-gradient(135deg,var(--o2),var(--o));color:#fff;border:none;border-radius:10px;padding:16px;font-family:'Bebas Neue';font-size:20px;letter-spacing:.08em;cursor:pointer;transition:all .3s;box-shadow:0 8px 24px rgba(255,107,43,.25);}
     .btn-submit:hover{opacity:.9;transform:translateY(-2px);box-shadow:0 12px 32px rgba(255,107,43,.35);}
-    .form-or{text-align:center;color:rgba(255,255,255,.25);font-size:12px;margin:16px 0;}
+    .form-or{text-align:center;color:rgba(255,255,255,.58);font-size:12px;margin:16px 0;}
     .btn-wa-form{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:rgba(37,211,102,.12);border:1px solid rgba(37,211,102,.3);color:#25D366;border-radius:10px;padding:13px;font-family:'Bebas Neue';font-size:18px;letter-spacing:.06em;transition:all .3s;}
     .btn-wa-form:hover{background:rgba(37,211,102,.2);}
 
     /* FOOTER */
     .sp-footer{background:#050200;border-top:1px solid rgba(255,255,255,.04);padding:40px 8%;text-align:center;}
-    .sp-footer p{font-size:12px;color:rgba(255,255,255,.25);}
+    .sp-footer p{font-size:12px;color:rgba(255,255,255,.58);}
     .sp-footer a{color:rgba(255,107,43,.6);}
 
     /* FLOATING WA */
@@ -731,7 +731,7 @@
 
     <div class="contact-form">
       <div class="form-title">Contacta con nosotros</div>
-      <div class="form-sub">Rellena el formulario y te contactamos en menos de 24h para hablar de tu propuesta.</div>
+      <div class="form-sub">Rellena el formulario y pulsa el botón: se abrirá WhatsApp con tu mensaje preparado. Solo tienes que enviarlo y te responderemos lo antes posible.</div>
 
       <div class="form-row">
         <div class="form-group">
@@ -774,7 +774,7 @@
 
       <div class="form-privacy">He leído y acepto la <a href="mailto:info@cdenriquesoler.es?subject=Política de privacidad" style="color:var(--o)">política de privacidad</a>. Los datos serán tratados exclusivamente para contactar contigo sobre el patrocinio del CD Enrique Soler.</div>
 
-      <button class="btn-submit" onclick="sendForm()">💼 Enviar solicitud de patrocinio</button>
+      <button class="btn-submit" onclick="sendForm()">💬 Continuar en WhatsApp</button>
       <div class="form-or">— o contacta directamente —</div>
       <a href="https://wa.me/34952699700?text=Hola%2C%20estoy%20interesado%20en%20patrocinar%20al%20CD%20Enrique%20Soler.%20%C2%BFPodemos%20hablar%3F" target="_blank" class="btn-wa-form" rel="noopener">
         💬 WhatsApp directo
@@ -844,6 +844,7 @@ function sendForm() {
   const nombre = document.querySelector('.form-input[type="text"]').value;
   const empresa = document.querySelectorAll('.form-input[type="text"]')[1]?.value;
   const tel = document.querySelector('.form-input[type="tel"]').value;
+  const email = (document.querySelector('.form-input[type="email"]') || {}).value || '';
   const plan = document.querySelector('.form-select').value;
   const msg = document.querySelector('.form-textarea').value;
 
@@ -854,7 +855,7 @@ function sendForm() {
 
   const text = encodeURIComponent(
     `Hola, me interesa patrocinar al CD Enrique Soler.\n\n` +
-    `👤 ${nombre}\n🏢 ${empresa || 'No indicado'}\n📱 ${tel}\n` +
+    `👤 ${nombre}\n🏢 ${empresa || 'No indicado'}\n📱 ${tel}\n` + (email ? `✉️ ${email}\n` : '') +
     `💼 Plan: ${plan || 'Por determinar'}\n\n${msg || ''}`
   );
   window.open(`https://wa.me/34952699700?text=${text}`, '_blank');

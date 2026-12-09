@@ -9,7 +9,7 @@
        pesadas: no tiene sentido volver a bajarlas.
    Al tocar cualquier fichero, subir CACHE.
    ============================================================ */
-const CACHE = 'ces-fan-v5';
+const CACHE = 'ces-fan-v6';
 const SHELL = [
   './','./index.html','./app.css','./app.js','./manifest.webmanifest',
   './icons/icon-192.png','./icons/icon-512.png',
@@ -28,7 +28,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))
+      .then(ks => Promise.all(ks.filter(k => k.startsWith('ces-fan-') && k !== CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });

@@ -6,7 +6,7 @@
    · Imágenes, fuentes y librerías de CDN → CACHE-FIRST
      (rápidas y no cambian de nombre)
 ================================================================ */
-const CACHE_NAME = 'es-app-v6';
+const CACHE_NAME = 'es-app-v7';
 
 const PRECACHE = [
   '/index.html',
@@ -33,7 +33,7 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
       .then(keys => Promise.all(
-        keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k))
+        keys.filter(k => k.startsWith('es-app-') && k !== CACHE_NAME).map(k => caches.delete(k)) // solo las nuestras: la app de la afición tiene las suyas
       ))
       .then(() => self.clients.claim())
   );

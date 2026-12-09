@@ -31,7 +31,7 @@
   .cr-q{flex:1;min-width:64px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);
     border-radius:8px;padding:8px;text-align:center;}
   .cr-q b{display:block;font-family:'Bebas Neue';font-size:18px;color:#fff;}
-  .cr-q span{font-size:9px;letter-spacing:.12em;color:rgba(255,255,255,.35);text-transform:uppercase;}
+  .cr-q span{font-size:9px;letter-spacing:.12em;color:rgba(255,255,255,.58);text-transform:uppercase;}
   .cr-entradilla{font-size:clamp(18px,2.4vw,23px);line-height:1.45;font-weight:600;margin-bottom:24px;}
   .cr-cuerpo p{font-size:16px;line-height:1.8;color:rgba(255,255,255,.7);margin-bottom:20px;}
   .cr-dest{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:8px 0 34px;}
@@ -50,6 +50,13 @@
 .cr-nav a:hover{border-color:var(--o)}
 </style>
 <link rel="canonical" href="https://cdenriquesoler-web.davidaserrafai.workers.dev/cronica.html">
+<script>
+/* URL canónica propia de cada ficha (?d= / ?id=), para que Google no las agrupe en una sola */
+(function(){ var q=new URLSearchParams(location.search), k='id', v=q.get(k);
+  if(v && /^[\w-]{1,40}$/.test(v)){ var u='https://cdenriquesoler-web.davidaserrafai.workers.dev/cronica.html?'+k+'='+encodeURIComponent(v);
+    var c=document.querySelector('link[rel=canonical]'); if(c) c.href=u; var o=document.querySelector('meta[property="og:url"]'); if(o) o.content=u; }
+})();
+</script>
 </head>
 <body>
 
@@ -108,10 +115,10 @@
       +'<div class="cr-cuerpo">'+(c.cuerpo||[]).map(function(p){return '<p>'+esc(p)+'</p>';}).join('')+'</div>'
       +(c.idFeb?'<a class="cr-stats" href="partido.html?id='+encodeURIComponent(c.idFeb)+'">📊 Estadística completa del partido →</a>':'')
       +'<div class="cr-fotos" id="crFotos"></div>'
-      +'<nav class="cr-nav" aria-label="Otras crónicas">'
+      +'<div class="cr-nav" role="navigation" aria-label="Otras crónicas">'
         +(ant?'<a href="cronica.html?id='+encodeURIComponent(ant.id)+'">← Jornada '+esc(ant.jornada)+'</a>':'<span></span>')
         +(sig?'<a href="cronica.html?id='+encodeURIComponent(sig.id)+'">Jornada '+esc(sig.jornada)+' →</a>':'<span></span>')
-      +'</nav>'
+      +'</div>'
       +'<p><a href="primer-equipo.html#resultados" style="color:var(--o);font-weight:700">← Todos los partidos</a></p>';
     if(c.idFeb) fetch('/data/fotos.json').then(function(r){return r.json();}).then(function(F){
       var a=F.partidos&&F.partidos[c.idFeb]; if(!a||!a.fotos||!a.fotos.length) return;
