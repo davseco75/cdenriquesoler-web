@@ -21,6 +21,10 @@ cambia el generador.
 | `data/boxscores.json` | **generado** | (nuevo) ficha de partido |
 | `data/estadisticas.json` | **generado** | (nuevo) estadísticas del primer equipo, líderes |
 | `data/plantilla.json` | a mano + generado | primer-equipo.html, equipo/, app/ |
+| `data/liga.json` | **generado** | liga.html (todos los partidos del grupo, clasificación con forma/casa/fuera) |
+| `data/fotos.json` | **generado** | index, partido, cronica, galeria (solo fotos aprobadas) |
+| `data/cronicas.json` | generado + a mano | cronica.html, primer-equipo, partido (las `auto: true` se rehacen solas) |
+| `data/noticias.json` | generado + a mano | index, primer-equipo, app (las `auto: true` salen de las crónicas) |
 | `data/noticias.json`, `cronicas.json` | a mano | index, primer-equipo, cronica.html, app/ |
 | `data/cantera.json`, `categorias.json`, `tienda.json`, `apoyo.json` | a mano | varias |
 
@@ -102,3 +106,21 @@ Líderes: mínimo la mitad de los partidos de su equipo; triples, además, 2 int
   subir `CACHE_NAME` de `sw.js` si cambian css/js propios.
 - Datos que no tengamos se marcan PENDIENTE; no se inventan.
 - La web la ven menores: sin datos personales (NIF, teléfonos de particulares, fechas de nacimiento).
+
+## Fotos (desde 09/12/2026)
+
+- **Retratos** del Media Day 2026-27 en `jugadores/2026-27/<dorsal>.jpg|webp` (medio cuerpo, 800×1000) y
+  `<dorsal>-entero.jpg|webp` (cuerpo entero). `plantilla.json` → `foto` y `fotoEntera`.
+- **Fotos de partido**: `fotos.json` solo publica las que estén en
+  `CONTROL TOTAL/00_SISTEMA/config/web_fotos_aprobadas.json` (revisadas a mano: acción de juego y
+  jugadores del primer equipo; **nunca animadoras ni público infantil**). De los álbumes sin revisar
+  solo se enlaza el álbum de Flickr. Para añadir fotos de un partido nuevo: mirar las hojas de contactos
+  del gabinete y apuntar sus números en ese archivo.
+- **Portada**: `galeria/2026-27/*.jpg|webp` (6 fotos de acción aprobadas).
+- El Media Day no se publica como galería (en la foto de grupo aparece un vinculado que podría ser menor).
+
+## Páginas nuevas (09/12/2026)
+
+- `liga.html` — resultados por jornada, clasificación completa y líderes del grupo.
+- `jugador.html?d=<dorsal>` — perfil de jugador (Codex).
+- `partido.html` — ampliada con protagonistas, comparativa de equipos, fotos y enlace a la crónica.

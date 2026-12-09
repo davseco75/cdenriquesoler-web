@@ -39,6 +39,15 @@
   .cr-d b{display:block;font-size:15px;color:#fff;margin-bottom:3px;}
   .cr-d span{font-size:13px;color:var(--o3,#FF9A6C);}
   .cr-vacio{text-align:center;padding:70px 20px;color:rgba(255,255,255,.45);}
+.cr-hero{height:clamp(220px,42vw,460px);border-radius:18px;background:#1d0d04 center 30%/cover;margin:0 0 26px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.cr-stats{display:block;margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:linear-gradient(110deg,#FF6B2B,#c2410c);color:#140600;font-weight:800;text-decoration:none;text-align:center}
+.cr-fotos h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:32px;margin:28px 0 12px}
+.cr-gal{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(47%,170px),1fr))}
+.cr-gal a{display:block;aspect-ratio:4/3;border-radius:10px;overflow:hidden}.cr-gal img{width:100%;height:100%;object-fit:cover}
+.cr-cred{font-size:12px;color:rgba(255,255,255,.45)}.cr-cred a{color:var(--o)}
+.cr-nav{display:flex;justify-content:space-between;gap:12px;margin:28px 0 10px}
+.cr-nav a{padding:10px 16px;border:1px solid rgba(255,107,43,.35);border-radius:10px;color:#fff;text-decoration:none;font-weight:600}
+.cr-nav a:hover{border-color:var(--o)}
 </style>
 </head>
 <body>
@@ -69,7 +78,9 @@
   var id=new URLSearchParams(location.search).get('id');
   fetch('/data/cronicas.json').then(function(r){return r.json();}).then(function(d){
     var lista=(d.cronicas||[]).filter(function(c){return !c.borrador;});
+    lista.sort(function(a,b){ return (a.jornada||0)-(b.jornada||0); });
     var c = id ? lista.filter(function(x){return x.id===id;})[0] : lista[lista.length-1];
+    var k = lista.indexOf(c), ant = k>0 ? lista[k-1] : null, sig = k>=0 && k<lista.length-1 ? lista[k+1] : null;
     if(!c){ cont.innerHTML='<div class="cr-vacio">Todavía no hay crónicas publicadas.<br>'
       +'<a href="primer-equipo.html#resultados" style="color:var(--o)">Ver el calendario →</a></div>'; return; }
 
@@ -82,19 +93,34 @@
     cont.innerHTML =
       '<div class="cr-jor">Jornada '+esc(c.jornada)+' · Tercera FEB Grupo D-A</div>'
       +'<h1 class="cr-tit">'+esc(c.titular)+'</h1>'
-      +'<div class="cr-fecha">'+c.fecha+(c.pabellon?' · '+c.pabellon:'')+'</div>'
+      +'<div class="cr-fecha">'+esc(c.fecha)+(c.pabellon?' · '+esc(c.pabellon):'')+'</div>'
       +'<div class="cr-marcador'+(gano?' cr-gano':'')+'">'
         +'<div class="cr-eq">'+esc(c.local)+'</div>'
-        +'<div class="cr-res">'+(c.resultado||'—')+'</div>'
+        +'<div class="cr-res">'+esc(c.resultado||'—')+'</div>'
         +'<div class="cr-eq der">'+esc(c.visitante)+'</div>'
       +'</div>'
       +(c.cuartos&&c.cuartos.length ? '<div class="cr-cuartos">'+c.cuartos.map(function(q,i){
-          return '<div class="cr-q"><b>'+q+'</b><span>C'+(i+1)+'</span></div>';}).join('')+'</div>' : '')
+          return '<div class="cr-q"><b>'+esc(q)+'</b><span>'+(i<4?'C'+(i+1):'PR'+(i-3))+'</span></div>';}).join('')+'</div>' : '')
       +(c.entradilla?'<p class="cr-entradilla">'+esc(c.entradilla)+'</p>':'')
       +(c.destacados&&c.destacados.length ? '<div class="cr-dest">'+c.destacados.map(function(x){
           return '<div class="cr-d"><b>'+esc(x.jugador)+'</b><span>'+esc(x.linea)+'</span></div>';}).join('')+'</div>' : '')
       +'<div class="cr-cuerpo">'+(c.cuerpo||[]).map(function(p){return '<p>'+esc(p)+'</p>';}).join('')+'</div>'
+      +(c.idFeb?'<a class="cr-stats" href="partido.html?id='+encodeURIComponent(c.idFeb)+'">📊 Estadística completa del partido →</a>':'')
+      +'<div class="cr-fotos" id="crFotos"></div>'
+      +'<nav class="cr-nav" aria-label="Otras crónicas">'
+        +(ant?'<a href="cronica.html?id='+encodeURIComponent(ant.id)+'">← Jornada '+esc(ant.jornada)+'</a>':'<span></span>')
+        +(sig?'<a href="cronica.html?id='+encodeURIComponent(sig.id)+'">Jornada '+esc(sig.jornada)+' →</a>':'<span></span>')
+      +'</nav>'
       +'<p><a href="primer-equipo.html#resultados" style="color:var(--o);font-weight:700">← Todos los partidos</a></p>';
+    if(c.idFeb) fetch('/data/fotos.json').then(function(r){return r.json();}).then(function(F){
+      var a=F.partidos&&F.partidos[c.idFeb]; if(!a||!a.fotos||!a.fotos.length) return;
+      var ok=function(u){ return /^https:\/\/live\.staticflickr\.com\/[\w\/.-]+$/.test(u||''); };
+      var fs=a.fotos.filter(function(f){return ok(f.mini)&&ok(f.grande);}); if(!fs.length) return;
+      var hero=document.createElement('div'); hero.className='cr-hero'; hero.style.backgroundImage='url("'+fs[0].grande+'")'; hero.setAttribute('role','img'); hero.setAttribute('aria-label','Foto del partido');
+      cont.insertBefore(hero, cont.firstChild);
+      document.getElementById('crFotos').innerHTML='<h2>Fotos del partido</h2><div class="cr-gal">'+fs.slice(1,9).map(function(f){return '<a href="'+esc(f.grande)+'" target="_blank" rel="noopener"><img src="'+esc(f.mini)+'" alt="Acción del partido" loading="lazy"></a>';}).join('')+'</div>'
+        +(/^https:\/\/www\.flickr\.com\//.test(a.url||'')?'<p class="cr-cred">Fotos: CD Enrique Soler · <a href="'+esc(a.url)+'" target="_blank" rel="noopener">álbum completo en Flickr</a></p>':'');
+    }).catch(function(){});
   }).catch(function(){
     cont.innerHTML='<div class="cr-vacio">No se ha podido cargar la crónica.</div>';
   });
