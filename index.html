@@ -634,7 +634,57 @@
       .np-team:last-child{text-align:center;align-items:center;}
       .np-vs{margin:2px 0;}
     }
-  </style>
+      /* ── Temporada en directo (data/*.json) ── */
+    #directo{padding:70px 8% 30px;background:var(--dark)}
+    .dz-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+    .dz-h h2{font-family:'Bebas Neue';font-size:clamp(40px,6vw,72px);line-height:.9;margin:0}
+    .dz-h h2 em{font-style:normal;color:var(--o)}
+    .dz-h a{color:var(--o);font-weight:700;font-size:14px}
+    .dz-grid{display:grid;gap:16px;grid-template-columns:1.35fr 1fr 1fr}
+    @media(max-width:1080px){.dz-grid{grid-template-columns:1fr 1fr}.dz-ult{grid-column:1/-1}}
+    @media(max-width:680px){.dz-grid{grid-template-columns:1fr}}
+    .dz-card{position:relative;border-radius:20px;overflow:hidden;background:#140a03;border:1px solid rgba(255,107,43,.22);min-height:300px;display:flex;flex-direction:column}
+    .dz-ult{color:#fff;text-decoration:none;justify-content:flex-end}
+    .dz-ult .dz-bg{position:absolute;inset:0;background:#2a1004 center/cover no-repeat;transform:scale(1.02);transition:transform 1.2s}
+    .dz-ult:hover .dz-bg{transform:scale(1.07)}
+    .dz-ult::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,4,0,.05) 15%,rgba(8,4,0,.92) 78%)}
+    .dz-ult .dz-in{position:relative;z-index:1;padding:26px}
+    .dz-k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--o)}
+    .dz-res{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:8px 0 6px}
+    .dz-res b{font-family:'Bebas Neue';font-size:clamp(54px,7vw,86px);line-height:.85}
+    .dz-pill{font-family:'Bebas Neue';font-size:22px;padding:4px 14px;border-radius:99px;background:#4ade80;color:#06200f}
+    .dz-pill.d{background:#f87171;color:#2a0606}
+    .dz-ult p{margin:0;color:rgba(255,255,255,.78);font-size:15px}
+    .dz-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .dz-links span{background:rgba(255,255,255,.12);backdrop-filter:blur(6px);padding:7px 14px;border-radius:99px;font-size:13px;font-weight:600}
+    .dz-pad{padding:22px}
+    .dz-card h3{font-family:'Bebas Neue';font-size:28px;margin:6px 0 12px;font-weight:400}
+    .dz-tab{width:100%;border-collapse:collapse;font-size:14px}
+    .dz-tab td{padding:8px 4px;border-bottom:1px solid rgba(255,255,255,.06)}
+    .dz-tab td:first-child{font-family:'Bebas Neue';font-size:18px;width:28px;color:rgba(255,255,255,.5)}
+    .dz-tab td:last-child{text-align:right;font-family:'Bebas Neue';font-size:20px;color:var(--o)}
+    .dz-tab tr.us td{color:#fff;font-weight:700;background:rgba(255,107,43,.12)}
+    .dz-tab tr.sep td{padding:2px;border:0;color:rgba(255,255,255,.3);text-align:center;font-size:12px}
+    .dz-more{margin-top:auto;padding-top:14px;color:var(--o);font-weight:700;font-size:14px}
+    .dz-lid{display:grid;gap:10px}
+    .dz-l{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center;text-decoration:none;color:#fff;background:rgba(255,255,255,.03);border-radius:14px;padding:6px 12px 6px 6px;transition:background .2s}
+    .dz-l:hover{background:rgba(255,107,43,.12)}
+    .dz-l img{width:62px;height:62px;object-fit:cover;object-position:top;border-radius:10px;background:#fff}
+    .dz-l small{display:block;color:rgba(255,255,255,.5);font-size:12px}
+    .dz-l b{font-family:'Bebas Neue';font-size:30px;color:var(--o);line-height:1}
+    .dz-l b i{font-style:normal;font-size:13px;color:rgba(255,255,255,.55);margin-left:2px}
+    .nx-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));margin-bottom:34px}
+    .nx-grid:empty{display:none}
+    .nx{position:relative;display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:#140a03;border:1px solid rgba(255,255,255,.07);text-decoration:none;color:#fff;transition:transform .25s,border-color .25s}
+    .nx:hover{transform:translateY(-4px);border-color:var(--o)}
+    .nx .nx-img{display:block;aspect-ratio:16/9;background:linear-gradient(135deg,#3D1500,var(--o)) center/cover}
+    .nx .nx-b{display:block;padding:16px 18px 18px}
+    .nx .nx-t{display:inline-block;font-size:10px;letter-spacing:.14em;font-weight:800;padding:3px 9px;border-radius:99px;margin-bottom:8px}
+    .nx h3{font-size:17px;line-height:1.3;margin:0 0 6px;font-weight:700}
+    .nx p{margin:0;color:rgba(255,255,255,.55);font-size:13px;line-height:1.55}
+    .dz-sr{position:absolute;left:-9999px}
+    @media (prefers-reduced-motion:reduce){.dz-ult .dz-bg,.nx{transition:none}}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -694,6 +744,7 @@
         <a href="primer-equipo.html#squad"><span class="di">👥</span>Plantilla</a>
         <a href="primer-equipo.html#noticias"><span class="di">📰</span>Noticias</a>
         <a href="primer-equipo.html#resultados"><span class="di">📅</span>Calendario</a>
+        <a href="liga.html"><span class="di">📊</span>Liga · Grupo D-A</a>
       </div>
     </li>
     <li class="has-dd">
@@ -725,6 +776,7 @@
   <a href="primer-equipo.html#squad">👥 Plantilla</a>
   <a href="primer-equipo.html#noticias">📰 Noticias</a>
   <a href="primer-equipo.html#resultados">📅 Calendario</a>
+  <a href="liga.html">📊 Liga · Grupo D-A</a>
   <div class="mob-label">Cantera</div>
   <a href="calendario.html">📅 Calendario</a>
   <a href="calendario-3x3.html">🏀 Calendario 3x3</a>
@@ -743,11 +795,12 @@
 
   <!-- Slideshow de fotos reales con Ken Burns -->
   <div class="hero-slides">
-    <div class="slide active"><picture><source srcset="galeria/foto-046.webp" type="image/webp"><img src="galeria/foto-046.jpg" alt="CD Enrique Soler" /></picture></div>
-    <div class="slide"><picture><source srcset="galeria/foto-043.webp" type="image/webp"><img src="galeria/foto-043.jpg" alt="CD Enrique Soler" /></picture></div>
-    <div class="slide"><picture><source srcset="galeria/foto-029.webp" type="image/webp"><img src="galeria/foto-029.jpg" alt="CD Enrique Soler" /></picture></div>
-    <div class="slide"><picture><source srcset="galeria/foto-036.webp" type="image/webp"><img src="galeria/foto-036.jpg" alt="CD Enrique Soler" /></picture></div>
-    <div class="slide"><picture><source srcset="galeria/foto-024.webp" type="image/webp"><img src="galeria/foto-024.jpg" alt="CD Enrique Soler" /></picture></div>
+    <div class="slide active"><picture><source srcset="galeria/2026-27/wasim-celebra.webp" type="image/webp"><img src="galeria/2026-27/wasim-celebra.jpg" alt="Wasim El Otmani celebra con sus compañeros en el García Pezzi" fetchpriority="high" /></picture></div>
+    <div class="slide"><picture><source srcset="galeria/2026-27/martin-mate.webp" type="image/webp"><img src="galeria/2026-27/martin-mate.jpg" alt="Juan Martín machaca en el calentamiento" loading="lazy" /></picture></div>
+    <div class="slide"><picture><source srcset="galeria/2026-27/mario-tiro.webp" type="image/webp"><img src="galeria/2026-27/mario-tiro.jpg" alt="Mario Gámez lanza a canasta" loading="lazy" /></picture></div>
+    <div class="slide"><picture><source srcset="galeria/2026-27/mate-j6.webp" type="image/webp"><img src="galeria/2026-27/mate-j6.jpg" alt="Mate del primer equipo en el García Pezzi" loading="lazy" /></picture></div>
+    <div class="slide"><picture><source srcset="galeria/2026-27/martin-tiro.webp" type="image/webp"><img src="galeria/2026-27/martin-tiro.jpg" alt="Juan Martín lanza a canasta" loading="lazy" /></picture></div>
+    <div class="slide"><picture><source srcset="galeria/2026-27/mate-j2.webp" type="image/webp"><img src="galeria/2026-27/mate-j2.jpg" alt="Mate en el debut de la temporada 2026-27" loading="lazy" /></picture></div>
   </div>
 
   <!-- Overlays -->
@@ -820,6 +873,25 @@
   </div>
 </section>
 
+<!-- TEMPORADA EN DIRECTO · data/partidos.json, estadisticas.json, plantilla.json, fotos.json -->
+<section id="directo" aria-labelledby="dzTit" hidden>
+  <div class="dz-h"><h2 id="dzTit">La temporada <em>en directo</em></h2><a href="liga.html">Resultados y clasificación del grupo →</a></div>
+  <div class="dz-grid">
+    <a class="dz-card dz-ult" id="dzUlt" href="primer-equipo.html#resultados"><span class="dz-bg" id="dzBg"></span>
+      <span class="dz-in" style="display:block"><span class="dz-k" id="dzUltK">Último resultado</span>
+        <span class="dz-res"><b id="dzMarc">—</b><span class="dz-pill" id="dzPill"></span></span>
+        <p id="dzUltTxt"></p>
+        <span class="dz-links"><span>📊 Estadística</span><span>📝 Crónica</span><span>📷 Fotos</span></span>
+      </span></a>
+    <div class="dz-card dz-pad"><span class="dz-k">Grupo D-A</span><h3>Clasificación</h3>
+      <table class="dz-tab"><caption class="dz-sr">Clasificación resumida del Grupo D-A</caption><tbody id="dzTab"></tbody></table>
+      <a class="dz-more" href="liga.html">Ver la clasificación completa →</a></div>
+    <div class="dz-card dz-pad"><span class="dz-k">Primer equipo</span><h3>Líderes del equipo</h3>
+      <div class="dz-lid" id="dzLid"></div>
+      <a class="dz-more" href="primer-equipo.html#estadisticas">Todas las estadísticas →</a></div>
+  </div>
+</section>
+
 <!-- MANIFESTO -->
 <section id="manifesto">
   <div class="manifesto-inner">
@@ -858,6 +930,7 @@
     <div class="tag">Noticias</div>
     <h2>Lo que está<br>pasando</h2>
   </div>
+  <div class="nx-grid" id="nxGrid" aria-live="polite"></div>
 
   <div class="bento">
     <!-- Featured: Infantil · Campeonato de España -->
@@ -2058,6 +2131,62 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     sec.hidden=false;
   }).catch(function(){ /* si falla, la sección sigue oculta */ });
 })();
+</script>
+<script>
+/* Temporada en directo + últimas noticias (lee los mismos data/*.json que el resto de la web) */
+(function(){
+  function esc(v){ return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function j(u){ return fetch(u).then(function(r){ if(!r.ok) throw 0; return r.json(); }); }
+  function cuando(p){ var f=(p.fecha||'').split('/'),h=(p.hora||'00:00').split(':'); return f.length===3?new Date(+f[2],+f[1]-1,+f[0],+h[0]||0,+h[1]||0):null; }
+  function flickr(u){ return /^https:\/\/live\.staticflickr\.com\/[\w\/.-]+$/.test(u||''); }
+  Promise.all([j('/data/partidos.json'),j('/data/estadisticas.json').catch(function(){return null;}),j('/data/plantilla.json').catch(function(){return null;}),
+               j('/data/fotos.json').catch(function(){return null;}),j('/data/noticias.json').catch(function(){return null;})])
+  .then(function(d){
+    var P=d[0], E=d[1], PL=d[2], F=d[3], N=d[4];
+    var jug=(P.partidos||[]).filter(function(p){return p.estado==='jugado'&&p.resultado;}).sort(function(a,b){return (cuando(a)||0)-(cuando(b)||0)||a.jornada-b.jornada;});
+    var u=jug[jug.length-1];
+    if(u){
+      var casa=/enrique soler/i.test(u.local), nos=casa?u.resultado.local:u.resultado.visitante, ell=casa?u.resultado.visitante:u.resultado.local, rival=casa?u.visitante:u.local;
+      document.getElementById('dzUltK').textContent='Último resultado · Jornada '+u.jornada;
+      document.getElementById('dzMarc').textContent=u.resultado.local+' – '+u.resultado.visitante;
+      var pill=document.getElementById('dzPill'); pill.textContent=nos>ell?'Victoria':'Derrota'; if(nos<ell) pill.classList.add('d');
+      document.getElementById('dzUltTxt').textContent=(casa?'En casa ante ':'En la pista de ')+rival+' · '+u.fecha;
+      var a=document.getElementById('dzUlt'); if(u.idFeb) a.href='partido.html?id='+encodeURIComponent(u.idFeb);
+      a.setAttribute('aria-label','Último resultado: '+u.local+' '+u.resultado.local+', '+u.visitante+' '+u.resultado.visitante+'. Ver la ficha del partido');
+      var foto=null;
+      for(var i=jug.length-1;i>=0&&!flickr(foto);i--){ var x=F&&F.partidos&&F.partidos[jug[i].idFeb]; foto=x&&x.fotos&&x.fotos[0]&&x.fotos[0].grande; }
+      if(flickr(foto)) document.getElementById('dzBg').style.backgroundImage='url("'+foto+'")';
+    }
+    var T=P.clasificacion||[], yo=T.filter(function(c){return c.local;})[0], filas=T.slice(0,5);
+    if(yo && yo.pos>5) filas=filas.concat([{sep:1}],[yo]);
+    document.getElementById('dzTab').innerHTML=filas.map(function(c){
+      return c.sep?'<tr class="sep"><td colspan="3">···</td></tr>':'<tr'+(c.local?' class="us"':'')+'><td>'+c.pos+'</td><td>'+esc(c.equipo)+' <small style="opacity:.5">'+c.g+'-'+c.p+'</small></td><td>'+c.pts+'</td></tr>';
+    }).join('');
+    if(E&&E.jugadores){
+      var porNom={}; ((PL&&PL.items)||[]).forEach(function(p){ porNom[p.nombre.toLowerCase()]=p; });
+      var minimo=Math.max(2,Math.ceil(((E.equipo&&E.equipo.pj)||0)/2));
+      var aptos=E.jugadores.filter(function(x){ return x.pj>=minimo; });
+      var cats=[['ppg','Puntos','pts'],['rpg','Rebotes','reb'],['apg','Asistencias','ast']];
+      document.getElementById('dzLid').innerHTML=cats.map(function(c){
+        var x=aptos.slice().sort(function(a,b){return b[c[0]]-a[c[0]];})[0]; if(!x) return '';
+        var p=porNom[x.nombre.toLowerCase()], img=p&&/^jugadores\/[\w\-\/.]+$/.test(p.foto||'')?p.foto:'';
+        return '<a class="dz-l" href="'+(p?'jugador.html?d='+encodeURIComponent(p.num):'primer-equipo.html#estadisticas')+'">'
+          +(img?'<img src="'+esc(img)+'" alt="" loading="lazy">':'<span></span>')
+          +'<span>'+esc(x.nombre)+'<small>'+c[1]+' por partido</small></span><b>'+String(x[c[0]].toFixed(1)).replace('.',',')+'<i>'+c[2]+'</i></b></a>';
+      }).join('');
+    }
+    document.getElementById('directo').hidden=false;
+    var items=((N&&N.items)||[]).filter(function(n){return n.auto;}).slice(0,3);
+    document.getElementById('nxGrid').innerHTML=items.map(function(n){
+      var img=flickr(n.imagen)?n.imagen:'';
+      var enlace=/^[\w\-]+\.html(\?[\w=\-&]+)?$/.test(n.enlace||'')?n.enlace:'primer-equipo.html#noticias';
+      return '<a class="nx" href="'+esc(enlace)+'"><span class="nx-img"'+(img?' style="background-image:url(&quot;'+esc(img)+'&quot;)"':'')+'></span><span class="nx-b">'
+        +'<span class="nx-t" style="background:'+(n.tag==='VICTORIA'?'rgba(74,222,128,.15);color:#4ade80':'rgba(255,107,43,.15);color:#FF9A6C')+'">'+esc(n.tag)+'</span>'
+        +'<h3>'+esc(n.titulo)+'</h3><p>'+esc(n.fecha)+' · Crónica con los datos de la FEB</p></span></a>';
+    }).join('');
+  }).catch(function(){});
+})();
+
 </script>
 </body>
 </html>

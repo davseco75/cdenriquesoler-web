@@ -434,6 +434,8 @@
     .stat-lbl-mini{font-size:8px;font-weight:700;color:rgba(255,255,255,.3);text-transform:uppercase;margin-top:3px;}
     @media(max-width:768px){.modal-body{grid-template-columns:1fr;gap:24px;padding:24px;}}
   /* ── Resumen y estadísticas (temporada en curso) ── */
+  .perfil-btn{display:block;margin-top:22px;text-align:center;background:var(--o);color:#fff;font-weight:700;padding:14px 18px;border-radius:12px;text-decoration:none;transition:filter .2s}
+  .perfil-btn:hover{filter:brightness(1.1)}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
   .pe-rec-item{min-width:0}
   .pe-racha{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;font-size:.5em!important;letter-spacing:0}
@@ -564,6 +566,7 @@
         <a href="primer-equipo.html#squad"><span class="di">👥</span>Plantilla</a>
         <a href="primer-equipo.html#noticias"><span class="di">📰</span>Noticias</a>
         <a href="primer-equipo.html#resultados"><span class="di">📅</span>Calendario</a>
+        <a href="liga.html"><span class="di">📊</span>Liga · Grupo D-A</a>
       </div>
     </li>
     <li class="has-dd">
@@ -589,6 +592,7 @@
   <a href="primer-equipo.html#squad">👥 Plantilla</a>
   <a href="primer-equipo.html#noticias">📰 Noticias</a>
   <a href="primer-equipo.html#resultados">📅 Calendario</a>
+  <a href="liga.html">📊 Liga · Grupo D-A</a>
   <div class="mob-label">Cantera</div>
   <a href="calendario.html">📅 Calendario</a>
   <a href="calendario-3x3.html">🏀 Calendario 3x3</a>
@@ -994,6 +998,7 @@ function openPlayerModal(idx) {
     ? p.trayectoria.map(function(t){ return '<div class="tray-item"><div class="tray-years">'+esc(t.temporadas)+'</div><div class="tray-club">'+esc(t.club)+'</div></div>'; }).join('')
     : '<div style="font-size:12px;color:rgba(255,255,255,.3)">Historial no disponible</div>';
   document.getElementById('modalTrayectoria').innerHTML = trayHtml;
+  document.getElementById('modalPerfil').href = 'jugador.html?d=' + encodeURIComponent(p.num);
   var sd = p.statsDetalle || {}; var s = p.stats || {};
   document.getElementById('stat-det-pj').textContent = s.pj || '—';
   document.getElementById('stat-det-min').textContent = sd.min || '—';
@@ -1590,6 +1595,7 @@ ScrollTrigger.batch('.match-card', {
         </ul>
         <div class="modal-col-title" style="margin-top:24px">Trayectoria</div>
         <div class="tray-timeline" id="modalTrayectoria"></div>
+        <a class="perfil-btn" id="modalPerfil" href="primer-equipo.html#squad">Ver perfil completo y partido a partido →</a>
       </div>
       <div>
         <div class="modal-col-title">Acierto de Tiro</div>

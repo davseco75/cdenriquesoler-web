@@ -7,7 +7,7 @@
    "nombre": "Farid Chekri",
    "pos": "Base",
    "cap": false,
-   "foto": "jugadores/FARID.jpg",
+   "foto": "jugadores/2026-27/1.jpg",
    "ficha": {
     "altura": "1.84 m",
     "edad": "24 años",
@@ -39,14 +39,15 @@
    "ppg": "7,2",
    "rpg": "2,8",
    "apg": "2,2",
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/1-entero.jpg"
   },
   {
    "num": 12,
    "nombre": "Tomás Liberatore",
    "pos": "Base",
    "cap": false,
-   "foto": "",
+   "foto": "jugadores/2026-27/12.jpg",
    "ficha": {
     "altura": "1.95 m",
     "edad": "21 años",
@@ -78,14 +79,15 @@
    "ppg": "8,7",
    "rpg": "2,9",
    "apg": "1,8",
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/12-entero.jpg"
   },
   {
    "num": 55,
    "nombre": "Mario Gámez",
    "pos": "Base",
    "cap": false,
-   "foto": "jugadores/MARIO.jpg",
+   "foto": "jugadores/2026-27/55.jpg",
    "ficha": {
     "altura": "1,78 m",
     "edad": "23 años",
@@ -121,14 +123,15 @@
    "ppg": "9,1",
    "rpg": "3,4",
    "apg": "6,2",
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/55-entero.jpg"
   },
   {
    "num": 7,
    "nombre": "Faris Chekri",
    "pos": "Alero",
    "cap": false,
-   "foto": "jugadores/FARIS.jpg",
+   "foto": "jugadores/2026-27/7.jpg",
    "ficha": {
     "altura": "1.99 m",
     "edad": "24 años",
@@ -160,14 +163,15 @@
    "ppg": "3,6",
    "rpg": "5,2",
    "apg": "1,6",
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/7-entero.jpg"
   },
   {
    "num": 9,
    "nombre": "Wasim El Otmani",
    "pos": "Alero",
    "cap": false,
-   "foto": "",
+   "foto": "jugadores/2026-27/9.jpg",
    "ficha": {
     "altura": "1.87 m",
     "edad": "27 años",
@@ -199,14 +203,15 @@
    "ppg": "12,2",
    "rpg": "3,1",
    "apg": "1,3",
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/9-entero.jpg"
   },
   {
    "num": 10,
    "nombre": "Sergio Curbelo",
    "pos": "Alero",
    "cap": false,
-   "foto": "jugadores/SERGIO.jpg",
+   "foto": "jugadores/2026-27/10.jpg",
    "ficha": {
     "altura": "1.96 m",
     "edad": "25 años",
@@ -238,14 +243,15 @@
    "ppg": "6,2",
    "rpg": "2,3",
    "apg": "1,0",
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/10-entero.jpg"
   },
   {
    "num": 13,
    "nombre": "Javi Bosch",
    "pos": "Alero",
    "cap": false,
-   "foto": "",
+   "foto": "jugadores/2026-27/13.jpg",
    "ficha": {
     "edad": "18 años",
     "nacimiento": "Melilla, España",
@@ -275,14 +281,15 @@
    "ppg": "15,2",
    "rpg": "4,8",
    "apg": "1,8",
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/13-entero.jpg"
   },
   {
    "num": 4,
    "nombre": "Ednilson Andrade",
    "pos": "Ala-Pívot",
    "cap": false,
-   "foto": "",
+   "foto": "jugadores/2026-27/4.jpg",
    "ficha": {},
    "trayectoria": [],
    "pj": 9,
@@ -299,14 +306,15 @@
     "rob": "1,1",
     "tap": "0,3"
    },
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/4-entero.jpg"
   },
   {
    "num": 18,
    "nombre": "Miracle Bamadu",
    "pos": "Ala-Pívot",
    "cap": false,
-   "foto": "jugadores/MIRACLE.jpg",
+   "foto": "jugadores/2026-27/18.jpg",
    "ficha": {
     "edad": "20 años",
     "nacimiento": "Nigeria",
@@ -340,14 +348,15 @@
    "ppg": "9,8",
    "rpg": "5,1",
    "apg": "0,2",
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/18-entero.jpg"
   },
   {
    "num": 15,
    "nombre": "Manuel Crujeiras",
    "pos": "Pívot",
    "cap": false,
-   "foto": "",
+   "foto": "jugadores/2026-27/15.jpg",
    "ficha": {},
    "trayectoria": [],
    "statsDetalle": {
@@ -364,15 +373,16 @@
    "ppg": "4,1",
    "rpg": "2,7",
    "apg": "0,1",
-   "_pendiente": "Ficha (altura, edad, procedencia) y foto de retrato",
-   "temporadaStats": "2026-27"
+   "_pendiente": "Ficha (altura, edad, procedencia)",
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/15-entero.jpg"
   },
   {
    "num": 43,
    "nombre": "Juan Martín",
    "pos": "Pívot",
    "cap": false,
-   "foto": "jugadores/JUAN.jpg",
+   "foto": "jugadores/2026-27/43.jpg",
    "ficha": {
     "altura": "2,08 m",
     "peso": "98 kg",
@@ -404,7 +414,8 @@
    "ppg": "7,9",
    "rpg": "7,2",
    "apg": "0,9",
-   "temporadaStats": "2026-27"
+   "temporadaStats": "2026-27",
+   "fotoEntera": "jugadores/2026-27/43-entero.jpg"
   }
  ],
  "staff": [
@@ -423,5 +434,6 @@
    "rol": "Preparador Físico",
    "icon": "💪"
   }
- ]
+ ],
+ "_fotos": "Retratos del Media Day 2026-27 (Flickr del club, álbum MEDIA DAY MCD ENRIQUE SOLER), recortados en jugadores/2026-27/"
 }

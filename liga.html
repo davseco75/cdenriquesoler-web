@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tercera FEB Grupo D-A · Resultados y clasificación | CD Enrique Soler</title>
+<meta name="description" content="Todos los resultados, la clasificación completa y los líderes del Grupo D-A de Tercera FEB, con el Melilla Ciudad del Deporte Enrique Soler. Datos oficiales de la FEB.">
+<meta name="theme-color" content="#FF6B2B">
+<link rel="canonical" href="https://cdenriquesoler-web.davidaserrafai.workers.dev/liga.html">
+<meta property="og:url" content="https://cdenriquesoler-web.davidaserrafai.workers.dev/liga.html">
+<meta property="og:title" content="Tercera FEB Grupo D-A · Resultados y clasificación">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/nav.css">
+<style>
+:root{--o:#FF6B2B;--bg:#080400;--card:#140a03;--line:#3a2214;--txt:#f5efe9;--dim:#b6a99f;--win:#4ade80;--loss:#f87171}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,Arial,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--o);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+h1,h2,h3,.bebas{font-family:'Bebas Neue',Inter,sans-serif;font-weight:400;letter-spacing:.02em;margin:0}
+/* cabecera con banda diagonal naranja (kit visual del club) */
+.lg-hero{position:relative;overflow:hidden;padding:130px 6% 56px;background:radial-gradient(120% 140% at 85% 0%,#3d1500 0%,#120600 55%,var(--bg) 100%)}
+.lg-hero::after{content:"";position:absolute;right:-8%;top:0;bottom:0;width:38%;background:var(--o);transform:skewX(-14deg);opacity:.92;z-index:0}
+.lg-hero>*{position:relative;z-index:1}
+.lg-kick{color:var(--o);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+.lg-hero h1{font-size:clamp(52px,10vw,120px);line-height:.88;margin:10px 0 14px;max-width:11ch}
+.lg-hero p{color:var(--dim);max-width:52ch;margin:0}
+.lg-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.lg-stat{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 18px;backdrop-filter:blur(6px)}
+.lg-stat b{display:block;font-family:'Bebas Neue';font-size:34px;line-height:1}
+.lg-stat span{font-size:12px;color:var(--dim)}
+main{max-width:1240px;margin:0 auto;padding:36px 5% 70px}
+section{margin:0 0 56px}
+.sec-h{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.sec-h h2{font-size:clamp(32px,5vw,48px)}.sec-h small{color:var(--dim)}
+/* selector de jornadas */
+.jsel{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin;scroll-snap-type:x proximity}
+.jsel button{all:unset;cursor:pointer;scroll-snap-align:center;flex:0 0 auto;min-width:54px;text-align:center;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-family:'Bebas Neue';font-size:20px;color:var(--dim);transition:.2s}
+.jsel button small{display:block;font-family:Inter;font-size:10px;letter-spacing:.06em}
+.jsel button[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#140600}
+.jsel button.prox{border-color:var(--o)}
+.jsel button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.jhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin:10px 0 14px;color:var(--dim);font-size:14px}
+.res{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.m{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:transform .2s,border-color .2s}
+a.m:hover{transform:translateY(-2px);border-color:var(--o)}
+.m.nuestro{border-color:var(--o);background:linear-gradient(120deg,#2a1004,var(--card))}
+.m .eq{font-weight:600;overflow-wrap:anywhere}.m .eq.gana{color:#fff}.m .eq.pierde{color:var(--dim)}
+.m .pt{font-family:'Bebas Neue';font-size:28px;line-height:1;text-align:right}.m .pt.gana{color:var(--o)}
+.m .pend{grid-column:2;grid-row:1/3;color:var(--dim);font-size:12px;text-align:right}
+.m .tag{grid-column:1/-1;font-size:11px;color:var(--o);letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.descansa{margin-top:10px;font-size:13px;color:var(--dim)}
+/* clasificación */
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+th,td{padding:11px 10px;text-align:center;border-bottom:1px solid #26150b;white-space:nowrap}
+thead th{background:#1d0d04;color:#ffb38f;font-family:'Bebas Neue';font-size:16px;letter-spacing:.06em;font-weight:400;position:sticky;top:0}
+td.eq,th.eq{text-align:left;position:sticky;left:0;background:#100700;z-index:1}
+thead th.eq{background:#1d0d04;z-index:2}
+tbody tr:hover td{background:#170a02}
+tr.us td{background:#2a1004!important;color:#fff}
+tr.us td.eq{box-shadow:inset 4px 0 0 var(--o)}
+.pos{font-family:'Bebas Neue';font-size:20px}
+.pts{font-family:'Bebas Neue';font-size:22px;color:var(--o)}
+.forma{display:inline-flex;gap:3px}
+.forma i{width:18px;height:18px;border-radius:50%;font-style:normal;font-size:10px;font-weight:800;display:inline-grid;place-items:center;color:#0b0b0b}
+.forma i.V{background:var(--win)}.forma i.D{background:var(--loss)}
+.dif.pos2{color:var(--win)}.dif.neg{color:var(--loss)}
+.nota{font-size:12px;color:var(--dim);margin-top:10px}
+/* líderes */
+.lid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.lc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;position:relative;overflow:hidden}
+.lc h3{font-size:24px;color:var(--o);margin-bottom:8px}
+.lc ol{list-style:none;margin:0;padding:0}
+.lc li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #22130a;font-size:14px}
+.lc li:last-child{border:0}.lc li small{display:block;color:var(--dim);font-size:11px}
+.lc li b{font-family:'Bebas Neue';font-size:22px;line-height:1.1}
+.lc li.nuestro{color:var(--o);font-weight:700}
+.lc li:first-child b{font-size:30px}
+.back{display:inline-block;margin-top:8px;color:var(--o);font-weight:600}
+footer.lg{color:var(--dim);font-size:12px;border-top:1px solid var(--line);padding-top:18px}
+@media (max-width:640px){.lg-hero::after{width:22%;right:-12%}.lg-hero{padding-top:110px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head><body>
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="logo.png" alt="CD Enrique Soler"/>
+    <span>ENRIQUE SOLER<em>MELILLA CIUDAD DEL DEPORTE</em></span>
+  </a>
+  <ul class="nav-links">
+    <li class="has-dd">
+      <a href="index.html#about">El Club <span class="caret">▾</span></a>
+      <div class="dd-menu">
+        <a href="index.html#about"><span class="di">🏛️</span>Historia</a>
+        <a href="index.html#teams"><span class="di">🏀</span>Equipos</a>
+        <a href="index.html#noticias"><span class="di">📰</span>Noticias</a>
+        <a href="galeria.html"><span class="di">📷</span>Galería</a>
+      </div>
+    </li>
+    <li class="has-dd">
+      <a href="primer-equipo.html" class="active">Primer Equipo <span class="caret">▾</span></a>
+      <div class="dd-menu">
+        <a href="primer-equipo.html" style="color:#fff;background:rgba(255,107,43,.08)"><span class="di">🏆</span>Primer Equipo</a>
+        <a href="primer-equipo.html#squad"><span class="di">👥</span>Plantilla</a>
+        <a href="primer-equipo.html#noticias"><span class="di">📰</span>Noticias</a>
+        <a href="primer-equipo.html#resultados"><span class="di">📅</span>Calendario</a>
+        <a href="liga.html"><span class="di">📊</span>Liga · Grupo D-A</a>
+      </div>
+    </li>
+    <li class="has-dd">
+      <a href="calendario.html">Cantera <span class="caret">▾</span></a>
+      <div class="dd-menu">
+        <a href="calendario.html"><span class="di">📅</span>Calendario</a>
+        <a href="calendario-3x3.html"><span class="di">🏀</span>Calendario 3x3</a>
+        <a href="estadisticas.html"><span class="di">📊</span>Estadísticas</a>
+        <a href="inscripciones.html"><span class="di">📋</span>Inscripciones</a>
+      </div>
+    </li>
+    <li><a href="index.html#tienda">Tienda</a></li>
+    <li><a href="patrocinadores.html">Partners</a></li>
+  </ul>
+  <a href="inscripciones.html" class="nav-cta">Únete</a>
+  <button class="nav-burger" id="navBurger" type="button" onclick="toggleMenu()" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobNav"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mob-nav" id="mobNav">
+  <div class="mob-label">Primer Equipo</div>
+  <a href="primer-equipo.html" class="active">🏆 Inicio Primer Equipo</a>
+  <a href="primer-equipo.html#squad">👥 Plantilla</a>
+  <a href="primer-equipo.html#noticias">📰 Noticias</a>
+  <a href="primer-equipo.html#resultados">📅 Calendario</a>
+  <a href="liga.html">📊 Liga · Grupo D-A</a>
+  <div class="mob-label">Cantera</div>
+  <a href="calendario.html">📅 Calendario</a>
+  <a href="calendario-3x3.html">🏀 Calendario 3x3</a>
+  <a href="estadisticas.html">📊 Estadísticas</a>
+  <a href="inscripciones.html">📋 Inscripciones</a>
+  <div class="mob-label">Club</div>
+  <a href="index.html#about">🏛️ El Club</a>
+  <a href="galeria.html">📷 Galería</a>
+  <a href="patrocinadores.html">💼 Partners</a>
+  <a href="inscripciones.html" class="mob-cta">Únete al club →</a>
+</div>
+
+<header class="lg-hero">
+  <div class="lg-kick">Tercera FEB · Temporada 2026-27</div>
+  <h1>Grupo D-A</h1>
+  <p>Todos los resultados, la clasificación y los mejores jugadores del grupo del Melilla Ciudad del Deporte Enrique Soler. Datos oficiales de la FEB, actualizados tras cada jornada.</p>
+  <div class="lg-stats" id="lgStats" aria-live="polite"></div>
+</header>
+<main id="contenido">
+  <section aria-labelledby="h-res">
+    <div class="sec-h"><h2 id="h-res">Resultados por jornada</h2><small id="jSub"></small></div>
+    <div class="jsel" id="jsel" role="group" aria-label="Elegir jornada"></div>
+    <div class="jhead"><span id="jFecha"></span><span id="jDesc"></span></div>
+    <div class="res" id="res" aria-live="polite"></div>
+  </section>
+  <section aria-labelledby="h-cla">
+    <div class="sec-h"><h2 id="h-cla">Clasificación</h2><small id="cSub"></small></div>
+    <div class="tbl" tabindex="0" aria-label="Clasificación del Grupo D-A (desliza para ver todas las columnas)">
+      <table>
+        <caption class="sr">Clasificación del Grupo D-A de Tercera FEB</caption>
+        <thead><tr><th scope="col">#</th><th scope="col" class="eq">Equipo</th><th scope="col">PJ</th><th scope="col">V</th><th scope="col">D</th><th scope="col">PF</th><th scope="col">PC</th><th scope="col">Dif</th><th scope="col">Casa</th><th scope="col">Fuera</th><th scope="col">Racha</th><th scope="col">Últimos 5</th><th scope="col">Pts</th></tr></thead>
+        <tbody id="cla"></tbody>
+      </table>
+    </div>
+    <p class="nota">Puntos FEB: 2 por victoria y 1 por derrota. Empates: victorias, diferencia y puntos en los enfrentamientos directos (reglamento FIBA). Casa y fuera: victorias-derrotas.</p>
+  </section>
+  <section aria-labelledby="h-lid">
+    <div class="sec-h"><h2 id="h-lid">Líderes del grupo</h2><small>Promedio por partido · mínimo la mitad de los partidos de su equipo</small></div>
+    <div class="lid" id="lid"></div>
+  </section>
+  <a class="back" href="primer-equipo.html">← Volver al primer equipo</a>
+  <footer class="lg"><p>Fuente: FEB · Baloncesto en Vivo. Clasificación calculada con los resultados oficiales.</p></footer>
+</main>
+<script>
+(function(){
+  function esc(v){ return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function num(v,d){ return (v==null)?'—':Number(v).toFixed(d==null?1:d).replace('.',','); }
+  var L, E, J=0;
+  function pinta(j){
+    J=j; var jor=L.jornadas.filter(function(x){return x.j===j;})[0]; if(!jor) return;
+    document.querySelectorAll('#jsel button').forEach(function(b){ b.setAttribute('aria-pressed', +b.dataset.j===j ? 'true':'false'); });
+    document.getElementById('jFecha').textContent = 'Jornada '+j+(jor.fecha?' · fin de semana del '+jor.fecha:'');
+    document.getElementById('jDesc').textContent = jor.descansa ? 'Descansa: '+jor.descansa : '';
+    document.getElementById('res').innerHTML = jor.partidos.map(function(p){
+      var gl = p.jugado && p.pl>p.pv, gv = p.jugado && p.pv>p.pl;
+      var cuerpo = (p.nuestro?'<span class="tag">Enrique Soler</span>':'')
+        +'<span class="eq '+(p.jugado?(gl?'gana':'pierde'):'')+'">'+esc(p.local)+'</span>'
+        +(p.jugado?'<span class="pt '+(gl?'gana':'')+'">'+p.pl+'</span>':'<span class="pend">Pendiente</span>')
+        +'<span class="eq '+(p.jugado?(gv?'gana':'pierde'):'')+'">'+esc(p.visitante)+'</span>'
+        +(p.jugado?'<span class="pt '+(gv?'gana':'')+'">'+p.pv+'</span>':'');
+      var lbl = esc(p.local)+' '+(p.jugado?p.pl+' - '+p.pv+' ':'contra ')+esc(p.visitante);
+      return p.nuestro && p.jugado
+        ? '<a class="m nuestro" href="partido.html?id='+encodeURIComponent(p.idFeb)+'" aria-label="'+lbl+'. Ver la ficha del partido">'+cuerpo+'</a>'
+        : '<div class="m'+(p.nuestro?' nuestro':'')+'" aria-label="'+lbl+'">'+cuerpo+'</div>';
+    }).join('');
+    try{ history.replaceState(null,'','#j'+j); }catch(e){}
+  }
+  Promise.all([fetch('/data/liga.json').then(function(r){return r.json();}), fetch('/data/estadisticas.json').then(function(r){return r.json();}).catch(function(){return null;})])
+  .then(function(res){
+    L=res[0]; E=res[1];
+    var ult=L.ultima_completa||1, prox=(L.jornadas.filter(function(x){return x.partidos.some(function(p){return !p.jugado;});})[0]||{}).j;
+    var jug=0, pts=0; L.jornadas.forEach(function(x){ x.partidos.forEach(function(p){ if(p.jugado){ jug++; pts+=p.pl+p.pv; } }); });
+    var yo=L.clasificacion.filter(function(c){return c.local;})[0]||{};
+    document.getElementById('lgStats').innerHTML = [
+      [ult, 'Jornadas completas'], [jug, 'Partidos jugados'], [jug?num(pts/jug/2,1):'—', 'Puntos por equipo y partido'],
+      [yo.pos?yo.pos+'º':'—', 'Puesto del Enrique Soler']
+    ].map(function(s){ return '<div class="lg-stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'; }).join('');
+    document.getElementById('jSub').textContent = '26 jornadas · 13 equipos';
+    document.getElementById('jsel').innerHTML = L.jornadas.map(function(x){
+      var hecha = x.partidos.every(function(p){return p.jugado;});
+      return '<button type="button" data-j="'+x.j+'" class="'+(x.j===prox?'prox':'')+'" aria-pressed="false" aria-label="Jornada '+x.j+(hecha?', jugada':', pendiente')+'">J'+x.j+'<small>'+(hecha?'✓':(x.j===prox?'próx.':''))+'</small></button>';
+    }).join('');
+    document.querySelectorAll('#jsel button').forEach(function(b){ b.onclick=function(){ pinta(+b.dataset.j); }; });
+    var h=(location.hash.match(/^#j(\d+)$/)||[])[1];
+    pinta(h ? +h : ult);
+    var bsel=document.querySelector('#jsel button[aria-pressed=true]'); if(bsel) bsel.scrollIntoView({block:'nearest',inline:'center'});
+    document.getElementById('cSub').textContent = L.actualizado ? 'Actualizada el '+L.actualizado.slice(8,10)+'/'+L.actualizado.slice(5,7) : '';
+    document.getElementById('cla').innerHTML = L.clasificacion.map(function(c){
+      var d=c.dif>0?'+'+c.dif:c.dif;
+      return '<tr'+(c.local?' class="us"':'')+'><td class="pos">'+c.pos+'</td><th scope="row" class="eq">'+esc(c.equipo)+'</th>'
+        +'<td>'+c.pj+'</td><td>'+c.g+'</td><td>'+c.p+'</td><td>'+c.pf+'</td><td>'+c.pc+'</td>'
+        +'<td class="dif '+(c.dif>0?'pos2':c.dif<0?'neg':'')+'">'+d+'</td>'
+        +'<td>'+(c.casa||[0,0]).join('-')+'</td><td>'+(c.fuera||[0,0]).join('-')+'</td><td>'+esc(c.racha||'')+'</td>'
+        +'<td><span class="forma" aria-label="Últimos resultados: '+esc((c.forma||[]).join(' '))+'">'+(c.forma||[]).map(function(f){return '<i class="'+esc(f)+'">'+esc(f)+'</i>';}).join('')+'</span></td>'
+        +'<td class="pts">'+c.pts+'</td></tr>';
+    }).join('');
+    if(E && E.lideres){
+      var cats=[['pts','Puntos'],['reb','Rebotes'],['ast','Asistencias'],['val','Valoración'],['t3p','Triples %'],['rob','Robos'],['tap','Tapones']];
+      document.getElementById('lid').innerHTML = cats.filter(function(c){return (E.lideres[c[0]]||[]).length;}).map(function(c){
+        return '<div class="lc"><h3>'+c[1]+'</h3><ol>'+E.lideres[c[0]].map(function(x,i){
+          return '<li'+(x.nuestro?' class="nuestro"':'')+'><span>'+(i+1)+'. '+esc(x.nombre)+'<small>'+esc(x.equipo)+(x.detalle?' · '+esc(x.detalle):'')+'</small></span><b>'+num(x.valor)+'</b></li>';
+        }).join('')+'</ol></div>';
+      }).join('');
+    }
+  }).catch(function(){ document.getElementById('res').innerHTML='<p>No se pudieron cargar los datos. Inténtalo de nuevo en unos minutos.</p>'; });
+})();
+</script>
+<script>
+function toggleMenu(){var n=document.getElementById('mobNav'),b=document.getElementById('navBurger'),open=n.classList.toggle('open');b.classList.toggle('open',open);b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('mobNav').classList.contains('open')){toggleMenu();document.getElementById('navBurger').focus();}});
+document.querySelectorAll('#mobNav a').forEach(function(a){a.addEventListener('click',function(){if(document.getElementById('mobNav').classList.contains('open'))toggleMenu();});});
+</script>
+</body></html>

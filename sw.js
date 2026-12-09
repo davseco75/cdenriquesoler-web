@@ -6,7 +6,7 @@
    · Imágenes, fuentes y librerías de CDN → CACHE-FIRST
      (rápidas y no cambian de nombre)
 ================================================================ */
-const CACHE_NAME = 'es-app-v5';
+const CACHE_NAME = 'es-app-v6';
 
 const PRECACHE = [
   '/index.html',

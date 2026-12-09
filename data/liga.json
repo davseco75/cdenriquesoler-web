@@ -1,0 +1,1971 @@
+{
+ "jornadas": [
+  {
+   "j": 1,
+   "fecha": "",
+   "descansa": "Melilla Ciudad del Deporte Enrique Soler",
+   "partidos": [
+    {
+     "idFeb": "2536480",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": 66,
+     "pv": 70,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536481",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "Colegio El Pinar",
+     "pl": 66,
+     "pv": 63,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536482",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "CB La Zubia",
+     "pl": 73,
+     "pv": 79,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536483",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": 88,
+     "pv": 77,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536484",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": 99,
+     "pv": 76,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536485",
+     "local": "Ecoculture CB Almería",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": 75,
+     "pv": 86,
+     "jugado": true,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 2,
+   "fecha": "10/10/2026",
+   "descansa": "Hospital Ochoa CB Marbella",
+   "partidos": [
+    {
+     "idFeb": "2536487",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "Ecoculture CB Almería",
+     "pl": 93,
+     "pv": 63,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536488",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": 64,
+     "pv": 103,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536489",
+     "local": "CB La Zubia",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": 91,
+     "pv": 98,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536490",
+     "local": "Colegio El Pinar",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": 76,
+     "pv": 77,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536491",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": 86,
+     "pv": 75,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536492",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": 104,
+     "pv": 54,
+     "jugado": true,
+     "nuestro": true
+    }
+   ]
+  },
+  {
+   "j": 3,
+   "fecha": "17/10/2026",
+   "descansa": "La Cartonera Lucentina · Coto · Lucena",
+   "partidos": [
+    {
+     "idFeb": "2536494",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": 67,
+     "pv": 79,
+     "jugado": true,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536495",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536496",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "Colegio El Pinar",
+     "pl": 84,
+     "pv": 78,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536497",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "CB La Zubia",
+     "pl": 79,
+     "pv": 73,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536498",
+     "local": "Ecoculture CB Almería",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": 79,
+     "pv": 68,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536499",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": 86,
+     "pv": 92,
+     "jugado": true,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 4,
+   "fecha": "24/10/2026",
+   "descansa": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+   "partidos": [
+    {
+     "idFeb": "2536501",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": 75,
+     "pv": 93,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536502",
+     "local": "CB La Zubia",
+     "visitante": "Ecoculture CB Almería",
+     "pl": 58,
+     "pv": 65,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536503",
+     "local": "Colegio El Pinar",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": 59,
+     "pv": 71,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536504",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": 94,
+     "pv": 89,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536505",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": 85,
+     "pv": 92,
+     "jugado": true,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536506",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": 87,
+     "pv": 76,
+     "jugado": true,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 5,
+   "fecha": "31/10/2026",
+   "descansa": "Baloncesto Comarca de la Axarquía",
+   "partidos": [
+    {
+     "idFeb": "2536508",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": 81,
+     "pv": 85,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536509",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": 96,
+     "pv": 80,
+     "jugado": true,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536510",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": 81,
+     "pv": 66,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536511",
+     "local": "Ecoculture CB Almería",
+     "visitante": "Colegio El Pinar",
+     "pl": 65,
+     "pv": 60,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536512",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "CB La Zubia",
+     "pl": 76,
+     "pv": 84,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536513",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": 74,
+     "pv": 68,
+     "jugado": true,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 6,
+   "fecha": "07/11/2026",
+   "descansa": "CB Novaschool Rincón de la Victoria",
+   "partidos": [
+    {
+     "idFeb": "2536515",
+     "local": "CB La Zubia",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": 81,
+     "pv": 86,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536516",
+     "local": "Colegio El Pinar",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": 83,
+     "pv": 51,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536517",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "Ecoculture CB Almería",
+     "pl": 87,
+     "pv": 81,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536518",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": 69,
+     "pv": 72,
+     "jugado": true,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536519",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": 60,
+     "pv": 89,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536520",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": 88,
+     "pv": 63,
+     "jugado": true,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 7,
+   "fecha": "15/11/2026",
+   "descansa": "Surseeds · B. Murgi",
+   "partidos": [
+    {
+     "idFeb": "2536522",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": 92,
+     "pv": 73,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536523",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": 88,
+     "pv": 93,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536524",
+     "local": "Ecoculture CB Almería",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": 78,
+     "pv": 86,
+     "jugado": true,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536525",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": 65,
+     "pv": 80,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536526",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "Colegio El Pinar",
+     "pl": 58,
+     "pv": 87,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536527",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "CB La Zubia",
+     "pl": 71,
+     "pv": 79,
+     "jugado": true,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 8,
+   "fecha": "21/11/2026",
+   "descansa": "CB La Zubia",
+   "partidos": [
+    {
+     "idFeb": "2536529",
+     "local": "Colegio El Pinar",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": 80,
+     "pv": 57,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536530",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": 108,
+     "pv": 97,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536531",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": 99,
+     "pv": 66,
+     "jugado": true,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536532",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "Ecoculture CB Almería",
+     "pl": 77,
+     "pv": 64,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536533",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": 43,
+     "pv": 67,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536534",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": 65,
+     "pv": 98,
+     "jugado": true,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 9,
+   "fecha": "28/11/2026",
+   "descansa": "CDBO Byspania Tíjola",
+   "partidos": [
+    {
+     "idFeb": "2536536",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": 84,
+     "pv": 66,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536537",
+     "local": "Ecoculture CB Almería",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": 65,
+     "pv": 70,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536538",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": 80,
+     "pv": 59,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536539",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": 75,
+     "pv": 63,
+     "jugado": true,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536540",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": 77,
+     "pv": 96,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536541",
+     "local": "CB La Zubia",
+     "visitante": "Colegio El Pinar",
+     "pl": 61,
+     "pv": 84,
+     "jugado": true,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 10,
+   "fecha": "05/12/2026",
+   "descansa": "Colegio El Pinar",
+   "partidos": [
+    {
+     "idFeb": "2536543",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "CB La Zubia",
+     "pl": 99,
+     "pv": 85,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536544",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": 86,
+     "pv": 58,
+     "jugado": true,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536545",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": 71,
+     "pv": 82,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536546",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": 71,
+     "pv": 64,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536547",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "Ecoculture CB Almería",
+     "pl": 89,
+     "pv": 76,
+     "jugado": true,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536548",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": 72,
+     "pv": 54,
+     "jugado": true,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 11,
+   "fecha": "12/12/2026",
+   "descansa": "Caja Rural Jaén Paraíso Interior CB",
+   "partidos": [
+    {
+     "idFeb": "2536550",
+     "local": "Ecoculture CB Almería",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536551",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536552",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536553",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536554",
+     "local": "CB La Zubia",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536555",
+     "local": "Colegio El Pinar",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 12,
+   "fecha": "19/12/2026",
+   "descansa": "Molina Olea CB Costa Motril",
+   "partidos": [
+    {
+     "idFeb": "2536557",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "Colegio El Pinar",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536558",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "CB La Zubia",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536559",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536560",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536561",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536562",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "Ecoculture CB Almería",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 13,
+   "fecha": "10/01/2027",
+   "descansa": "Ecoculture CB Almería",
+   "partidos": [
+    {
+     "idFeb": "2536564",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536565",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536566",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536567",
+     "local": "CB La Zubia",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536568",
+     "local": "Colegio El Pinar",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536569",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    }
+   ]
+  },
+  {
+   "j": 14,
+   "fecha": "",
+   "descansa": "Melilla Ciudad del Deporte Enrique Soler",
+   "partidos": [
+    {
+     "idFeb": "2536571",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536572",
+     "local": "Colegio El Pinar",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536573",
+     "local": "CB La Zubia",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536574",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536575",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536576",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "Ecoculture CB Almería",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 15,
+   "fecha": "24/01/2027",
+   "descansa": "Hospital Ochoa CB Marbella",
+   "partidos": [
+    {
+     "idFeb": "2536578",
+     "local": "Ecoculture CB Almería",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536579",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536580",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "CB La Zubia",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536581",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "Colegio El Pinar",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536582",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536583",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    }
+   ]
+  },
+  {
+   "j": 16,
+   "fecha": "30/01/2027",
+   "descansa": "La Cartonera Lucentina · Coto · Lucena",
+   "partidos": [
+    {
+     "idFeb": "2536585",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536586",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536587",
+     "local": "Colegio El Pinar",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536588",
+     "local": "CB La Zubia",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536589",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "Ecoculture CB Almería",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536590",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 17,
+   "fecha": "07/02/2027",
+   "descansa": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+   "partidos": [
+    {
+     "idFeb": "2536592",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536593",
+     "local": "Ecoculture CB Almería",
+     "visitante": "CB La Zubia",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536594",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "Colegio El Pinar",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536595",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536596",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536597",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 18,
+   "fecha": "13/02/2027",
+   "descansa": "Baloncesto Comarca de la Axarquía",
+   "partidos": [
+    {
+     "idFeb": "2536599",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536600",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536601",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536602",
+     "local": "Colegio El Pinar",
+     "visitante": "Ecoculture CB Almería",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536603",
+     "local": "CB La Zubia",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536604",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 19,
+   "fecha": "21/02/2027",
+   "descansa": "CB Novaschool Rincón de la Victoria",
+   "partidos": [
+    {
+     "idFeb": "2536606",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "CB La Zubia",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536607",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "Colegio El Pinar",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536608",
+     "local": "Ecoculture CB Almería",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536609",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536610",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536611",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 20,
+   "fecha": "27/02/2027",
+   "descansa": "Surseeds · B. Murgi",
+   "partidos": [
+    {
+     "idFeb": "2536613",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536614",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536615",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "Ecoculture CB Almería",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536616",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536617",
+     "local": "Colegio El Pinar",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536618",
+     "local": "CB La Zubia",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 21,
+   "fecha": "06/03/2027",
+   "descansa": "CB La Zubia",
+   "partidos": [
+    {
+     "idFeb": "2536620",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "Colegio El Pinar",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536621",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536622",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536623",
+     "local": "Ecoculture CB Almería",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536624",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536625",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 22,
+   "fecha": "13/03/2027",
+   "descansa": "CDBO Byspania Tíjola",
+   "partidos": [
+    {
+     "idFeb": "2536627",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536628",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "Ecoculture CB Almería",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536629",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536630",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536631",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536632",
+     "local": "Colegio El Pinar",
+     "visitante": "CB La Zubia",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 23,
+   "fecha": "20/03/2027",
+   "descansa": "Colegio El Pinar",
+   "partidos": [
+    {
+     "idFeb": "2536634",
+     "local": "CB La Zubia",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536635",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536636",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536637",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536638",
+     "local": "Ecoculture CB Almería",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536639",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 24,
+   "fecha": "03/04/2027",
+   "descansa": "Caja Rural Jaén Paraíso Interior CB",
+   "partidos": [
+    {
+     "idFeb": "2536641",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "Ecoculture CB Almería",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536642",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536643",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536644",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536645",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "CB La Zubia",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536646",
+     "local": "Molina Olea CB Costa Motril",
+     "visitante": "Colegio El Pinar",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 25,
+   "fecha": "10/04/2027",
+   "descansa": "Molina Olea CB Costa Motril",
+   "partidos": [
+    {
+     "idFeb": "2536648",
+     "local": "Colegio El Pinar",
+     "visitante": "Melilla Ciudad del Deporte Enrique Soler",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    },
+    {
+     "idFeb": "2536649",
+     "local": "CB La Zubia",
+     "visitante": "La Cartonera Lucentina · Coto · Lucena",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536650",
+     "local": "CB Novaschool Rincón de la Victoria",
+     "visitante": "Baloncesto Comarca de la Axarquía",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536651",
+     "local": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "visitante": "Surseeds · B. Murgi",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536652",
+     "local": "Hospital Ochoa CB Marbella",
+     "visitante": "CDBO Byspania Tíjola",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536653",
+     "local": "Ecoculture CB Almería",
+     "visitante": "Caja Rural Jaén Paraíso Interior CB",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    }
+   ]
+  },
+  {
+   "j": 26,
+   "fecha": "17/04/2027",
+   "descansa": "Ecoculture CB Almería",
+   "partidos": [
+    {
+     "idFeb": "2536655",
+     "local": "Caja Rural Jaén Paraíso Interior CB",
+     "visitante": "Hospital Ochoa CB Marbella",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536656",
+     "local": "CDBO Byspania Tíjola",
+     "visitante": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536657",
+     "local": "Surseeds · B. Murgi",
+     "visitante": "CB Novaschool Rincón de la Victoria",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536658",
+     "local": "Baloncesto Comarca de la Axarquía",
+     "visitante": "CB La Zubia",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536659",
+     "local": "La Cartonera Lucentina · Coto · Lucena",
+     "visitante": "Colegio El Pinar",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": false
+    },
+    {
+     "idFeb": "2536660",
+     "local": "Melilla Ciudad del Deporte Enrique Soler",
+     "visitante": "Molina Olea CB Costa Motril",
+     "pl": null,
+     "pv": null,
+     "jugado": false,
+     "nuestro": true
+    }
+   ]
+  }
+ ],
+ "ultima_completa": 10,
+ "clasificacion": [
+  {
+   "pos": 1,
+   "equipo": "CDBO Byspania Tíjola",
+   "pj": 9,
+   "g": 9,
+   "p": 0,
+   "pts": 18,
+   "pf": 811,
+   "pc": 667,
+   "dif": 144,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "V",
+    "V",
+    "V",
+    "V",
+    "V"
+   ],
+   "casa": [
+    6,
+    0
+   ],
+   "fuera": [
+    3,
+    0
+   ],
+   "racha": "V9"
+  },
+  {
+   "pos": 2,
+   "equipo": "Caja Rural Jaén Paraíso Interior CB",
+   "pj": 10,
+   "g": 8,
+   "p": 2,
+   "pts": 18,
+   "pf": 798,
+   "pc": 681,
+   "dif": 117,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "V",
+    "D",
+    "V",
+    "V",
+    "D"
+   ],
+   "casa": [
+    4,
+    1
+   ],
+   "fuera": [
+    4,
+    1
+   ],
+   "racha": "D1"
+  },
+  {
+   "pos": 3,
+   "equipo": "Molina Olea CB Costa Motril",
+   "pj": 9,
+   "g": 7,
+   "p": 2,
+   "pts": 16,
+   "pf": 781,
+   "pc": 721,
+   "dif": 60,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "V",
+    "V",
+    "V",
+    "V",
+    "V"
+   ],
+   "casa": [
+    4,
+    0
+   ],
+   "fuera": [
+    3,
+    2
+   ],
+   "racha": "V5"
+  },
+  {
+   "pos": 4,
+   "equipo": "Dehesas Reunidas Climanavas Agrometal Peñarroya",
+   "pj": 9,
+   "g": 6,
+   "p": 3,
+   "pts": 15,
+   "pf": 733,
+   "pc": 726,
+   "dif": 7,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "V",
+    "D",
+    "D",
+    "V",
+    "V"
+   ],
+   "casa": [
+    3,
+    1
+   ],
+   "fuera": [
+    3,
+    2
+   ],
+   "racha": "V2"
+  },
+  {
+   "pos": 5,
+   "equipo": "Melilla Ciudad del Deporte Enrique Soler",
+   "pj": 9,
+   "g": 5,
+   "p": 4,
+   "pts": 14,
+   "pf": 751,
+   "pc": 658,
+   "dif": 93,
+   "zona": "normal",
+   "local": true,
+   "forma": [
+    "D",
+    "V",
+    "V",
+    "D",
+    "V"
+   ],
+   "casa": [
+    3,
+    2
+   ],
+   "fuera": [
+    2,
+    2
+   ],
+   "racha": "V1"
+  },
+  {
+   "pos": 6,
+   "equipo": "La Cartonera Lucentina · Coto · Lucena",
+   "pj": 9,
+   "g": 4,
+   "p": 5,
+   "pts": 13,
+   "pf": 652,
+   "pc": 734,
+   "dif": -82,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "D",
+    "V",
+    "V",
+    "D",
+    "D"
+   ],
+   "casa": [
+    2,
+    3
+   ],
+   "fuera": [
+    2,
+    2
+   ],
+   "racha": "D2"
+  },
+  {
+   "pos": 7,
+   "equipo": "Baloncesto Comarca de la Axarquía",
+   "pj": 9,
+   "g": 4,
+   "p": 5,
+   "pts": 13,
+   "pf": 629,
+   "pc": 666,
+   "dif": -37,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "V",
+    "D",
+    "D",
+    "V",
+    "V"
+   ],
+   "casa": [
+    3,
+    2
+   ],
+   "fuera": [
+    1,
+    3
+   ],
+   "racha": "V2"
+  },
+  {
+   "pos": 8,
+   "equipo": "Ecoculture CB Almería",
+   "pj": 10,
+   "g": 3,
+   "p": 7,
+   "pts": 13,
+   "pf": 711,
+   "pc": 774,
+   "dif": -63,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ],
+   "casa": [
+    2,
+    3
+   ],
+   "fuera": [
+    1,
+    4
+   ],
+   "racha": "D5"
+  },
+  {
+   "pos": 9,
+   "equipo": "Colegio El Pinar",
+   "pj": 9,
+   "g": 4,
+   "p": 5,
+   "pts": 13,
+   "pf": 670,
+   "pc": 590,
+   "dif": 80,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "D",
+    "V",
+    "V",
+    "V",
+    "V"
+   ],
+   "casa": [
+    2,
+    2
+   ],
+   "fuera": [
+    2,
+    3
+   ],
+   "racha": "V4"
+  },
+  {
+   "pos": 10,
+   "equipo": "CB La Zubia",
+   "pj": 9,
+   "g": 3,
+   "p": 6,
+   "pts": 12,
+   "pf": 691,
+   "pc": 731,
+   "dif": -40,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "V",
+    "D",
+    "V",
+    "D",
+    "D"
+   ],
+   "casa": [
+    0,
+    4
+   ],
+   "fuera": [
+    3,
+    2
+   ],
+   "racha": "D2"
+  },
+  {
+   "pos": 11,
+   "equipo": "Hospital Ochoa CB Marbella",
+   "pj": 9,
+   "g": 3,
+   "p": 6,
+   "pts": 12,
+   "pf": 667,
+   "pc": 718,
+   "dif": -51,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "D",
+    "D",
+    "D",
+    "V",
+    "D"
+   ],
+   "casa": [
+    1,
+    3
+   ],
+   "fuera": [
+    2,
+    3
+   ],
+   "racha": "D1"
+  },
+  {
+   "pos": 12,
+   "equipo": "Surseeds · B. Murgi",
+   "pj": 8,
+   "g": 3,
+   "p": 5,
+   "pts": 11,
+   "pf": 606,
+   "pc": 671,
+   "dif": -65,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "V"
+   ],
+   "casa": [
+    1,
+    3
+   ],
+   "fuera": [
+    2,
+    2
+   ],
+   "racha": "V1"
+  },
+  {
+   "pos": 13,
+   "equipo": "CB Novaschool Rincón de la Victoria",
+   "pj": 9,
+   "g": 0,
+   "p": 9,
+   "pts": 9,
+   "pf": 615,
+   "pc": 778,
+   "dif": -163,
+   "zona": "normal",
+   "local": false,
+   "forma": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ],
+   "casa": [
+    0,
+    4
+   ],
+   "fuera": [
+    0,
+    5
+   ],
+   "racha": "D9"
+  }
+ ],
+ "actualizado": "2026-12-09T01:19"
+}

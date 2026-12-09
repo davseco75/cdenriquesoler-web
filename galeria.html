@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Galería · CD Enrique Soler | XIII Torneo Sin Insultos 2026</title>
+  <title>Galería · CD Enrique Soler | Primer equipo 2026-27 y club</title>
   <meta name="description" content="Galería de fotos del XIII Torneo Sin Insultos 2026 y la temporada del Club Deportivo Enrique Soler de Melilla." />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#FF6B2B" />
@@ -158,6 +158,25 @@
       .lb-next{right:6px;font-size:24px;width:40px;height:40px;}
       .lb-img-wrap{padding:50px 52px 40px;}
     }
+
+  /* ── Primer equipo 2026-27 ── */
+  .ga-temp{padding-top:10px}
+  .ga-h{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+  .ga-h h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(38px,6vw,64px);line-height:.9;margin:0;color:#fff;font-weight:400}
+  .ga-h h2 em{font-style:normal;color:var(--o,#FF6B2B)}
+  .ga-h a{color:var(--o,#FF6B2B);font-weight:700;font-size:14px;text-decoration:none}
+  .ga-alb{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));margin-bottom:18px}
+  .ga-a{position:relative;display:flex;align-items:flex-end;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#1d0d04 center/cover;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.08)}
+  .ga-a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(8,4,0,.9))}
+  .ga-a span{position:relative;z-index:1;padding:12px 14px;font-size:13px;line-height:1.35}
+  .ga-a b{display:block;font-family:'Bebas Neue',sans-serif;font-size:24px;font-weight:400;color:var(--o,#FF6B2B)}
+  .ga-a:hover{border-color:var(--o,#FF6B2B)}
+  .ga-grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(47%,200px),1fr))}
+  .ga-grid a{display:block;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#1d0d04}
+  .ga-grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .ga-grid a:hover img{transform:scale(1.05)}
+  .ga-cred{font-size:12px;color:rgba(255,255,255,.45);margin-top:10px}
+  @media (prefers-reduced-motion:reduce){.ga-grid img{transition:none}}
   </style>
 </head>
 <body>
@@ -189,6 +208,7 @@
         <a href="primer-equipo.html#squad"><span class="di">👥</span>Plantilla</a>
         <a href="primer-equipo.html#noticias"><span class="di">📰</span>Noticias</a>
         <a href="primer-equipo.html#resultados"><span class="di">📅</span>Calendario</a>
+        <a href="liga.html"><span class="di">📊</span>Liga · Grupo D-A</a>
       </div>
     </li>
     <li class="has-dd">
@@ -220,6 +240,7 @@
   <a href="primer-equipo.html#squad">👥 Plantilla</a>
   <a href="primer-equipo.html#noticias">📰 Noticias</a>
   <a href="primer-equipo.html#resultados">📅 Calendario</a>
+  <a href="liga.html">📊 Liga · Grupo D-A</a>
   <div class="mob-label">Cantera</div>
   <a href="calendario.html">📅 Calendario</a>
   <a href="calendario-3x3.html">🏀 Calendario 3x3</a>
@@ -235,14 +256,22 @@
 
 <!-- HERO -->
 <section class="gallery-hero">
-  <div class="hero-eyebrow">Temporada 2026-27</div>
+  <div class="hero-eyebrow">CD Enrique Soler · Melilla</div>
   <h1>GALERÍA<br><em>DE FOTOS</em></h1>
-  <p>Momentos del XIII Torneo Sin Insultos y la temporada 2026-27 de la Escuela de Baloncesto CD Enrique Soler.</p>
+  <p>El primer equipo en la temporada 2026-27 y los mejores momentos del club: el XIII Torneo Sin Insultos (mayo de 2026) y la acampada.</p>
   <div class="hero-badges">
     <span class="hero-badge badge-o">📷 XIII Torneo Sin Insultos</span>
     <span class="hero-badge badge-w">50 FOTOS · MAYO 2026</span>
     <span class="hero-badge badge-w">MELILLA</span>
   </div>
+</section>
+
+<!-- PRIMER EQUIPO 2026-27 · data/fotos.json (solo fotos revisadas a mano; álbumes completos en el Flickr del club) -->
+<section class="gallery-wrap ga-temp" id="temporada" aria-labelledby="gaT" hidden>
+  <div class="ga-h"><h2 id="gaT">Primer equipo <em>2026-27</em></h2><a id="gaFlickr" href="#" target="_blank" rel="noopener">Todos los álbumes en Flickr →</a></div>
+  <div class="ga-alb" id="gaAlb"></div>
+  <div class="ga-grid" id="gaGrid"></div>
+  <p class="ga-cred">Fotos: CD Enrique Soler. Pulsa una foto para verla en grande.</p>
 </section>
 
 <!-- ACCESO RECUERDO ACAMPADA -->
@@ -417,6 +446,28 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
     });
   });
 }
+</script>
+<script>
+(function(){
+  function esc(v){ return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function ok(u){ return /^https:\/\/live\.staticflickr\.com\/[\w\/.-]+$/.test(u||''); }
+  Promise.all([fetch('/data/fotos.json').then(function(r){return r.json();}),fetch('/data/partidos.json').then(function(r){return r.json();}).catch(function(){return {partidos:[]};})]).then(function(d){
+    var F=d[0], P=d[1], porId={}; (P.partidos||[]).forEach(function(p){ porId[p.idFeb]=p; });
+    var albs=Object.keys(F.partidos||{}).map(function(k){ return F.partidos[k]; }).sort(function(a,b){ return b.jornada-a.jornada; });
+    if(!albs.length) return;
+    if(/^https:\/\/www\.flickr\.com\//.test(F.perfil||'')) document.getElementById('gaFlickr').href=F.perfil;
+    document.getElementById('gaAlb').innerHTML=albs.map(function(a){
+      var id=Object.keys(F.partidos).filter(function(k){return F.partidos[k]===a;})[0], p=porId[id]||{}, f=a.fotos&&a.fotos[0];
+      var rival=/enrique soler/i.test(p.local||'')?p.visitante:p.local, res=p.resultado?p.resultado.local+'-'+p.resultado.visitante:'';
+      return '<a class="ga-a" href="partido.html?id='+encodeURIComponent(id)+'"'+(f&&ok(f.mini)?' style="background-image:url(&quot;'+esc(f.mini)+'&quot;)"':'')+'><span><b>Jornada '+esc(a.jornada)+'</b>'+esc(rival||'')+(res?' · '+esc(res):'')+'<br>'+esc(a.n)+' fotos en el álbum</span></a>';
+    }).join('');
+    var todas=[]; albs.forEach(function(a){ (a.fotos||[]).forEach(function(f){ if(ok(f.mini)&&ok(f.grande)) todas.push({f:f,j:a.jornada}); }); });
+    document.getElementById('gaGrid').innerHTML=todas.slice(0,24).map(function(x,i){
+      return '<a href="'+esc(x.f.grande)+'" target="_blank" rel="noopener" aria-label="Foto '+(i+1)+', jornada '+esc(x.j)+', en grande"><img src="'+esc(x.f.mini)+'" alt="Primer equipo, jornada '+esc(x.j)+'" loading="lazy"></a>';
+    }).join('');
+    document.getElementById('temporada').hidden=false;
+  }).catch(function(){});
+})();
 </script>
 </body>
 </html>
