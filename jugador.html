@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jugador | CD Enrique Soler</title>
+<meta name="description" content="Conoce a los jugadores del Melilla Ciudad del Deporte Enrique Soler: perfil, trayectoria y estadísticas oficiales FEB.">
+<meta name="theme-color" content="#FF6B2B">
+<link rel="canonical" href="https://cdenriquesoler-web.davidaserrafai.workers.dev/jugador.html">
+<meta property="og:url" content="https://cdenriquesoler-web.davidaserrafai.workers.dev/jugador.html">
+<meta property="og:title" content="Jugador | CD Enrique Soler"><meta property="og:type" content="profile">
+<link rel="icon" href="favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/nav.css"><link rel="stylesheet" href="assets/jugador-perfil.css">
+</head><body><a class="skip" href="#perfil">Saltar al perfil</a>
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="logo.png" alt="CD Enrique Soler"/>
+    <span>ENRIQUE SOLER<em>MELILLA CIUDAD DEL DEPORTE</em></span>
+  </a>
+  <ul class="nav-links">
+    <li class="has-dd">
+      <a href="index.html#about">El Club <span class="caret">▾</span></a>
+      <div class="dd-menu">
+        <a href="index.html#about"><span class="di">🏛️</span>Historia</a>
+        <a href="index.html#teams"><span class="di">🏀</span>Equipos</a>
+        <a href="index.html#noticias"><span class="di">📰</span>Noticias</a>
+        <a href="galeria.html"><span class="di">📷</span>Galería</a>
+      </div>
+    </li>
+    <li class="has-dd">
+      <a href="primer-equipo.html" class="active">Primer Equipo <span class="caret">▾</span></a>
+      <div class="dd-menu">
+        <a href="primer-equipo.html" style="color:#fff;background:rgba(255,107,43,.08)"><span class="di">🏆</span>Primer Equipo</a>
+        <a href="primer-equipo.html#squad"><span class="di">👥</span>Plantilla</a>
+        <a href="primer-equipo.html#noticias"><span class="di">📰</span>Noticias</a>
+        <a href="primer-equipo.html#resultados"><span class="di">📅</span>Calendario</a>
+        <a href="liga.html"><span class="di">📊</span>Liga · Grupo D-A</a>
+      </div>
+    </li>
+    <li class="has-dd">
+      <a href="calendario.html">Cantera <span class="caret">▾</span></a>
+      <div class="dd-menu">
+        <a href="calendario.html"><span class="di">📅</span>Calendario</a>
+        <a href="calendario-3x3.html"><span class="di">🏀</span>Calendario 3x3</a>
+        <a href="estadisticas.html"><span class="di">📊</span>Estadísticas</a>
+        <a href="inscripciones.html"><span class="di">📋</span>Inscripciones</a>
+      </div>
+    </li>
+    <li><a href="index.html#tienda">Tienda</a></li>
+    <li><a href="patrocinadores.html">Partners</a></li>
+  </ul>
+  <a href="inscripciones.html" class="nav-cta">Únete</a>
+  <button class="nav-burger" id="navBurger" type="button" onclick="toggleMenu()" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobNav"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mob-nav" id="mobNav">
+  <div class="mob-label">Primer Equipo</div>
+  <a href="primer-equipo.html" class="active">🏆 Inicio Primer Equipo</a>
+  <a href="primer-equipo.html#squad">👥 Plantilla</a>
+  <a href="primer-equipo.html#noticias">📰 Noticias</a>
+  <a href="primer-equipo.html#resultados">📅 Calendario</a>
+  <a href="liga.html">📊 Liga · Grupo D-A</a>
+  <div class="mob-label">Cantera</div>
+  <a href="calendario.html">📅 Calendario</a>
+  <a href="calendario-3x3.html">🏀 Calendario 3x3</a>
+  <a href="estadisticas.html">📊 Estadísticas</a>
+  <a href="inscripciones.html">📋 Inscripciones</a>
+  <div class="mob-label">Club</div>
+  <a href="index.html#about">🏛️ El Club</a>
+  <a href="galeria.html">📷 Galería</a>
+  <a href="patrocinadores.html">💼 Partners</a>
+  <a href="inscripciones.html" class="mob-cta">Únete al club →</a>
+</div>
+
+<main id="perfil"><a class="back" href="primer-equipo.html#squad">← Volver a la plantilla</a>
+<div id="player" aria-busy="true"><p role="status">Cargando perfil del jugador…</p></div>
+<noscript><h1>Perfil de jugador</h1><p>Activa JavaScript para consultar el perfil y sus estadísticas.</p></noscript>
+<div class="pager" id="players" aria-label="Jugadores anterior y siguiente"></div>
+<footer>CD Enrique Soler · Melilla<br>Estadísticas: FEB · Baloncesto en Vivo</footer></main>
+<script>
+function toggleMenu(){var n=document.getElementById('mobNav'),b=document.getElementById('navBurger'),open=n.classList.toggle('open');b.classList.toggle('open',open);b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('mobNav').classList.contains('open')){toggleMenu();document.getElementById('navBurger').focus();}});
+document.querySelectorAll('#mobNav a').forEach(function(a){a.addEventListener('click',function(){if(document.getElementById('mobNav').classList.contains('open'))toggleMenu();});});
+'use strict';
+const host = document.getElementById('player');
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = v => String(v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim().replace(/\s+/g,' ');
+const num = v => v === null || v === undefined || String(v).trim() === '' ? null : (Number.isFinite(Number(v)) ? Number(v) : null);
+const fmt = (v, digits=1) => num(v) === null ? '—' : num(v).toLocaleString('es-ES',{maximumFractionDigits:digits,minimumFractionDigits:digits});
+const minutes = v => { const n=num(v); if(n===null || n<0)return '—'; const s=Math.round(n*60); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); };
+const arr = v => Array.isArray(v) ? v.filter(x=>x && typeof x==='object') : [];
+function photo(v){
+ if(typeof v!=='string') return '';
+ if(/^jugadores\/(?:[\w-]+\/)*[\w.-]+\.(?:jpe?g|png|webp|avif)$/i.test(v)) return v;
+ try { const u=new URL(v); if(v.startsWith('https://live.staticflickr.com/') && u.protocol==='https:' && u.hostname==='live.staticflickr.com' && !u.username && !u.password && !u.port)return u.href; } catch(_) {}
+ return '';
+}
+const read = async url => { const r=await fetch(url); if(!r.ok)throw Error('Carga fallida'); return r.json(); };
+const gameURL = g => 'partido.html?id='+encodeURIComponent(String(g.idFeb ?? ''));
+function chart(log){
+ const data=log.filter(g=>num(g.j)!==null);
+ if(!data.length)return '<p class="notice">Evolución por jornada pendiente.</p>';
+ const values=data.flatMap(g=>[num(g.pts),num(g.val)]).filter(v=>v!==null);
+ if(!values.length)return '<p class="notice">Evolución por jornada pendiente.</p>';
+ const low=Math.floor(Math.min(0,...values)/5)*5, high=Math.max(5,Math.ceil(Math.max(...values)/5)*5);
+ const first=Math.min(...data.map(g=>num(g.j))), last=Math.max(...data.map(g=>num(g.j)));
+ const x=g=>first===last?320:48+(num(g.j)-first)/(last-first)*548;
+ const y=v=>228-(v-low)/(high-low)*198;
+ let svg='<svg viewBox="0 0 640 280" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Puntos y valoración por jornada</title><desc id="chart-desc">Línea naranja continua: puntos. Línea clara discontinua: valoración. Las cifras completas están en la tabla partido a partido que sigue al gráfico.</desc>';
+ for(let i=0;i<=4;i++){const v=low+(high-low)*i/4;svg+='<line class="grid-line" x1="48" x2="596" y1="'+y(v)+'" y2="'+y(v)+'"/><text x="36" y="'+(y(v)+5)+'" text-anchor="end">'+fmt(v,0)+'</text>';}
+ for(const [key,cls] of [['pts','points'],['val','rating']]){
+  // Missing values break the line instead of appearing as zero.
+  let path='', active=false;
+  data.forEach(g=>{const v=num(g[key]);if(v===null){active=false;return;}path+=(active?' L':' M')+x(g)+' '+y(v);active=true;});
+  svg+='<path class="series '+cls+'" d="'+path+'"/>';
+  data.forEach(g=>{const v=num(g[key]);if(v!==null)svg+='<circle class="dot '+cls+'" cx="'+x(g)+'" cy="'+y(v)+'" r="4"><title>J'+esc(g.j)+' · '+(key==='pts'?'Puntos':'Valoración')+': '+esc(v)+'</title></circle>';});
+ }
+ const step=Math.max(1,Math.ceil(data.length/7));
+ data.forEach((g,i)=>{if(i%step===0 || i===data.length-1)svg+='<text x="'+x(g)+'" y="258" text-anchor="middle">J'+esc(g.j)+'</text>';});
+ return svg+'</svg>';
+}
+function metrics(s, roster){
+ const defs=[['ppg','PTS','Puntos / partido'],['rpg','REB','Rebotes / partido'],['apg','AST','Asistencias / partido'],['valpg','VAL','Valoración / partido'],['mpg','MIN','Minutos / partido'],['pj','PJ','Partidos jugados'],['titular','TIT','Titularidades']];
+ return defs.map(([key,label,title])=>{
+  const pool=roster.filter(j=>num(j.pj)>0 && num(j[key])!==null).map(j=>num(j[key]));
+  const mean=pool.length?pool.reduce((a,b)=>a+b,0)/pool.length:null, value=num(s[key]);
+  const max=Math.max(1,...pool.map(Math.abs),Math.abs(value||0));
+  const width=v=>Math.min(100,Math.abs(v||0)/max*100);
+  const formatted=key==='mpg'?minutes(value):fmt(value,['pj','titular'].includes(key)?0:1);
+  return '<article class="metric"><span class="metric-label">'+label+'</span><strong>'+formatted+'</strong><h3>'+title+'</h3><div class="comparison" aria-hidden="true"><i style="width:'+width(value)+'%"></i><b style="width:'+width(mean)+'%"></b></div><p>Media equipo <b>'+(key==='mpg'?minutes(mean):fmt(mean))+'</b></p></article>';
+ }).join('');
+}
+function shooting(s){return [['t2','T2','De dos'],['t3','T3','Triples'],['tl','TL','Tiros libres'],['tc','TC','Tiro de campo']].map(([key,label,title])=>{
+ const a=s[key],valid=Array.isArray(a)&&a.length===2&&a.every(v=>num(v)!==null&&num(v)>=0)&&num(a[0])<=num(a[1]);
+ const percent=valid&&num(a[1])>0?num(a[0])/num(a[1])*100:null;
+ return '<article class="shot"><div><h3>'+label+' <span>'+title+'</span></h3><strong>'+fmt(percent)+'<small>%</small></strong></div><div class="shot-bar" aria-hidden="true"><i style="width:'+(percent??0)+'%"></i></div><p>'+(valid?esc(a[0])+' / '+esc(a[1])+' anotados / intentados'+(num(a[1])===0?' · Sin intentos':''):'Datos pendientes')+'</p></article>';
+}).join('');}
+function games(log,best){
+ if(!log.length)return '<p class="notice">Todavía no hay partidos con estadísticas publicadas.</p>';
+ return '<p class="hint" id="table-help">Selecciona el rival para abrir la ficha. En móvil, desliza la tabla. ★ Mejor partido por valoración; desempate por puntos.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Estadísticas partido a partido" aria-describedby="table-help"><table id="game-table"><caption>Datos del gráfico y detalle de cada partido</caption><thead><tr>'+['Jornada','Rival','Sede','MIN','PTS','REB','AST','VAL'].map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+log.map(g=>'<tr class="'+(g===best?'best-row':'')+'"><th scope="row">J'+esc(g.j)+(g===best?' <span aria-label="Mejor partido">★</span>':'')+'</th><td>'+(g.idFeb?'<a href="'+esc(gameURL(g))+'">'+esc(g.rival||'Rival pendiente')+' <span aria-hidden="true">↗</span></a>':esc(g.rival||'Rival pendiente'))+'</td><td>'+(g.casa===true?'Casa':g.casa===false?'Fuera':'—')+'</td><td>'+minutes(g.min)+'</td>'+['pts','reb','ast','val'].map(k=>'<td>'+fmt(g[k],0)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+async function init(){
+ try {
+  const [squad,stats]=await Promise.all([read('data/plantilla.json'),read('data/estadisticas.json').catch(()=>null)]);
+  const items=arr(squad.items), dorsal=new URLSearchParams(location.search).get('d');
+  const p=items.find(j=>dorsal!==null && String(j.num)===dorsal);
+  if(!p){host.innerHTML='<section class="empty"><p class="eyebrow">Nuestra plantilla</p><h1>Ese dorsal no está en pista</h1><p>No encontramos un jugador con ese dorsal. Descubre a los integrantes del primer equipo.</p><a class="button" href="primer-equipo.html#squad">Ver la plantilla →</a></section>';return;}
+  const all=arr(stats?.jugadores), s=all.find(j=>norm(j.nombre) && norm(j.nombre)===norm(p.nombre))||all.find(j=>String(j.dorsal)===String(p.num))||{};
+  const log=arr(s.log).slice().sort((a,b)=>(num(a.j)??0)-(num(b.j)??0));
+  const best=log.filter(g=>num(g.val)!==null).slice().sort((a,b)=>num(b.val)-num(a.val)||(num(b.pts)??0)-(num(a.pts)??0))[0];
+  const name=String(p.nombre||'Jugador'), portrait=photo(p.foto)||photo(p.fotoEntera), f=p.ficha||{};
+  document.title=name+' · #'+String(p.num)+' | CD Enrique Soler';
+  document.querySelector('meta[property="og:title"]').setAttribute('content',document.title);
+  const ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'Person',name,memberOf:{'@type':'SportsTeam',name:'Melilla Ciudad del Deporte Enrique Soler'},...(portrait?{image:new URL(portrait,location.href).href}:{})}).replace(/</g,'\\u003c');document.head.appendChild(ld);
+  const fields=[['Altura',f.altura],['Edad',f.edad],['Peso',f.peso],['Nacionalidad',f.nacionalidad],['Origen',typeof f.nacimiento==='string'&&!/\d/.test(f.nacimiento)?f.nacimiento:null]].filter(([,v])=>v!==null&&v!==undefined&&String(v).trim());
+  host.innerHTML='<section class="hero"><div class="identity"><p class="eyebrow">Melilla Ciudad del Deporte<br>Enrique Soler · '+esc(squad.temporada||'')+'</p><div class="role"><span>#'+esc(p.num)+'</span>'+esc(p.pos||'Jugador')+(p.cap?'<b>Capitán</b>':'')+'</div><h1>'+esc(name)+'</h1><div class="hero-line"></div><p class="competition">PRIMER EQUIPO / TERCERA FEB</p><dl class="bio">'+fields.map(([label,v])=>'<div><dt>'+label+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl></div><div class="portrait"><span class="giant-number" aria-hidden="true">'+esc(p.num)+'</span>'+(portrait?'<img src="'+esc(portrait)+'" alt="Retrato de '+esc(name)+' con la equipación del club" width="800" height="1000" fetchpriority="high">':'<p class="no-photo">Retrato pendiente</p>')+'<span class="portrait-label">ENRIQUE SOLER <b>MEDIA DAY / '+esc(squad.temporada||'')+'</b></span></div></section>'+
+  '<section class="section"><div class="section-heading"><div><p class="eyebrow">Su aportación</p><h2>La temporada en cifras</h2></div><span class="section-tag">'+esc(squad.temporada||'Estadísticas FEB')+'</span></div>'+(!stats?'<p class="notice">No se han podido cargar las estadísticas. Recarga la página para intentarlo de nuevo.</p>':!Object.keys(s).length?'<p class="notice">Estadísticas del jugador pendientes de publicación.</p>':'')+'<div class="metrics">'+metrics(s,all)+'</div><p class="hint">Naranja: jugador · Gris: media aritmética de los jugadores del equipo con partidos y datos disponibles (incluye vinculados). Barras en magnitud absoluta; las cifras conservan su signo. No son los totales del equipo.</p></section>'+
+  '<section class="section"><p class="eyebrow">Precisión</p><h2>El tiro, al detalle</h2><div class="shooting">'+shooting(s)+'</div></section>'+
+  '<section class="section chart-panel"><div class="section-heading"><div><p class="eyebrow">Jornada a jornada</p><h2>El pulso de su temporada</h2></div><div class="legend"><span>Puntos</span><span>Valoración</span></div></div>'+chart(log)+(log.length?'<a class="text-link" href="#game-table">Consultar los datos en la tabla ↓</a>':'')+'</section>'+
+  (best?'<section class="best-game section"><div id="best-photo"></div><div class="best-copy"><p class="eyebrow">★ Su mejor actuación · J'+esc(best.j)+'</p><h2>'+esc(best.rival||'Rival pendiente')+'</h2><div class="best-numbers"><span><b>'+fmt(best.pts,0)+'</b> PTS</span><span><b>'+fmt(best.reb,0)+'</b> REB</span><span><b>'+fmt(best.val,0)+'</b> VAL</span></div>'+(best.idFeb?'<a class="button" href="'+esc(gameURL(best))+'">Ver el partido →</a>':'')+'</div></section>':'')+
+  '<section class="section"><p class="eyebrow">Registro oficial</p><h2>Partido a partido</h2>'+games(log,best)+'</section>'+
+  (Array.isArray(p.trayectoria)&&p.trayectoria.length?'<section class="section"><p class="eyebrow">El camino hasta aquí</p><h2>Trayectoria</h2><ol class="career">'+p.trayectoria.map(t=>'<li>'+(typeof t==='string'?'<h3>'+esc(t)+'</h3>':'<span>'+esc(t?.temporadas||'')+'</span><h3>'+esc(t?.club||'Club pendiente')+'</h3>')+'</li>').join('')+'</ol></section>':'');
+  host.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{img.hidden=true;img.parentElement.classList.add('image-failed');}));
+  const index=items.indexOf(p);
+  document.getElementById('players').innerHTML=[items[index-1],items[index+1]].map((j,i)=>j?'<a href="jugador.html?d='+esc(encodeURIComponent(j.num))+'"><small>'+(i?'Siguiente jugador →':'← Jugador anterior')+'</small><span>#'+esc(j.num)+' · '+esc(j.nombre)+'</span></a>':'<span></span>').join('');
+  if(best?.idFeb)read('data/fotos.json').then(data=>{
+   const pic=arr(data.partidos?.[best.idFeb]?.fotos).find(f=>photo(f.grande).startsWith('https://live.staticflickr.com/'));
+   if(!pic)return;
+   const box=document.getElementById('best-photo');box.innerHTML='<img src="'+esc(photo(pic.grande))+'" alt="Acción de juego del partido contra '+esc(best.rival)+'" loading="lazy"><span>Imagen del partido · CD Enrique Soler</span>';
+   box.parentElement.classList.add('with-photo');box.querySelector('img').addEventListener('error',()=>{box.replaceChildren();box.parentElement.classList.remove('with-photo');});
+  }).catch(()=>{});
+ }catch(_){host.innerHTML='<section class="empty"><h1>No pudimos cargar el perfil</h1><p>Comprueba tu conexión y recarga la página para volver a intentarlo.</p><a class="button" href="primer-equipo.html#squad">Volver a la plantilla →</a></section>';}
+ finally{host.setAttribute('aria-busy','false');}
+}
+init();
+</script></body></html>
