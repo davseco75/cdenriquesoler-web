@@ -215,7 +215,7 @@ V.inicio = function(){
 
   main.innerHTML = h`
     <section class="hero">
-      ${img('galeria/foto-primer-equipo.jpg','El primer equipo del CD Enrique Soler','class="hero-bg" fetchpriority="high"')}
+      ${img('galeria/2026-27/portada-primer-equipo.jpg','Jugadores del Melilla Ciudad del Deporte Enrique Soler en el García Pezzi','class="hero-bg" fetchpriority="high"')}
       <span class="kick">Tercera FEB · Grupo D-A</span>
       <h1>MELILLA<br>CIUDAD DEL<br>DEPORTE</h1>
       <p>Temporada ${esc(t)} · Formamos campeones, construimos personas</p>
