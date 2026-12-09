@@ -12,7 +12,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CD Enrique Soler" />
   <meta property="og:title" content="Estadísticas 2026-27 | CD Enrique Soler Melilla" />
-  <meta property="og:description" content="Clasificaciones en tiempo real y máximos anotadores de las 8 categorías del CD Enrique Soler en la FMB temporada 2026-27." />
+  <meta property="og:description" content="Clasificaciones y máximos anotadores de las 8 categorías del CD Enrique Soler en la FMB temporada 2026-27." />
   <meta property="og:image" content="https://cdenriquesoler-web.davidaserrafai.workers.dev/tienda/chandal-poster.jpg" />
   <meta property="og:url" content="https://cdenriquesoler-web.davidaserrafai.workers.dev/estadisticas.html" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -291,8 +291,8 @@
 <div class="season-strip">
   <span class="season-strip-label">📊 FMB · Competición local Melilla</span>
   <div class="season-strip-sep"></div>
-  <span class="season-strip-info">Clasificaciones actualizadas tras cada jornada</span>
-  <span class="season-strip-update" id="lastUpdate">Temporada no iniciada</span>
+  <span class="season-strip-info">Cantera · Federación Melillense de Baloncesto</span>
+  <span class="season-strip-update" id="lastUpdate">Datos en preparación</span>
 </div>
 
 <!-- MAIN -->
@@ -620,7 +620,7 @@ function buildStats() {
       ? buildStandingsTable(equipos) + buildScorers(jugadores)
       : `<div class="empty-state">
            <div class="empty-icon">📊</div>
-           <div class="empty-title">Temporada no iniciada</div>
+           <div class="empty-title">Estadísticas en preparación</div>
            <div class="empty-text">La clasificación de ${cat.label} se publicará aquí tras la primera jornada de la temporada 2026-27.</div>
          </div>`;
 
